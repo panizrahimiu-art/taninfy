@@ -3236,7 +3236,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBlue%20-%20Chezile.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.0jHd6jy3UT0Yu2UXtrcX7wAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3246,7 +3246,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FChemtrails%20Over%20The%20Country%20Club%20-%20Lana%20Del%20Rey.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.kH0cYy8Ot4jefpuNdYkx1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3256,7 +3256,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhatoon%20-%20Kayhan%20Kalhor.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.BHjDSsKCFmhl3apxD4NMWQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3266,7 +3266,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKeshidi%20Par%20-%20Chvrsi.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b273f0acb0371bd1a05d967c2a05",
     featured: true
   },
   {
@@ -3276,7 +3276,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FStars%20-%20Aemia.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/6a75d62f247be35b9787e243bd30b039.1000x1000x1.jpg",
     featured: true
   },
   {
@@ -3286,7 +3286,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCigarettes%20After%20Sex%20-%20Apocalypse.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-000213577767-fbxzyi-t1080x1080.jpg",
     featured: true
   },
   {
@@ -3296,7 +3296,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Will%20Always%20Love%20You%20-%20Whitney%20Houston.mp3?versionId=",
-    cover: "",
+    cover: "https://nowmusicwiki.com/images/1/12/Whitney_Houston_-_I_Will_Always_Love_You.jpg",
     featured: true
   },
   {
@@ -3306,7 +3306,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBack%20To%20Black-%20Amy%20Winehouse.mp3?versionId=",
-    cover: "",
+    cover: "https://static.qobuz.com/images/covers/22/62/0060254746222_600.jpg",
     featured: true
   },
   {
@@ -3316,7 +3316,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAciyor%20-%20Goksel.mp3?versionId=",
-    cover: "",
+    cover: "https://cdn-images.dzcdn.net/images/artist/912798007062f424c7ea2bf585aeeb46/500x500.jpg",
     featured: true
   },
   {
@@ -3326,7 +3326,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FStromae_-_ma_meilleure_ennemie.mp3?versionId=",
-    cover: "",
+    cover: "https://www.symanews.com/wp-content/uploads/2025/01/stromae-pomme-ma-meilleure-ennemie.jpeg",
     featured: true
   },
   {
@@ -3336,7 +3336,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYe%20Rouzi%20-%20Koorosh.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/4e8fb00cb23759a455e556cce3f9bae3.500x500x1.jpg",
     featured: true
   },
   {
@@ -3356,7 +3356,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FZadam%20Biroon%20-%20Xaniar%20Khosravi%20&%20Dekamond.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.Mh85h-8uy-JGPRLEtumDtwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3366,7 +3366,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMara%20Beboos%20-%20Viguen.mp3?versionId=",
-    cover: "",
+    cover: "https://assets.rjassets.com/static/mp3/viguen-deleh-divaaneh/a73214455666bd4.jpg",
     featured: true
   },
   {
@@ -3376,7 +3376,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBerim%20Baham%20-%20Sepehr%20Khalse.mp3?versionId=",
-    cover: "",
+    cover: "https://i.ytimg.com/vi/XwlNyHLYpHo/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUA4AC4AOKAgwIABABGGUgZShlMA8=&rs=AOn4CLBT-tFXuIStjD_6OQrHTd4phI_sfg",
     featured: true
   },
   {
@@ -3386,7 +3386,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Hate%20U%20I%20Love%20U%20-%20Gnash%20&%20Olivia%20Brien.mp3?versionId=",
-    cover: "",
+    cover: "https://m.media-amazon.com/images/I/51hIsroVOML.jpg",
     featured: true
   },
   {
@@ -3406,7 +3406,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIyilesiyorum%20-%20Selin%20Gecit.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.yAdSdR1YfW4x6pNOtZHj0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3416,7 +3416,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKayip%20Kalp%20-%20BLOK3.mp3?versionId=",
-    cover: "",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/1200x630bb.jpg",
     featured: true
   },
   {
@@ -3426,7 +3426,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOn%20Our%20Own%20-%20Naomi%20Jon.mp3?versionId=",
-    cover: "",
+    cover: "https://viberate-upload.ams3.cdn.digitaloceanspaces.com/prod/entity/artist/naomi-jon-UcuOJ",
     featured: true
   },
   {
@@ -3436,7 +3436,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEmpty%20Note%20-%20Ghostly%20Kisses.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.uYgviRzK2vRPaOLjdLBJAQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3446,7 +3446,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBu%20Aksam%20Olurum%20-%20Nahide%20Babashli.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.uXS0OkW7bJQk8aI0jiDuXwHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3456,7 +3456,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBu%20Aksam%20Olurum%20-%20Nahide%20Babashli.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b2731700c7b9b1e154583a8363df",
     featured: true
   },
   {
@@ -3466,7 +3466,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FScared%20Of%20Loving%20You%20-%20Selena%20Gomez.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.1GxNM3IMgWEdw_kG1eZysQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3476,7 +3476,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTalk%20Down%20-%20Didam%20Dastato%20Gerefte%20Bood%20%28320%29.mp3?versionId=",
-    cover: "",
+    cover: "https://e-cdns-images.dzcdn.net/images/cover/fb2dd7286c48f865be786b1b8efdc4a1/500x500-000000-80-0-0.jpg",
     featured: true
   },
   {
@@ -3490,13 +3490,13 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    title: "Goodbye is The Saddest Word",
+    title: "Goodbye's (The Saddest Word)",
     artist: "Celine Dion",
     genre: "Pop",
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGoodbye%27s%20%5BThe%20SaddestWord%5D%20-%20Celine%20Dion.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.NgLlTpJEg9tr6zyJfGs6ngHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3516,7 +3516,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNF%20-%20Can%20You%20hold%20me.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.MvJlMEzMVS1m8LXcrSfS_QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3526,7 +3526,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTowards%20The%20Sun%20-%20Rihanna.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.99QAS4IPndRFyqHvoq1ptwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3536,7 +3536,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMan%20Delam%20Mikhad%20-%20Heliyom%2C%20Sijal%2C%20Tahas.mp3?versionId=",
-    cover: "",
+    cover: "https://mister-mixmania.com/wp-content/uploads/charts/tiktok/Heliyom_and_Sijal_and_Tahas-Man_Delam_Mikhad.jpg",
     featured: true
   },
   {
@@ -3546,7 +3546,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSucker%20-%20Marcus%20King.mp3?versionId=",
-    cover: "",
+    cover: "https://www.supreme-network.com/midis/images/album_extra/album_name/15.%20Marcus%20King%20-%20Sucker%20(from%20Arcane%20Season%202).jpg",
     featured: true
   },
   {
@@ -3566,7 +3566,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMehmoone%20Nakhoondeh%20-%20Dariush.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.97b-6A1yBMBwsU9CFNrO3wAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3576,7 +3576,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSeuzdurma%20-%20Rahim%20Shahriyari.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/R.7e29e5879323b8396aab3033ad3204b5?rik=h%2b95D1zU0b93TQ&riu=http%3a%2f%2feurasia.travel%2fwp-content%2fuploads%2f2025%2f03%2f1.-Azeri-traditions.jpg&ehk=EyzHQJBpGIbzZG4iwZ%2fle8pYqGF9K48JcpiKwvGywi0%3d&risl=&pid=ImgRaw&r=0",
     featured: true
   },
   {
@@ -3596,7 +3596,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGhesehay%20Majid%20-%20Naser%20Cheshm%20Azar.mp3?versionId=",
-    cover: "",
+    cover: "https://i.pinimg.com/originals/8b/74/bf/8b74bf086ed9d6b3ba157860594572bf.jpg",
     featured: true
   },
   {
@@ -3606,7 +3606,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Wish%20You%20Cheated%20-%20Alexander%20Stewart.mp3?versionId=",
-    cover: "",
+    cover: "https://s3-us-west-1.amazonaws.com/wass-media-library/music_artists/alexander-stewart-20241119.jpg",
     featured: true
   },
   {
@@ -3616,7 +3616,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEvenstar%20-%20Howard%20Shore.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/5e3ace7d1321affb65b4506a9bc979a0.1000x1000x1.png",
     featured: true
   },
   {
@@ -3626,7 +3626,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCold%20Silence%20Of%20Time%20-%20Mahan%20Farzad.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tr9UnGaMNaWztV-qDvWmnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3656,7 +3656,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFeryat%20-%20Hadise.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.rakAAd6XH0l-aNF6bixXWAHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3666,7 +3666,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLight%20of%20the%20Seven%20-%20Ramin%20Djawadi.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.GpwGMQpvHIOct-QI5nAKkQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3676,7 +3676,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOne%20Of%20The%20Girls%20-%20The%20Weeknd.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Bqegm7Et_v-O_i90XWPV6QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3686,7 +3686,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDracula%20-%20Jennie%20and%20Tame%20Impala.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.IDT555bP3EWyBcTsOB6IxwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
  },
  {
@@ -3696,7 +3696,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamoomi%20-%20Mehrad%20idden.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b27375bc9aec191bf458cc2b23b5",
     featured: true
   },
   {
@@ -3706,7 +3706,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCareless%20Whisper%20-%20George%20Michael.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-HgmBLNy6lt3gvjmy-vliC3A-t1080x1080.jpg",
     featured: true
   },
   {
