@@ -3716,7 +3716,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMiserere%20Mei%20Deus%20-%20Gregorio%20Allegri.mp3?versionId=",
-    cover: "",
+    cover: "https://img.freepik.com/premium-photo/beautiful-virgin-mary-painting-saint-mary-mother-god-our-lady-oil-painting-fine-artwork-art_67778-421.jpg?w=2000",
     featured: true
   },
   {
@@ -3746,7 +3746,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDivane%20-%20Reza%20Bahram.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.yaap2XqDCq3W8Fz0RXJ08gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3756,7 +3756,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDiamonds%20-%20Rihanna.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.O4R71IN341KTdDPQUK7h0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3776,7 +3776,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAsheghane%20ha%20-%20Sara%20Naeini%20Vahid%20Taj.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b273baedf8c49c26eae114fbb72f",
     featured: true
   },
   {
@@ -3786,7 +3786,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSifir%20Tolerans%20%5BAkustik%5D-%20Hadise.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b273b1dfd21a2953febdb858a25e",
     featured: true
   },
   {
@@ -3796,7 +3796,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYe%20Ruz%20Hame%20Miran%20-%20Sami%20Low%20&%20Raha.mp3?versionId=",
-    cover: "",
+    cover: "https://systemmusic.ir/wp-content/uploads/2023/08/sami-low-ft-raha-ye-ruz-hame-miran.jpg",
     featured: true
   },
   {
@@ -3816,7 +3816,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCigare%20Soorati%20-%20Zedbazi.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.rOKGkHFgQoN3lVswB21AzQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3826,7 +3826,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJenny%20Of%20Oldstones%20-%20Florence%20&%20The%20Machine.mp3?versionId=",
-    cover: "",
+    cover: "https://assets.crownnote.com/s3fs-public/2023-12/FlorenceTheMachine-Sing25JennyOfOldstones.jpg",
     featured: true
   },
   {
@@ -3836,7 +3836,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDele%20Man%20Havato%20Karde%20-%20Amir%20Tataloo.mp3?versionId=",
-    cover: "",
+    cover: "https://tapseda.com/img/covers/iranian/amir-tataloo/amir-tataloo-dele-man-havato-karde-large.webp",
     featured: true
   },
   {
@@ -3856,7 +3856,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMarried%20Life%20-%20Michael%20Giacchino.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.zUhU9JidHDWkcpjpCwvCfAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3866,7 +3866,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Dont%20Care%20To%20Dance%20-%20J%20E%20Sunde.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d0000b273e90a5ea53f395e27ae6f5bda",
     featured: true
   },
   {
@@ -3876,7 +3876,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYalan%20mi%20-%20Ozcan%20Deniz.mp3?versionId=",
-    cover: "",
+    cover: "https://i.ytimg.com/vi/8lAuFzeqDSA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgXSg-MA8=&rs=AOn4CLBEg7yFYcp5Dh5pwBQQ24hQvMZ1wQ",
     featured: true
   },
   {
@@ -3886,7 +3886,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamzaboun%20-%20Homayra.mp3?versionId=",
-    cover: "",
+    cover: "https://i.pinimg.com/736x/51/dd/9d/51dd9d737f4d223c477e7649065d0546.jpg",
     featured: true
   },
   {
@@ -3896,7 +3896,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOnce%20Upon%20A%20Dream%20-%20Lana%20Del%20Rey.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/d6cfdd01363d2c96b268b2f219b15fd7.1000x1000x1.jpg",
     featured: true
   },
   {
@@ -3906,7 +3906,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBe%20Man%20Nago%20-%20Dariush.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/40f71de136e66dfe6acea077b7b03e9a.599x599x1.jpg",
     featured: true
   },
   {
@@ -3916,7 +3916,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAyrilik%20-%20Selda%20Ba%C4%9Fcan.mp3?versionId=",
-    cover: "",
+    cover: "https://img.youtube.com/vi/o5v3IXJaGNk/maxresdefault.jpg",
     featured: true
   },
   {
