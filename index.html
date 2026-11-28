@@ -6182,6 +6182,7 @@ function updateTrackCoverImage(image, source, visibleClass = null, opacity = "1"
    پس همان element را نگه می‌داریم، pause/load دستی نمی‌زنیم
    و play() را بلافاصله در همان لحظه صدا می‌زنیم. */
 let userPaused = false;
+let forcedTarget = null;
 let lastSwitchAt = 0;
 let resumeTries = 0;
 
@@ -6397,6 +6398,13 @@ audioPlayer.addEventListener("pause", function() {
 });
 
 audioPlayer.addEventListener("ended", function() {
+  // «بعدی/قبلی» دستی: از همان مسیر پایان طبیعی آهنگ می‌رویم تا کارت لاک‌اسکرین نپرد
+  if (forcedTarget !== null) {
+    const target = forcedTarget;
+    forcedTarget = null;
+    setPlayerTrack(target, true, activePlaybackIndices);
+    return;
+  }
   if (repeatEnabled) {
     audioPlayer.currentTime = 0;
     audioPlayer.play().catch(() => {});
@@ -7083,6 +7091,21 @@ repeatBtn.addEventListener("click", function() {
 // some Android Chrome versions pause the player after a next/previous action.
 function playMediaSessionTrack(index) {
   if (!Number.isInteger(index) || !songCatalog[index]) return;
+  const d = audioPlayer.duration;
+  // آهنگ در حال پخش را به انتها می‌بریم تا «ended» طبیعی رخ دهد؛ این مسیر کارت نوتیفیکیشن را نگه می‌دارد
+  if (!audioPlayer.paused && Number.isFinite(d) && d > 1) {
+    forcedTarget = index;
+    try { audioPlayer.currentTime = d; } catch (e) { forcedTarget = null; }
+    if (forcedTarget === index) {
+      setTimeout(() => {
+        if (forcedTarget === index) {
+          forcedTarget = null;
+          setPlayerTrack(index, true, activePlaybackIndices);
+        }
+      }, 1500);
+      return;
+    }
+  }
   setPlayerTrack(index, true, activePlaybackIndices);
 }
 
