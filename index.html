@@ -6101,7 +6101,7 @@ function updateTaninfyPositionState() {
 if ("mediaSession" in navigator) {
   const set = (name, fn) => { try { navigator.mediaSession.setActionHandler(name, fn); } catch (e) {} };
   set("play", () => { if (currentTrackIndex >= 0) audioPlayer.play().catch(() => {}); });
-  set("pause", () => audioPlayer.pause());
+  set("pause", () => { userPaused = true; audioPlayer.pause(); });
   set("previoustrack", () => advanceMediaSessionTrack(-1));
   set("nexttrack", () => advanceMediaSessionTrack(1));
   set("seekbackward", d => { audioPlayer.currentTime = Math.max(0, audioPlayer.currentTime - ((d && d.seekOffset) || 10)); });
@@ -6143,6 +6143,10 @@ function updateTrackCoverImage(image, source, visibleClass = null, opacity = "1"
    نکته مهم: وقتی صفحه خاموش است، فقط همین یک audio element زنده می‌ماند.
    پس همان element را نگه می‌داریم، pause/load دستی نمی‌زنیم
    و play() را بلافاصله در همان لحظه صدا می‌زنیم. */
+let userPaused = false;
+let lastSwitchAt = 0;
+let resumeTries = 0;
+
 function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   if (!songCatalog.length || !songCatalog[index]) return;
 
@@ -6188,6 +6192,9 @@ function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   setLoadingState(true);
 
   isSwitching = true;
+  userPaused = !autoplay;
+  lastSwitchAt = Date.now();
+  resumeTries = 0;
   audioPlayer.preload = "auto";
   audioPlayer.src = track.src || "";   // تغییر src خودش load می‌کند
 
@@ -6247,6 +6254,7 @@ mainPlay.addEventListener("click", async function(event) {
     try { await audioPlayer.play(); }
     catch (error) { nowArtist.textContent = "لینک مستقیم فایل صوتی معتبر نیست"; }
   } else {
+    userPaused = true;
     audioPlayer.pause();
   }
 });
@@ -6301,9 +6309,13 @@ audioPlayer.addEventListener("loadedmetadata", function() {
   updateTaninfyPositionState();
 });
 audioPlayer.addEventListener("timeupdate", maybeRecordMeaningfulListen);
-audioPlayer.addEventListener("canplay", function() { setLoadingState(false); });
+audioPlayer.addEventListener("canplay", function() {
+  setLoadingState(false);
+  if (!userPaused && audioPlayer.paused && currentTrackIndex >= 0) audioPlayer.play().catch(() => {});
+});
 
 audioPlayer.addEventListener("play", function() {
+  userPaused = false;
   updateTaninfyPlaybackState();
   setLoadingState(false);
   playIcon.textContent = "Ⅱ";
@@ -6320,6 +6332,14 @@ audioPlayer.addEventListener("playing", function() {
 });
 
 audioPlayer.addEventListener("pause", function() {
+  // اگر مرورگر هنگام عوض شدن آهنگ (مثلاً با صفحه خاموش) خودش pause زد، دوباره پخش کن
+  if (!userPaused && !audioPlayer.ended && currentTrackIndex >= 0 &&
+      Date.now() - lastSwitchAt < 15000 && resumeTries < 5) {
+    resumeTries++;
+    setTimeout(() => {
+      if (!userPaused && audioPlayer.paused) audioPlayer.play().catch(() => {});
+    }, 150);
+  }
   // pause لحظه‌ای هنگام عوض شدن آهنگ یا پایان آهنگ را به نوتیفیکیشن گزارش نکن
   if (!isSwitching && !audioPlayer.ended) {
     updateTaninfyPlaybackState();
@@ -6924,7 +6944,7 @@ fullPlayer.addEventListener("click", function(event) {
 
 fullPlayBtn.addEventListener("click", function() {
   if (audioPlayer.paused) audioPlayer.play().catch(() => {});
-  else audioPlayer.pause();
+  else { userPaused = true; audioPlayer.pause(); }
 });
 
 function updateFullPlayButton() {
