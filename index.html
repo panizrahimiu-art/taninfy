@@ -6062,14 +6062,16 @@ function setLoadingState(loading) {
 function updateTaninfyMediaSession(track) {
   if (!("mediaSession" in navigator) || !track) return;
   try {
-    const artwork = String(track.cover || "").trim();
+    let artwork = String(track.cover || "").trim();
+    if (artwork) { try { artwork = new URL(artwork, location.href).href; } catch (e) {} }
     navigator.mediaSession.metadata = new MediaMetadata({
       title: track.title || "بدون نام",
       artist: track.artist || "هنرمند نامشخص",
       album: track.album || "طنین‌فای",
       artwork: artwork ? [
         { src: artwork, sizes: "96x96" },
-        { src: artwork, sizes: "192x192" },
+        { src: artwork, sizes: "128x128" },
+        { src: artwork, sizes: "256x256" },
         { src: artwork, sizes: "512x512" }
       ] : []
     });
@@ -6312,6 +6314,7 @@ audioPlayer.addEventListener("play", function() {
 audioPlayer.addEventListener("playing", function() {
   retryCount = 0;
   isSwitching = false;
+  if (currentTrackIndex >= 0) updateTaninfyMediaSession(songCatalog[currentTrackIndex]);
   updateTaninfyPlaybackState();
   updateTaninfyPositionState();
 });
