@@ -5971,12 +5971,14 @@ let currentTrackIndex = -1;
 let isLoadingTrack = false;
 let trackedPlayIndex = -1;
 let trackedPlayRecorded = false;
+let isSwitching = false;      // وسط عوض شدن آهنگ هستیم (pause موقت را نادیده بگیر)
+let retryCount = 0;           // تعداد تلاش مجدد برای آهنگ فعلی
+let stallTimer = null;
 
-/* Active playback context: null = global library, array = current playlist. */
+/* null = کل کتابخانه، آرایه = پلی‌لیست/علاقه‌مندی فعلی */
 let activePlaybackIndices = null;
 let activeContextIsGlobal = false;
 
-/* Random queue of the whole library; the chosen song always plays first. */
 function buildShuffledLibraryQueue(firstIndex) {
   const rest = songCatalog.map((_, i) => i).filter(i => i !== firstIndex);
   for (let i = rest.length - 1; i > 0; i--) {
@@ -6007,56 +6009,41 @@ function maybeRecordMeaningfulListen() {
     }
   }
 }
+
+/* ---------- بافر ---------- */
 let bufferAnimationFrame = null;
 
 function setBufferProgress(percent) {
   if (!bufferRingProgress) return;
   const circumference = 106.81;
   const safePercent = Math.max(0, Math.min(100, percent));
-  bufferRingProgress.style.strokeDashoffset =
-    circumference - (circumference * safePercent / 100);
+  bufferRingProgress.style.strokeDashoffset = circumference - (circumference * safePercent / 100);
 }
 
 function updateBufferProgress() {
-  if (!audioPlayer.duration || !audioPlayer.buffered.length) {
-    setBufferProgress(0);
-    return;
-  }
-
+  if (!audioPlayer.duration || !audioPlayer.buffered.length) { setBufferProgress(0); return; }
   let bufferedEnd = 0;
   for (let i = 0; i < audioPlayer.buffered.length; i++) {
-    if (audioPlayer.buffered.end(i) > bufferedEnd) {
-      bufferedEnd = audioPlayer.buffered.end(i);
-    }
+    if (audioPlayer.buffered.end(i) > bufferedEnd) bufferedEnd = audioPlayer.buffered.end(i);
   }
-
-  const percent = (bufferedEnd / audioPlayer.duration) * 100;
-  setBufferProgress(percent);
+  setBufferProgress((bufferedEnd / audioPlayer.duration) * 100);
 }
 
 function startBufferProgress() {
   stopBufferProgress();
-
   const loop = () => {
     updateBufferProgress();
-    if (isLoadingTrack) {
-      bufferAnimationFrame = requestAnimationFrame(loop);
-    }
+    if (isLoadingTrack) bufferAnimationFrame = requestAnimationFrame(loop);
   };
-
   bufferAnimationFrame = requestAnimationFrame(loop);
 }
 
 function stopBufferProgress() {
-  if (bufferAnimationFrame) {
-    cancelAnimationFrame(bufferAnimationFrame);
-    bufferAnimationFrame = null;
-  }
+  if (bufferAnimationFrame) { cancelAnimationFrame(bufferAnimationFrame); bufferAnimationFrame = null; }
 }
 
 function setLoadingState(loading) {
   isLoadingTrack = loading;
-
   if (loading) {
     player.classList.add("is-buffering");
     mainPlay.disabled = false;
@@ -6071,61 +6058,62 @@ function setLoadingState(loading) {
   }
 }
 
-// Android Chrome lock-screen / notification media controls (Media Session API)
+/* ---------- Media Session (نوتیفیکیشن / قفل صفحه) ---------- */
 function updateTaninfyMediaSession(track) {
-  if (!('mediaSession' in navigator) || !track) return;
+  if (!("mediaSession" in navigator) || !track) return;
   try {
-    const artwork = String(track.cover || '').trim();
-    const metadata = {
-      title: track.title || 'بدون نام',
-      artist: track.artist || 'هنرمند نامشخص',
-      album: track.album || 'طنین‌فای',
+    const artwork = String(track.cover || "").trim();
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: track.title || "بدون نام",
+      artist: track.artist || "هنرمند نامشخص",
+      album: track.album || "طنین‌فای",
       artwork: artwork ? [
-        { src: artwork, sizes: '96x96' },
-        { src: artwork, sizes: '192x192' },
-        { src: artwork, sizes: '512x512' }
+        { src: artwork, sizes: "96x96" },
+        { src: artwork, sizes: "192x192" },
+        { src: artwork, sizes: "512x512" }
       ] : []
-    };
-    navigator.mediaSession.metadata = new MediaMetadata(metadata);
+    });
   } catch (error) {
-    console.warn('Media Session metadata could not be updated:', error);
+    console.warn("Media Session metadata could not be updated:", error);
   }
 }
 
 function updateTaninfyPlaybackState() {
-  if (!('mediaSession' in navigator)) return;
-  try {
-    navigator.mediaSession.playbackState = audioPlayer.paused ? 'paused' : 'playing';
-  } catch (error) {}
+  if (!("mediaSession" in navigator)) return;
+  try { navigator.mediaSession.playbackState = audioPlayer.paused ? "paused" : "playing"; } catch (e) {}
 }
 
-if ('mediaSession' in navigator) {
+function updateTaninfyPositionState() {
+  if (!("mediaSession" in navigator) || !navigator.mediaSession.setPositionState) return;
+  const d = audioPlayer.duration;
+  if (!Number.isFinite(d) || d <= 0) return;
   try {
-    navigator.mediaSession.setActionHandler('play', () => {
-      if (currentTrackIndex >= 0) audioPlayer.play().catch(() => {});
+    navigator.mediaSession.setPositionState({
+      duration: d,
+      playbackRate: audioPlayer.playbackRate || 1,
+      position: Math.min(audioPlayer.currentTime || 0, d)
     });
-    navigator.mediaSession.setActionHandler('pause', () => audioPlayer.pause());
-    navigator.mediaSession.setActionHandler('previoustrack', () => advanceMediaSessionTrack(-1));
-    navigator.mediaSession.setActionHandler('nexttrack', () => advanceMediaSessionTrack(1));
-    navigator.mediaSession.setActionHandler('seekbackward', (details) => {
-      audioPlayer.currentTime = Math.max(0, audioPlayer.currentTime - (details.seekOffset || 10));
-    });
-    navigator.mediaSession.setActionHandler('seekforward', (details) => {
-      if (Number.isFinite(audioPlayer.duration)) {
-        audioPlayer.currentTime = Math.min(audioPlayer.duration, audioPlayer.currentTime + (details.seekOffset || 10));
-      }
-    });
-    navigator.mediaSession.setActionHandler('seekto', (details) => {
-      if (Number.isFinite(audioPlayer.duration) && Number.isFinite(details.seekTime)) {
-        audioPlayer.currentTime = Math.max(0, Math.min(audioPlayer.duration, details.seekTime));
-      }
-    });
-  } catch (error) {
-    console.warn('Some media session actions are not supported:', error);
-  }
+  } catch (e) {}
 }
 
-// Prevent a delayed image load from the previous track replacing the current cover.
+if ("mediaSession" in navigator) {
+  const set = (name, fn) => { try { navigator.mediaSession.setActionHandler(name, fn); } catch (e) {} };
+  set("play", () => { if (currentTrackIndex >= 0) audioPlayer.play().catch(() => {}); });
+  set("pause", () => audioPlayer.pause());
+  set("previoustrack", () => advanceMediaSessionTrack(-1));
+  set("nexttrack", () => advanceMediaSessionTrack(1));
+  set("seekbackward", d => { audioPlayer.currentTime = Math.max(0, audioPlayer.currentTime - ((d && d.seekOffset) || 10)); });
+  set("seekforward", d => {
+    if (Number.isFinite(audioPlayer.duration))
+      audioPlayer.currentTime = Math.min(audioPlayer.duration, audioPlayer.currentTime + ((d && d.seekOffset) || 10));
+  });
+  set("seekto", d => {
+    if (Number.isFinite(audioPlayer.duration) && d && Number.isFinite(d.seekTime))
+      audioPlayer.currentTime = Math.max(0, Math.min(audioPlayer.duration, d.seekTime));
+  });
+}
+
+/* ---------- کاور ---------- */
 function updateTrackCoverImage(image, source, visibleClass = null, opacity = "1") {
   if (!image) return;
   const url = String(source || "").trim();
@@ -6134,10 +6122,7 @@ function updateTrackCoverImage(image, source, visibleClass = null, opacity = "1"
   image.style.opacity = "0";
   if (visibleClass) image.classList.remove(visibleClass);
 
-  if (!url || url.includes("DIRECT-COVER-IMAGE-URL")) {
-    image.removeAttribute("src");
-    return;
-  }
+  if (!url || url.includes("DIRECT-COVER-IMAGE-URL")) { image.removeAttribute("src"); return; }
 
   image.onload = function () {
     if (image.dataset.coverRequestId !== requestId) return;
@@ -6152,6 +6137,10 @@ function updateTrackCoverImage(image, source, visibleClass = null, opacity = "1"
   image.src = url;
 }
 
+/* ---------- تعویض آهنگ ----------
+   نکته مهم: وقتی صفحه خاموش است، فقط همین یک audio element زنده می‌ماند.
+   پس همان element را نگه می‌داریم، pause/load دستی نمی‌زنیم
+   و play() را بلافاصله در همان لحظه صدا می‌زنیم. */
 function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   if (!songCatalog.length || !songCatalog[index]) return;
 
@@ -6168,7 +6157,6 @@ function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   if (activePlaybackIndices) {
     activeContextIsGlobal = keepGlobalQueue;
   } else {
-    // No playlist/favorites context: play the whole library in random order.
     activePlaybackIndices = buildShuffledLibraryQueue(index);
     activeContextIsGlobal = true;
   }
@@ -6176,18 +6164,17 @@ function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   currentTrackIndex = index;
   trackedPlayIndex = index;
   trackedPlayRecorded = false;
+  retryCount = 0;
+  clearTimeout(stallTimer);
+
   const track = songCatalog[index];
   updateTaninfyMediaSession(track);
 
   nowTitle.textContent = track.title || "بدون نام";
   nowArtist.textContent = track.artist || "هنرمند نامشخص";
-
   updateTrackCoverImage(miniPlayerCover, track.cover, "has-cover");
-
   player.classList.add("visible");
 
-  // If the large player is already open, refresh its song information
-  // immediately when the track changes.
   if (typeof fullPlayer !== "undefined" && fullPlayer.classList.contains("active")) {
     openFullPlayer(track);
   }
@@ -6198,45 +6185,34 @@ function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   fullDuration.textContent = "0:00";
   setLoadingState(true);
 
-  audioPlayer.pause();
+  isSwitching = true;
   audioPlayer.preload = "auto";
-  audioPlayer.src = track.src || "";
-  audioPlayer.load();
-  preloadAdjacentTrack();
+  audioPlayer.src = track.src || "";   // تغییر src خودش load می‌کند
 
   updateTrackButtons();
 
-  if (autoplay) {
-    audioPlayer.play().catch(() => {
-      setLoadingState(false);
-      nowArtist.textContent = "برای پخش، لینک مستقیم فایل صوتی را بررسی کن";
+  if (!autoplay) { isSwitching = false; return; }
+
+  const attempt = audioPlayer.play();
+  if (attempt && typeof attempt.then === "function") {
+    attempt.then(() => { isSwitching = false; }).catch(err => {
+      isSwitching = false;
+      if (err && err.name === "AbortError") return;   // آهنگ دیگری جایش آمده
+      // مرورگر رد کرد؛ به‌محض آماده شدن یک بار دیگر امتحان کن
+      const expected = index;
+      audioPlayer.addEventListener("canplay", () => {
+        if (currentTrackIndex !== expected) return;
+        audioPlayer.play().catch(() => setLoadingState(false));
+      }, { once: true });
     });
+  } else {
+    isSwitching = false;
   }
 }
 
-let preloadedAudio = null;
-let preloadedTrackIndex = -1;
-
-function preloadAdjacentTrack() {
-  const playbackIndices = getActivePlaybackIndices();
-  if (!playbackIndices.length || currentTrackIndex < 0) return;
-
-  const position = playbackIndices.indexOf(currentTrackIndex);
-  if (position < 0) return;
-
-  const nextIndex = playbackIndices[(position + 1) % playbackIndices.length];
-  const nextTrack = songCatalog[nextIndex];
-  if (!nextTrack || !nextTrack.src || nextIndex === currentTrackIndex) return;
-
-  if (preloadedTrackIndex === nextIndex && preloadedAudio) return;
-  try {
-    preloadedAudio = new Audio();
-    preloadedAudio.preload = "auto";
-    preloadedAudio.src = nextTrack.src;
-    preloadedAudio.load();
-    preloadedTrackIndex = nextIndex;
-  } catch (e) {}
-}
+/* پیش‌بارگذاری حذف شد: یک Audio جدا پهنای باند را می‌خورد و در پس‌زمینه
+   باعث خالی شدن بافر آهنگ اصلی می‌شد. تابع برای سازگاری خالی ماند. */
+function preloadAdjacentTrack() {}
 
 function updateTrackButtons() {
   document.querySelectorAll("#trackList .track").forEach(row => {
@@ -6254,28 +6230,20 @@ function updateTrackButtons() {
 }
 
 trackList.addEventListener("click", function(event) {
-  const heartButton = event.target.closest(".heart-btn");
-  if (heartButton) return;
-
+  if (event.target.closest(".heart-btn")) return;
   const row = event.target.closest(".track");
   if (!row) return;
-
   const index = Number(row.dataset.songIndex);
   if (!Number.isInteger(index) || !songCatalog[index]) return;
-
   setPlayerTrack(index, true);
 });
 
 mainPlay.addEventListener("click", async function(event) {
   event.stopPropagation();
   if (currentTrackIndex < 0) return;
-
   if (audioPlayer.paused) {
-    try {
-      await audioPlayer.play();
-    } catch (error) {
-      nowArtist.textContent = "لینک مستقیم فایل صوتی معتبر نیست";
-    }
+    try { await audioPlayer.play(); }
+    catch (error) { nowArtist.textContent = "لینک مستقیم فایل صوتی معتبر نیست"; }
   } else {
     audioPlayer.pause();
   }
@@ -6283,35 +6251,55 @@ mainPlay.addEventListener("click", async function(event) {
 
 previousTrack.addEventListener("click", function() {
   if (shuffleEnabled) { playPreviousShuffleTrack(); return; }
-  const playbackIndices = getActivePlaybackIndices();
-  if (!playbackIndices.length) return;
-
-  const position = playbackIndices.indexOf(currentTrackIndex);
-  const previousPosition = position <= 0 ? playbackIndices.length - 1 : position - 1;
-  setPlayerTrack(playbackIndices[previousPosition], true, activePlaybackIndices);
+  const list = getActivePlaybackIndices();
+  if (!list.length) return;
+  const pos = list.indexOf(currentTrackIndex);
+  setPlayerTrack(list[pos <= 0 ? list.length - 1 : pos - 1], true, activePlaybackIndices);
 });
 
 nextTrack.addEventListener("click", function() {
-  const playbackIndices = getActivePlaybackIndices();
-  if (!playbackIndices.length) return;
-
-  const position = playbackIndices.indexOf(currentTrackIndex);
-  const nextPosition = position < 0 || position >= playbackIndices.length - 1 ? 0 : position + 1;
-  setPlayerTrack(playbackIndices[nextPosition], true, activePlaybackIndices);
+  const list = getActivePlaybackIndices();
+  if (!list.length) return;
+  const pos = list.indexOf(currentTrackIndex);
+  setPlayerTrack(list[pos < 0 || pos >= list.length - 1 ? 0 : pos + 1], true, activePlaybackIndices);
 });
 
+/* ---------- بازیابی بعد از قطعی شبکه ---------- */
+function reloadKeepingTime() {
+  if (currentTrackIndex < 0) return;
+  const t = audioPlayer.currentTime || 0;
+  isSwitching = true;
+  audioPlayer.addEventListener("loadedmetadata", () => {
+    try { if (t > 0) audioPlayer.currentTime = t; } catch (_) {}
+    audioPlayer.play().catch(() => {}).finally(() => { isSwitching = false; });
+  }, { once: true });
+  audioPlayer.load();
+}
+
+["waiting", "stalled"].forEach(ev => audioPlayer.addEventListener(ev, () => {
+  if (currentTrackIndex < 0 || audioPlayer.paused) return;
+  clearTimeout(stallTimer);
+  stallTimer = setTimeout(() => {
+    if (!audioPlayer.paused && audioPlayer.readyState < 3 && retryCount < 3) {
+      retryCount++;
+      reloadKeepingTime();
+    }
+  }, 8000);
+}));
+["playing", "ended", "emptied"].forEach(ev =>
+  audioPlayer.addEventListener(ev, () => clearTimeout(stallTimer)));
+
+/* ---------- رویدادهای audio ---------- */
 audioPlayer.addEventListener("loadstart", function() {
   if (currentTrackIndex >= 0) setLoadingState(true);
 });
-
 audioPlayer.addEventListener("progress", updateBufferProgress);
-
-audioPlayer.addEventListener("loadedmetadata", updateBufferProgress);
-audioPlayer.addEventListener("timeupdate", maybeRecordMeaningfulListen);
-
-audioPlayer.addEventListener("canplay", function() {
-  setLoadingState(false);
+audioPlayer.addEventListener("loadedmetadata", function() {
+  updateBufferProgress();
+  updateTaninfyPositionState();
 });
+audioPlayer.addEventListener("timeupdate", maybeRecordMeaningfulListen);
+audioPlayer.addEventListener("canplay", function() { setLoadingState(false); });
 
 audioPlayer.addEventListener("play", function() {
   updateTaninfyPlaybackState();
@@ -6321,9 +6309,17 @@ audioPlayer.addEventListener("play", function() {
   updateFullPlayButton();
 });
 
-audioPlayer.addEventListener("pause", function() {
+audioPlayer.addEventListener("playing", function() {
+  retryCount = 0;
+  isSwitching = false;
   updateTaninfyPlaybackState();
-  if (!audioPlayer.ended) {
+  updateTaninfyPositionState();
+});
+
+audioPlayer.addEventListener("pause", function() {
+  // pause لحظه‌ای هنگام عوض شدن آهنگ یا پایان آهنگ را به نوتیفیکیشن گزارش نکن
+  if (!isSwitching && !audioPlayer.ended) {
+    updateTaninfyPlaybackState();
     player.classList.remove("is-buffering");
   }
   playIcon.textContent = "▶";
@@ -6332,19 +6328,16 @@ audioPlayer.addEventListener("pause", function() {
 });
 
 audioPlayer.addEventListener("ended", function() {
-  updateTaninfyPlaybackState();
   if (repeatEnabled) {
     audioPlayer.currentTime = 0;
     audioPlayer.play().catch(() => {});
     return;
   }
 
-  if (shuffleEnabled) {
-    playRandomTrack();
-    return;
-  }
+  if (shuffleEnabled) { playRandomTrack(); return; }
 
   if (window.taninfySettings && window.taninfySettings.autoplay === false) {
+    updateTaninfyPlaybackState();
     setLoadingState(false);
     playIcon.textContent = "▶";
     updateTrackButtons();
@@ -6352,22 +6345,21 @@ audioPlayer.addEventListener("ended", function() {
     return;
   }
 
-  const playbackIndices = getActivePlaybackIndices();
-  const position = playbackIndices.indexOf(currentTrackIndex);
+  const list = getActivePlaybackIndices();
+  const pos = list.indexOf(currentTrackIndex);
 
-  if (position >= 0 && position < playbackIndices.length - 1) {
-    setPlayerTrack(playbackIndices[position + 1], true, activePlaybackIndices);
-  } else if (position === playbackIndices.length - 1 && Array.isArray(activePlaybackIndices)) {
+  if (pos >= 0 && pos < list.length - 1) {
+    setPlayerTrack(list[pos + 1], true, activePlaybackIndices);
+  } else if (pos === list.length - 1 && Array.isArray(activePlaybackIndices)) {
     if (activeContextIsGlobal) {
-      // Library queue finished: start a fresh random round.
       const pool = songCatalog.map((_, i) => i).filter(i => i !== currentTrackIndex);
       const pick = pool.length ? pool[Math.floor(Math.random() * pool.length)] : currentTrackIndex;
       setPlayerTrack(pick, true, null);
     } else {
-      // Playlist playback stays inside the playlist and loops to its first song.
-      setPlayerTrack(playbackIndices[0], true, activePlaybackIndices);
+      setPlayerTrack(list[0], true, activePlaybackIndices);
     }
   } else {
+    updateTaninfyPlaybackState();
     setLoadingState(false);
     playIcon.textContent = "▶";
     updateTrackButtons();
@@ -6375,10 +6367,16 @@ audioPlayer.addEventListener("ended", function() {
 });
 
 audioPlayer.addEventListener("error", function() {
-  setLoadingState(false);
-  if (currentTrackIndex >= 0) {
-    nowArtist.textContent = "خطا در دسترسی به فایل صوتی؛ لینک را بررسی کن";
+  if (currentTrackIndex < 0) return;
+  // یک تا دو بار دوباره تلاش کن، بعد خطا نشان بده
+  if (retryCount < 2) {
+    retryCount++;
+    reloadKeepingTime();
+    return;
   }
+  isSwitching = false;
+  setLoadingState(false);
+  nowArtist.textContent = "خطا در دسترسی به فایل صوتی؛ لینک را بررسی کن";
 });
 
 
@@ -7016,29 +7014,7 @@ repeatBtn.addEventListener("click", function() {
 // some Android Chrome versions pause the player after a next/previous action.
 function playMediaSessionTrack(index) {
   if (!Number.isInteger(index) || !songCatalog[index]) return;
-
-  const expectedIndex = index;
-  setPlayerTrack(index, false, activePlaybackIndices);
-
-  const resumeNewTrack = () => {
-    if (currentTrackIndex !== expectedIndex) return;
-    audioPlayer.play().then(() => {
-      updateTaninfyPlaybackState();
-      updateTrackButtons();
-      updateFullPlayButton();
-    }).catch((error) => {
-      // Ignore a stale play request if another track was selected meanwhile.
-      if (currentTrackIndex === expectedIndex && error && error.name !== 'AbortError') {
-        console.warn('Media Session could not resume the next track:', error);
-      }
-    });
-  };
-
-  if (audioPlayer.readyState >= 3) {
-    resumeNewTrack();
-  } else {
-    audioPlayer.addEventListener('canplay', resumeNewTrack, { once: true });
-  }
+  setPlayerTrack(index, true, activePlaybackIndices);
 }
 
 function advanceMediaSessionTrack(direction) {
