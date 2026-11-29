@@ -4455,6 +4455,11 @@ body.light-theme .home-artist-photo{border-color:rgba(140,40,67,.22);background:
       <h1>هنرمندان</h1>
       <p class="artists-intro">خواننده‌ها و هنرمندان Taninfy را کشف کن؛ برای دیدن آهنگ‌ها وارد پروفایل هر هنرمند شو.</p>
     </div>
+    <div class="artists-search" role="search">
+      <svg class="artists-search-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+      <input id="artistSearchInput" type="search" placeholder="جستجوی هنرمند..." autocomplete="off" spellcheck="false" aria-label="جستجوی هنرمند">
+      <button id="artistSearchClear" class="artists-search-clear" type="button" aria-label="پاک کردن جستجو" hidden>×</button>
+    </div>
     <div class="artist-directory" id="artistDirectory"></div>
   </div>
 </section>
@@ -5664,18 +5669,43 @@ function getArtists() {
   return [...map.values()].map(artist => ({ ...artist, albums: [...artist.albums.values()] }));
 }
 
+function normalizeArtistSearch(value) {
+  return String(value || "")
+    .toLocaleLowerCase()
+    .replace(/ي/g, "ی").replace(/ك/g, "ک")
+    .replace(/[\u064B-\u065F\u0640]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function renderArtistDirectory() {
   const box = document.getElementById("artistDirectory");
   if (!box) return;
-  const artists = getArtists();
+  const allArtists = getArtists();
   box.innerHTML = "";
 
-  if (!artists.length) {
+  if (!allArtists.length) {
     box.innerHTML = '<p class="form-note">هنوز هنرمندی به کتابخانه Taninfy اضافه نشده است.</p>';
     return;
   }
 
-  artists.sort((a, b) => a.name.localeCompare(b.name, "fa")).forEach(artist => {
+  // Alphabetical (A-Z first, then Persian), ignoring case
+  const collator = new Intl.Collator(["en", "fa"], { sensitivity: "base", numeric: true, ignorePunctuation: true });
+  const searchInput = document.getElementById("artistSearchInput");
+  const query = normalizeArtistSearch(searchInput ? searchInput.value : "");
+  const clearBtn = document.getElementById("artistSearchClear");
+  if (clearBtn) clearBtn.hidden = !query;
+
+  const artists = allArtists
+    .filter(a => !query || normalizeArtistSearch(a.name).includes(query))
+    .sort((a, b) => collator.compare(a.name, b.name));
+
+  if (!artists.length) {
+    box.innerHTML = '<p class="artist-directory-empty">هنرمندی با این نام پیدا نشد.</p>';
+    return;
+  }
+
+  artists.forEach(artist => {
     const card = document.createElement("div");
     card.className = "artist-directory-card";
     const photoWrap = document.createElement("div");
@@ -7176,6 +7206,13 @@ renderFavorites();
 renderFavoriteArtists();
 renderArtistDirectory();
 syncHearts();
+
+document.getElementById("artistSearchInput")?.addEventListener("input", () => renderArtistDirectory());
+document.getElementById("artistSearchClear")?.addEventListener("click", () => {
+  const input = document.getElementById("artistSearchInput");
+  if (input) { input.value = ""; input.focus(); }
+  renderArtistDirectory();
+});
 
 </script>
 
@@ -9259,6 +9296,27 @@ body.light-theme .playlist-detail-song.is-playing .playlist-detail-song-play{col
      </script>). To revert: delete it.
      Needs: new Firestore rule for artistFollowers (see the chat message).
 ====================================================================== -->
+<style id="txArtistsExtraStyle">
+/* artists page search */
+.artists-search{position:relative;max-width:540px;margin:4px 0 26px}
+.artists-search input{width:100%;height:52px;border-radius:999px;border:1px solid rgba(213,160,173,.26);background:rgba(255,255,255,.05);
+  color:#f8f1f3;padding:0 50px 0 46px;font:inherit;font-size:15px;outline:0;direction:rtl;-webkit-appearance:none;appearance:none;
+  transition:border-color .2s,background .2s,box-shadow .2s}
+.artists-search input::placeholder{color:#8f8086}
+.artists-search input:focus{border-color:#d5a0ad;background:rgba(213,160,173,.08);box-shadow:0 0 0 4px rgba(213,160,173,.14)}
+.artists-search input::-webkit-search-cancel-button{display:none}
+.artists-search-ic{position:absolute;right:18px;top:50%;width:20px;height:20px;margin-top:-10px;fill:none;stroke:#a6536b;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.artists-search-clear{position:absolute;left:10px;top:50%;width:32px;height:32px;margin-top:-16px;border:0;border-radius:50%;background:rgba(255,255,255,.08);color:#f8f1f3;font-size:20px;line-height:1;cursor:pointer}
+.artists-search-clear:hover{background:rgba(213,160,173,.25)}
+.artists-search-clear[hidden]{display:none}
+.artist-directory-empty{grid-column:1/-1;text-align:center;color:#a99ba1;padding:40px 10px;font-size:14px}
+body.light-theme .artists-search input{background:#fff;color:#34232a;border-color:rgba(74,35,49,.18)}
+body.light-theme .artists-search input:focus{background:#fff;border-color:#8c2843;box-shadow:0 0 0 4px rgba(140,40,67,.12)}
+body.light-theme .artists-search-clear{background:rgba(74,35,49,.08);color:#34232a}
+body.light-theme .artist-directory-empty{color:#796b71}
+/* artist page: shuffle button next to follow / ⋯ */
+.txa-round svg.tx-stroke{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
 <style id="txaStyle">
 #artistProfile.txa{
   --a:var(--pink,#d5a0ad);
@@ -9503,6 +9561,7 @@ window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
     play:'<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6a.9.9 0 0 0 1.37.77l10.8-6.8a.9.9 0 0 0 0-1.54L9.37 4.43A.9.9 0 0 0 8 5.2z"/></svg>',
     pause:'<svg viewBox="0 0 24 24"><rect x="6" y="4.5" width="4.4" height="15" rx="1.5"/><rect x="13.6" y="4.5" width="4.4" height="15" rx="1.5"/></svg>',
     dots:'<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>',
+    shuffle:'<svg class="tx-stroke" viewBox="0 0 24 24"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg>',
     more:'<svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18.5" cy="12" r="1.8"/></svg>',
     check:'<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
     plus:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
@@ -9531,6 +9590,7 @@ window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
           '<div class="txa-stats" id="txaStats"></div>'+
           '<div class="txa-actions">'+
             '<button class="txa-follow" id="txaFollow" type="button"></button>'+
+            '<button class="txa-round" id="txaShuffle" type="button" aria-label="پخش تصادفی آهنگ‌های این هنرمند" title="پخش تصادفی">'+I.shuffle+'</button>'+
             '<button class="txa-round" id="txaShare" type="button" aria-label="اشتراک‌گذاری پروفایل">'+I.more+'</button>'+
           '</div>'+
         '</div>'+
@@ -9575,6 +9635,7 @@ window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
   function renderStats(){
     var n = cur.artist.songs.length;
     var f = cur.followers==null ? "…" : fa(cur.followers);
+    $("txaShuffle").style.display = n ? "" : "none";
     $("txaStats").innerHTML = '<span>'+f+' دنبال‌کننده</span><i></i><span>'+fa(n)+' آهنگ</span>';
     var facts = $("txaFacts");
     var rows = '<li>'+I.note+'<span><b>'+fa(n)+'</b> آهنگ</span></li>'+
@@ -9738,6 +9799,18 @@ window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
     if(cur && cur.key===key) await refreshCount();
     btn.disabled = false;
     if(typeof showSuccessCheck==="function") showSuccessCheck(after ? "دنبال شد" : "دنبال کردن لغو شد");
+  });
+
+  /* shuffle play: only this artist's songs */
+  $("txaShuffle").addEventListener("click", function(){
+    if(!cur) return;
+    var ctx = [];
+    cur.artist.songs.forEach(function(x){ if(x && x.song && ctx.indexOf(x.index)<0) ctx.push(x.index); });
+    if(!ctx.length) return;
+    var pick = ctx[Math.floor(Math.random()*ctx.length)];
+    setPlayerTrack(pick, true, ctx);          // queue = this artist's songs only
+    playbackMode = 1; applyPlaybackMode();    // shuffle on, rebuilt from the artist's queue
+    if(typeof showSuccessCheck==="function") showSuccessCheck("پخش تصادفی: "+cur.artist.name);
   });
 
   $("txaShare").addEventListener("click", async function(){
