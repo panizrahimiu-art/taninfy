@@ -775,7 +775,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "",
     language: "فارسی",
-    src: "https://irsv.upmusics.com/AliBZ/Hoomaan%20-%20Akharin%20Shab%20%20(320).mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAkharin%20Shab%20-%20Hoomaan.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.fANlpRrZyB9doGqV7mCLvQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -3919,6 +3919,756 @@ window.TANINFY_SONGS = [
     cover: "https://img.youtube.com/vi/o5v3IXJaGNk/maxresdefault.jpg",
     featured: true
   },
+  {
+    title: "Kucalara Su Sapmisam",
+    artist: "Rashid Behbudov",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKucalara%20Su%20Sapmisam%20-%20Rashid%20Behbudov.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Tuborg",
+    artist: "Mehyad",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTuborg%20-%20Mehyad.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "The Hands Dealt",
+    artist: "Michael Giacchino",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FThe%20Hands%20Dealt%20-%20Michael%20Giacchino.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Favorite",
+    artist: "Isabel LaRosa",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFavorite%20-%20Isabel%20LaRosa.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Gücüm Kalmadı",
+    artist: "Ender Gunduzlu & Metin Arıgul",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FG%C3%BCc%C3%BCm%20Kalmad%C4%B1%20-%20Ender%20Gunduzlu%20&%20Metin%20Ar%C4%B1gul.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  } 
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  }
   {
     title: "",
     artist: "",
