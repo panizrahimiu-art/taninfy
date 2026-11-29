@@ -2760,8 +2760,8 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    title: "The Moody Blues",
-    artist: "Melancholy Man",
+    title: "Melancholy Man",
+    artist: "The Moody Blues",
     genre: "Progressive Rock",
     album: "A Question of Balance",
     language: "انگلیسی",
@@ -3865,7 +3865,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Dont%20Care%20To%20Dance%20-%20J%20E%20Sunde.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNa%20Dige%20Na%20-%20Tik%20Taak.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b273e90a5ea53f395e27ae6f5bda",
     featured: true
   },
