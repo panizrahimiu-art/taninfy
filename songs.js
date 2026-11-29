@@ -2253,10 +2253,10 @@ window.TANINFY_SONGS = [
     title: "Hoveyda",
     artist: "Manoto",
     genre: "Pop",
-    album: "https://th.bing.com/th/id/OIP.jvVHBWAJeF2Y9wkXxKoo7wHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHoveyda%20-%20Manoto.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.jvVHBWAJeF2Y9wkXxKoo7wHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2343,7 +2343,7 @@ window.TANINFY_SONGS = [
     title: "Just A Lil Bit [Remix]",
     artist: "50Cent",
     genre: "Hip-Hop",
-    album: "",
+    album: "The Massacre",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJust%20A%20Lil%20Bit%20%5BRemix%5D-%2050Cent.mp3?versionId=",
     cover: "https://i.discogs.com/_cnWcod72nGIUrQ8niiXjLabKgAHGNvXfdF9hG3luXg/rs:fit/g:sm/q:90/h:582/w:584/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc5ODc0/NC0xMTY1ODA0NzM4/LmpwZWc.jpeg",
@@ -2753,7 +2753,7 @@ window.TANINFY_SONGS = [
     title: "Serenade To Spring",
     artist: "Secret Garden",
     genre: "New Age",
-    album: "",
+    album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSerenade%20To%20Spring%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
@@ -2823,7 +2823,7 @@ window.TANINFY_SONGS = [
     title: "Adagio",
     artist: "Secret Garden",
     genre: "New Age",
-    album: "",
+    album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSecret%20Garden%20-%20Adagio.mp3?versionId=",
     cover: "",
@@ -2863,7 +2863,7 @@ window.TANINFY_SONGS = [
     title: "Pastorale",
     artist: "Secret Garden",
     genre: "New Age",
-    album: "",
+    album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPastorale%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
@@ -3222,9 +3222,9 @@ window.TANINFY_SONGS = [
   {
     title: "Dele Man Migeryad",
     artist: "Homayoun Shajarian",
-    genre: "Pop",
+    genre: "Traditional",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDele%20Man%20Migeryad%20-%20Homayoun%20Shajarian.mp3?versionId=",
     cover: "",
     featured: true
@@ -3234,7 +3234,7 @@ window.TANINFY_SONGS = [
     artist: "Chezile",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBlue%20-%20Chezile.mp3?versionId=",
     cover: "https://tse2.mm.bing.net/th/id/OIP.0jHd6jy3UT0Yu2UXtrcX7wAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3243,8 +3243,8 @@ window.TANINFY_SONGS = [
     title: "Chemtrails Over The Country Club",
     artist: "Lana Del Rey",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Chemtrails over the Country Club",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FChemtrails%20Over%20The%20Country%20Club%20-%20Lana%20Del%20Rey.mp3?versionId=",
     cover: "https://tse2.mm.bing.net/th/id/OIP.kH0cYy8Ot4jefpuNdYkx1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3252,9 +3252,9 @@ window.TANINFY_SONGS = [
   {
     title: "Khatoon",
     artist: "Kayhan Kalhor",
-    genre: "Pop",
+    genre: "Traditional",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhatoon%20-%20Kayhan%20Kalhor.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.BHjDSsKCFmhl3apxD4NMWQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3262,9 +3262,9 @@ window.TANINFY_SONGS = [
   {
     title: "Keshidi Par",
     artist: "Chvrsi",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKeshidi%20Par%20-%20Chvrsi.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b273f0acb0371bd1a05d967c2a05",
     featured: true
@@ -3274,7 +3274,7 @@ window.TANINFY_SONGS = [
     artist: "Aemia",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FStars%20-%20Aemia.mp3?versionId=",
     cover: "https://images.genius.com/6a75d62f247be35b9787e243bd30b039.1000x1000x1.jpg",
     featured: true
@@ -3282,9 +3282,9 @@ window.TANINFY_SONGS = [
   {
     title: "Apocalypse",
     artist: "Cigarettes After Sex",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Dream Pop",
+    album: "Cigarettes After Sex",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCigarettes%20After%20Sex%20-%20Apocalypse.mp3?versionId=",
     cover: "https://i1.sndcdn.com/artworks-000213577767-fbxzyi-t1080x1080.jpg",
     featured: true
@@ -3293,8 +3293,8 @@ window.TANINFY_SONGS = [
     title: "I Will Always Love You",
     artist: "Whitney Houston",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "The Bodyguard (Original Soundtrack Album)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Will%20Always%20Love%20You%20-%20Whitney%20Houston.mp3?versionId=",
     cover: "https://nowmusicwiki.com/images/1/12/Whitney_Houston_-_I_Will_Always_Love_You.jpg",
     featured: true
@@ -3302,9 +3302,9 @@ window.TANINFY_SONGS = [
   {
     title: "Back To Black",
     artist: "Amy Winehouse",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soul",
+    album: "Back to Black",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBack%20To%20Black-%20Amy%20Winehouse.mp3?versionId=",
     cover: "https://static.qobuz.com/images/covers/22/62/0060254746222_600.jpg",
     featured: true
@@ -3314,7 +3314,7 @@ window.TANINFY_SONGS = [
     artist: "Goksel",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAciyor%20-%20Goksel.mp3?versionId=",
     cover: "https://cdn-images.dzcdn.net/images/artist/912798007062f424c7ea2bf585aeeb46/500x500.jpg",
     featured: true
@@ -3323,8 +3323,8 @@ window.TANINFY_SONGS = [
     title: "Ma Meilleure Ennemie",
     artist: "Stromae",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Arcane League of Legends: Season 1 (Soundtrack from the Animated Series)",
+    language: "فرانسوی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FStromae_-_ma_meilleure_ennemie.mp3?versionId=",
     cover: "https://www.symanews.com/wp-content/uploads/2025/01/stromae-pomme-ma-meilleure-ennemie.jpeg",
     featured: true
@@ -3332,9 +3332,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ye Rouzi",
     artist: "Koorosh",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYe%20Rouzi%20-%20Koorosh.mp3?versionId=",
     cover: "https://images.genius.com/4e8fb00cb23759a455e556cce3f9bae3.500x500x1.jpg",
     featured: true
@@ -3342,9 +3342,9 @@ window.TANINFY_SONGS = [
   {
     title: "Hold The Door",
     artist: "Ramin Djawadi",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soundtrack",
+    album: "Game of Thrones: Season 6 (Music from the HBO Series)",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHold%20The%20Door%20-%20Ramin%20Djawadi.mp3?versionId=",
     cover: "",
     featured: true
@@ -3354,7 +3354,7 @@ window.TANINFY_SONGS = [
     artist: "Xaniar Khosravi & Dekamond",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FZadam%20Biroon%20-%20Xaniar%20Khosravi%20&%20Dekamond.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.Mh85h-8uy-JGPRLEtumDtwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3364,7 +3364,7 @@ window.TANINFY_SONGS = [
     artist: "Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMara%20Beboos%20-%20Viguen.mp3?versionId=",
     cover: "https://assets.rjassets.com/static/mp3/viguen-deleh-divaaneh/a73214455666bd4.jpg",
     featured: true
@@ -3372,9 +3372,9 @@ window.TANINFY_SONGS = [
   {
     title: "Berim Baham",
     artist: "Sepehr Khalse",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBerim%20Baham%20-%20Sepehr%20Khalse.mp3?versionId=",
     cover: "https://i.ytimg.com/vi/XwlNyHLYpHo/hqdefault.jpg?sqp=-oaymwEmCOADEOgC8quKqQMa8AEB-AHUA4AC4AOKAgwIABABGGUgZShlMA8=&rs=AOn4CLBT-tFXuIStjD_6OQrHTd4phI_sfg",
     featured: true
@@ -3383,8 +3383,8 @@ window.TANINFY_SONGS = [
     title: "I Hate U I Love U",
     artist: "Gnash & Olivia Brien",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Us",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Hate%20U%20I%20Love%20U%20-%20Gnash%20&%20Olivia%20Brien.mp3?versionId=",
     cover: "https://m.media-amazon.com/images/I/51hIsroVOML.jpg",
     featured: true
@@ -3393,8 +3393,8 @@ window.TANINFY_SONGS = [
     title: "Bittersuite",
     artist: "Billie Eilish",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "HIT ME HARD AND SOFT",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBittersuite%20-%20Billie%20Eilish.mp3?versionId=",
     cover: "",
     featured: true
@@ -3404,7 +3404,7 @@ window.TANINFY_SONGS = [
     artist: "Selin Gecit",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIyilesiyorum%20-%20Selin%20Gecit.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.yAdSdR1YfW4x6pNOtZHj0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3412,9 +3412,9 @@ window.TANINFY_SONGS = [
   {
     title: "Kayip Kalp",
     artist: "BLOK3",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Hip-Hop",
+    album: "KAYIP PERSONA",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKayip%20Kalp%20-%20BLOK3.mp3?versionId=",
     cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/1200x630bb.jpg",
     featured: true
@@ -3424,7 +3424,7 @@ window.TANINFY_SONGS = [
     artist: "Naomi Jon",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOn%20Our%20Own%20-%20Naomi%20Jon.mp3?versionId=",
     cover: "https://viberate-upload.ams3.cdn.digitaloceanspaces.com/prod/entity/artist/naomi-jon-UcuOJ",
     featured: true
@@ -3432,9 +3432,9 @@ window.TANINFY_SONGS = [
   {
     title: "Empty Note",
     artist: "Ghostly Kisses",
-    genre: "Pop",
+    genre: "Dream Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEmpty%20Note%20-%20Ghostly%20Kisses.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.uYgviRzK2vRPaOLjdLBJAQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3444,7 +3444,7 @@ window.TANINFY_SONGS = [
     artist: "Nahide Babashli",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBu%20Aksam%20Olurum%20-%20Nahide%20Babashli.mp3?versionId=",
     cover: "https://tse2.mm.bing.net/th/id/OIP.uXS0OkW7bJQk8aI0jiDuXwHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3454,7 +3454,7 @@ window.TANINFY_SONGS = [
     artist: "Eda Güney",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBu%20Aksam%20Olurum%20-%20Nahide%20Babashli.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b2731700c7b9b1e154583a8363df",
     featured: true
@@ -3464,7 +3464,7 @@ window.TANINFY_SONGS = [
     artist: "Selena Gomez",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FScared%20Of%20Loving%20You%20-%20Selena%20Gomez.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.1GxNM3IMgWEdw_kG1eZysQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3474,7 +3474,7 @@ window.TANINFY_SONGS = [
     artist: "Talk Down",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTalk%20Down%20-%20Didam%20Dastato%20Gerefte%20Bood%20%28320%29.mp3?versionId=",
     cover: "https://e-cdns-images.dzcdn.net/images/cover/fb2dd7286c48f865be786b1b8efdc4a1/500x500-000000-80-0-0.jpg",
     featured: true
@@ -3483,8 +3483,8 @@ window.TANINFY_SONGS = [
     title: "Leave Me Alone",
     artist: "Michael Jackson",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Bad",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLeave%20Me%20Alone%20-%20Michael%20Jackson.mp3?versionId=",
     cover: "",
     featured: true
@@ -3493,8 +3493,8 @@ window.TANINFY_SONGS = [
     title: "Goodbye's (The Saddest Word)",
     artist: "Celine Dion",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "A New Day Has Come",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGoodbye%27s%20%5BThe%20SaddestWord%5D%20-%20Celine%20Dion.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.NgLlTpJEg9tr6zyJfGs6ngHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3503,8 +3503,8 @@ window.TANINFY_SONGS = [
     title: "Liberian Girl",
     artist: "Michael Jackson",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Bad",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLiberian%20Girl%20-%20Michael%20Jackson.mp3?versionId=",
     cover: "",
     featured: true
@@ -3512,9 +3512,9 @@ window.TANINFY_SONGS = [
   {
     title: "Can You hold me",
     artist: "NF",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Hip-Hop",
+    album: "The Search",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNF%20-%20Can%20You%20hold%20me.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.MvJlMEzMVS1m8LXcrSfS_QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3523,8 +3523,8 @@ window.TANINFY_SONGS = [
     title: "Towards The Sun",
     artist: "Rihanna",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Home (Original Motion Picture Soundtrack)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTowards%20The%20Sun%20-%20Rihanna.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.99QAS4IPndRFyqHvoq1ptwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3532,9 +3532,9 @@ window.TANINFY_SONGS = [
   {
     title: "Man Delam Mikhad",
     artist: "Heliyom & Sijal & Tahas",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMan%20Delam%20Mikhad%20-%20Heliyom%2C%20Sijal%2C%20Tahas.mp3?versionId=",
     cover: "https://mister-mixmania.com/wp-content/uploads/charts/tiktok/Heliyom_and_Sijal_and_Tahas-Man_Delam_Mikhad.jpg",
     featured: true
@@ -3542,9 +3542,9 @@ window.TANINFY_SONGS = [
   {
     title: "Sucker",
     artist: "Marcus King",
-    genre: "Pop",
+    genre: "Blues Rock",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSucker%20-%20Marcus%20King.mp3?versionId=",
     cover: "https://www.supreme-network.com/midis/images/album_extra/album_name/15.%20Marcus%20King%20-%20Sucker%20(from%20Arcane%20Season%202).jpg",
     featured: true
@@ -3552,9 +3552,9 @@ window.TANINFY_SONGS = [
   {
     title: "Song From A Secret Garden",
     artist: "Secret Garden",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "New Age",
+    album: "Songs from a Secret Garden",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSong%20From%20A%20Secret%20Garden%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -3564,7 +3564,7 @@ window.TANINFY_SONGS = [
     artist: "Dariush",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMehmoone%20Nakhoondeh%20-%20Dariush.mp3?versionId=",
     cover: "https://tse2.mm.bing.net/th/id/OIP.97b-6A1yBMBwsU9CFNrO3wAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3574,7 +3574,7 @@ window.TANINFY_SONGS = [
     artist: "Rahim Shahriyari",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی آذربایجانی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSeuzdurma%20-%20Rahim%20Shahriyari.mp3?versionId=",
     cover: "https://th.bing.com/th/id/R.7e29e5879323b8396aab3033ad3204b5?rik=h%2b95D1zU0b93TQ&riu=http%3a%2f%2feurasia.travel%2fwp-content%2fuploads%2f2025%2f03%2f1.-Azeri-traditions.jpg&ehk=EyzHQJBpGIbzZG4iwZ%2fle8pYqGF9K48JcpiKwvGywi0%3d&risl=&pid=ImgRaw&r=0",
     featured: true
@@ -3584,7 +3584,7 @@ window.TANINFY_SONGS = [
     artist: "Billie Eilish",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEverything%20I%20Wanted%20-%20Billie%20Eilish.mp3?versionId=",
     cover: "",
     featured: true
@@ -3594,7 +3594,7 @@ window.TANINFY_SONGS = [
     artist: "Naser Cheshm Azar",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGhesehay%20Majid%20-%20Naser%20Cheshm%20Azar.mp3?versionId=",
     cover: "https://i.pinimg.com/originals/8b/74/bf/8b74bf086ed9d6b3ba157860594572bf.jpg",
     featured: true
@@ -3604,7 +3604,7 @@ window.TANINFY_SONGS = [
     artist: "Alexander Stewart",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Wish%20You%20Cheated%20-%20Alexander%20Stewart.mp3?versionId=",
     cover: "https://s3-us-west-1.amazonaws.com/wass-media-library/music_artists/alexander-stewart-20241119.jpg",
     featured: true
@@ -3612,9 +3612,9 @@ window.TANINFY_SONGS = [
   {
     title: "Evenstar",
     artist: "Howard Shore",
-    genre: "Pop",
+    genre: "Soundtrack",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEvenstar%20-%20Howard%20Shore.mp3?versionId=",
     cover: "https://images.genius.com/5e3ace7d1321affb65b4506a9bc979a0.1000x1000x1.png",
     featured: true
@@ -3622,9 +3622,9 @@ window.TANINFY_SONGS = [
   {
     title: "Cold Silence Of Time",
     artist: "Mahan Farzad",
-    genre: "Pop",
+    genre: "New Age",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCold%20Silence%20Of%20Time%20-%20Mahan%20Farzad.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.Tr9UnGaMNaWztV-qDvWmnAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3632,9 +3632,9 @@ window.TANINFY_SONGS = [
   {
     title: "Papillon",
     artist: "Secret Garden",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "New Age",
+    album: "Songs from a Secret Garden",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPapillon%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -3642,9 +3642,9 @@ window.TANINFY_SONGS = [
  {
     title: "Passacaglia",
     artist: "Secret Garden",
-    genre: "Pop",
+    genre: "New Age",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPassacaglia%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -3654,7 +3654,7 @@ window.TANINFY_SONGS = [
     artist: "Hadise",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFeryat%20-%20Hadise.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.rakAAd6XH0l-aNF6bixXWAHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3662,9 +3662,9 @@ window.TANINFY_SONGS = [
   {
     title: "Light of the Seven",
     artist: "Ramin Djawadi",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soundtrack",
+    album: "Game of Thrones: Season 6 (Music from the HBO Series)",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLight%20of%20the%20Seven%20-%20Ramin%20Djawadi.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.GpwGMQpvHIOct-QI5nAKkQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3672,9 +3672,9 @@ window.TANINFY_SONGS = [
   {
     title: "One Of The Girls",
     artist: "The Weeknd",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "R&B",
+    album: "The Idol Vol. 1 (Music from the HBO Original Series)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOne%20Of%20The%20Girls%20-%20The%20Weeknd.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.Bqegm7Et_v-O_i90XWPV6QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3684,7 +3684,7 @@ window.TANINFY_SONGS = [
     artist: "Jennie and Tame Impala",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDracula%20-%20Jennie%20and%20Tame%20Impala.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.IDT555bP3EWyBcTsOB6IxwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3692,9 +3692,9 @@ window.TANINFY_SONGS = [
  {
     title: "Hamoomi",
     artist: "Mehrad Hidden",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamoomi%20-%20Mehrad%20idden.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b27375bc9aec191bf458cc2b23b5",
     featured: true
@@ -3703,8 +3703,8 @@ window.TANINFY_SONGS = [
     title: "Careless Whisper",
     artist: "George Michael",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Make It Big",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCareless%20Whisper%20-%20George%20Michael.mp3?versionId=",
     cover: "https://i1.sndcdn.com/artworks-HgmBLNy6lt3gvjmy-vliC3A-t1080x1080.jpg",
     featured: true
@@ -3712,9 +3712,9 @@ window.TANINFY_SONGS = [
   {
     title: "Miserere Mei Deus",
     artist: "Gregorio Allegri",
-    genre: "Pop",
+    genre: "Classical",
     album: "",
-    language: "",
+    language: "لاتین",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMiserere%20Mei%20Deus%20-%20Gregorio%20Allegri.mp3?versionId=",
     cover: "https://img.freepik.com/premium-photo/beautiful-virgin-mary-painting-saint-mary-mother-god-our-lady-oil-painting-fine-artwork-art_67778-421.jpg?w=2000",
     featured: true
@@ -3723,8 +3723,8 @@ window.TANINFY_SONGS = [
     title: "Rumour Has It",
     artist: "Adele",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "21",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FRumour-Has-It-Adele-320.mp3?versionId=",
     cover: "",
     featured: true
@@ -3733,8 +3733,8 @@ window.TANINFY_SONGS = [
     title: "Birds Of A Feather",
     artist: "Billie Eilish",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "HIT ME HARD AND SOFT",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBirds%20Of%20A%20Feather%20-%20Billie%20Eilish.mp3?versionId=",
     cover: "",
     featured: true
@@ -3744,7 +3744,7 @@ window.TANINFY_SONGS = [
     artist: "Reza Bahram",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDivane%20-%20Reza%20Bahram.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.yaap2XqDCq3W8Fz0RXJ08gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3753,8 +3753,8 @@ window.TANINFY_SONGS = [
     title: "Diamonds",
     artist: "Rihanna",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Unapologetic",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDiamonds%20-%20Rihanna.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.O4R71IN341KTdDPQUK7h0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3762,9 +3762,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ode To Simplicity",
     artist: "Secret Garden",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "New Age",
+    album: "Songs from a Secret Garden",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOde%20To%20Simplicity%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -3774,7 +3774,7 @@ window.TANINFY_SONGS = [
     artist: "Sara Naeini & Vahid Taj",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAsheghane%20ha%20-%20Sara%20Naeini%20Vahid%20Taj.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b273baedf8c49c26eae114fbb72f",
     featured: true
@@ -3783,8 +3783,8 @@ window.TANINFY_SONGS = [
     title: "Sifir Tolerans [Akustik]",
     artist: "Hadise",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Sıfır Tolerans",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSifir%20Tolerans%20%5BAkustik%5D-%20Hadise.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b273b1dfd21a2953febdb858a25e",
     featured: true
@@ -3792,9 +3792,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ye Ruz Hame Miran",
     artist: "Sami Low & Raha",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYe%20Ruz%20Hame%20Miran%20-%20Sami%20Low%20&%20Raha.mp3?versionId=",
     cover: "https://systemmusic.ir/wp-content/uploads/2023/08/sami-low-ft-raha-ye-ruz-hame-miran.jpg",
     featured: true
@@ -3804,7 +3804,7 @@ window.TANINFY_SONGS = [
     artist: "Güldiyar Tanrıdağlı",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYa%C4%9Fmur%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
     cover: "",
     featured: true
@@ -3812,9 +3812,9 @@ window.TANINFY_SONGS = [
   {
     title: "Cigare Soorati",
     artist: "Zedbazi",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCigare%20Soorati%20-%20Zedbazi.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.rOKGkHFgQoN3lVswB21AzQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3822,9 +3822,9 @@ window.TANINFY_SONGS = [
   {
     title: "Jenny Of Oldstones",
     artist: "Florence & The Machine",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soundtrack",
+    album: "Game of Thrones: Season 8 (Music from the HBO Series)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJenny%20Of%20Oldstones%20-%20Florence%20&%20The%20Machine.mp3?versionId=",
     cover: "https://assets.crownnote.com/s3fs-public/2023-12/FlorenceTheMachine-Sing25JennyOfOldstones.jpg",
     featured: true
@@ -3834,7 +3834,7 @@ window.TANINFY_SONGS = [
     artist: "Amir Tataloo",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDele%20Man%20Havato%20Karde%20-%20Amir%20Tataloo.mp3?versionId=",
     cover: "https://tapseda.com/img/covers/iranian/amir-tataloo/amir-tataloo-dele-man-havato-karde-large.webp",
     featured: true
@@ -3843,8 +3843,8 @@ window.TANINFY_SONGS = [
     title: "Turning Tables",
     artist: "Adele",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "21",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTurning%20Tables%20-%20Adele.mp3?versionId=",
     cover: "",
     featured: true
@@ -3852,9 +3852,9 @@ window.TANINFY_SONGS = [
   {
     title: "Married Life",
     artist: "Michael Giacchino",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soundtrack",
+    album: "Up (Original Motion Picture Soundtrack)",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMarried%20Life%20-%20Michael%20Giacchino.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.zUhU9JidHDWkcpjpCwvCfAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
@@ -3864,7 +3864,7 @@ window.TANINFY_SONGS = [
     artist: "Tik Taak",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Dont%20Care%20To%20Dance%20-%20J%20E%20Sunde.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b273e90a5ea53f395e27ae6f5bda",
     featured: true
@@ -3874,7 +3874,7 @@ window.TANINFY_SONGS = [
     artist: "Ozcan Deniz",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYalan%20mi%20-%20Ozcan%20Deniz.mp3?versionId=",
     cover: "https://i.ytimg.com/vi/8lAuFzeqDSA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgXSg-MA8=&rs=AOn4CLBEg7yFYcp5Dh5pwBQQ24hQvMZ1wQ",
     featured: true
@@ -3884,7 +3884,7 @@ window.TANINFY_SONGS = [
     artist: "Homeyra",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamzaboun%20-%20Homayra.mp3?versionId=",
     cover: "https://i.pinimg.com/736x/51/dd/9d/51dd9d737f4d223c477e7649065d0546.jpg",
     featured: true
@@ -3893,8 +3893,8 @@ window.TANINFY_SONGS = [
     title: "Once Upon A Dream",
     artist: "Lana Del Rey",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Maleficent (Music from the Motion Picture)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOnce%20Upon%20A%20Dream%20-%20Lana%20Del%20Rey.mp3?versionId=",
     cover: "https://images.genius.com/d6cfdd01363d2c96b268b2f219b15fd7.1000x1000x1.jpg",
     featured: true
@@ -3904,7 +3904,7 @@ window.TANINFY_SONGS = [
     artist: "Dariush",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBe%20Man%20Nago%20-%20Dariush.mp3?versionId=",
     cover: "https://images.genius.com/40f71de136e66dfe6acea077b7b03e9a.599x599x1.jpg",
     featured: true
@@ -3912,9 +3912,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ayrilik",
     artist: "Selda Bağcan",
-    genre: "Pop",
+    genre: "Folk",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAyrilik%20-%20Selda%20Ba%C4%9Fcan.mp3?versionId=",
     cover: "https://img.youtube.com/vi/o5v3IXJaGNk/maxresdefault.jpg",
     featured: true
@@ -3922,9 +3922,9 @@ window.TANINFY_SONGS = [
   {
     title: "Kucalara Su Sapmisam",
     artist: "Rashid Behbudov",
-    genre: "Pop",
+    genre: "Traditional",
     album: "",
-    language: "",
+    language: "ترکی آذربایجانی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKucalara%20Su%20Sapmisam%20-%20Rashid%20Behbudov.mp3?versionId=",
     cover: "",
     featured: true
@@ -3934,7 +3934,7 @@ window.TANINFY_SONGS = [
     artist: "Mehyad",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTuborg%20-%20Mehyad.mp3?versionId=",
     cover: "",
     featured: true
@@ -3942,9 +3942,9 @@ window.TANINFY_SONGS = [
   {
     title: "The Hands Dealt",
     artist: "Michael Giacchino",
-    genre: "Pop",
+    genre: "Soundtrack",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FThe%20Hands%20Dealt%20-%20Michael%20Giacchino.mp3?versionId=",
     cover: "",
     featured: true
@@ -3954,7 +3954,7 @@ window.TANINFY_SONGS = [
     artist: "Isabel LaRosa",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFavorite%20-%20Isabel%20LaRosa.mp3?versionId=",
     cover: "",
     featured: true
@@ -3964,7 +3964,7 @@ window.TANINFY_SONGS = [
     artist: "Ender Gunduzlu & Metin Arıgul",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FG%C3%BCc%C3%BCm%20Kalmad%C4%B1%20-%20Ender%20Gunduzlu%20&%20Metin%20Ar%C4%B1gul.mp3?versionId=",
     cover: "",
     featured: true
@@ -3972,9 +3972,9 @@ window.TANINFY_SONGS = [
   {
     title: "Just The Two Of Us",
     artist: "Secret Garden",
-    genre: "Pop",
+    genre: "New Age",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJust%20The%20Two%20Of%20Us%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -3982,9 +3982,9 @@ window.TANINFY_SONGS = [
   {
     title: "Swan Lake [Waltz]",
     artist: "Pyotr Ilyich Tchaikovsky",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Classical",
+    album: "Swan Lake, Op. 20",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSwan%20Lake%20%5BWaltz%5D%20-%20Pyotr%20Ilyich%20Tchaikovsky.mp3?versionId=",
     cover: "",
     featured: true
@@ -3993,8 +3993,8 @@ window.TANINFY_SONGS = [
     title: "Lovesong",
     artist: "Adele",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "21",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLovesong%20-%20Adele.mp3?versionId=",
     cover: "",
     featured: true
@@ -4004,7 +4004,7 @@ window.TANINFY_SONGS = [
     artist: "Syml",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWhere%27s%20My%20Love%20-%20Syml.mp3?versionId=",
     cover: "",
     featured: true
@@ -4012,9 +4012,9 @@ window.TANINFY_SONGS = [
   {
     title: "Atlantia",
     artist: "Secret Garden",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "New Age",
+    album: "Songs from a Secret Garden",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAtlantia%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -4024,7 +4024,7 @@ window.TANINFY_SONGS = [
     artist: "Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPashimoonam%20-%20Viguen.mp3?versionId=",
     cover: "",
     featured: true
@@ -4033,8 +4033,8 @@ window.TANINFY_SONGS = [
     title: "Idontwannabeyouanymore",
     artist: "Billie Eilish",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Don't Smile at Me",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIdontwannabeyouanymore%20-%20Billie%20Eilish.mp3?versionId=",
     cover: "",
     featured: true
@@ -4044,7 +4044,7 @@ window.TANINFY_SONGS = [
     artist: "Delkash & Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBordi%20Az%20Yadam%20-%20Delkash%20&%20Viguen.mp3?versionId=",
     cover: "",
     featured: true
@@ -4052,9 +4052,9 @@ window.TANINFY_SONGS = [
   {
     title: "Save Your Tears",
     artist: "The Weeknd",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "R&B",
+    album: "After Hours",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSave%20Your%20Tears%20-%20The%20Weeknd.mp3?versionId=",
     cover: "",
     featured: true
@@ -4064,7 +4064,7 @@ window.TANINFY_SONGS = [
     artist: "Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2Fviguen_bekhatere_to.mp3?versionId=",
     cover: "",
     featured: true
@@ -4074,7 +4074,7 @@ window.TANINFY_SONGS = [
     artist: "Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBipanah%20-%20Viguen.mp3?versionId=",
     cover: "",
     featured: true
@@ -4084,7 +4084,7 @@ window.TANINFY_SONGS = [
     artist: "Morteza Pashaei",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNegarane%20Mani%20-%20Morteza%20Pashaei.mp3?versionId=",
     cover: "",
     featured: true
@@ -4093,8 +4093,8 @@ window.TANINFY_SONGS = [
     title: "Im Still Standing",
     artist: "Taron Egerton",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Sing (Original Motion Picture Soundtrack)",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIm%20Still%20Standing%20-%20Taron%20Egerton.mp3?versionId=",
     cover: "",
     featured: true
@@ -4102,9 +4102,9 @@ window.TANINFY_SONGS = [
   {
     title: "The World We Knew",
     artist: "Frank Sinatra",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Jazz",
+    album: "The World We Knew",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FThe%20World%20We%20Knew%20-%20Frank%20Sinatra.mp3?versionId=",
     cover: "",
     featured: true
@@ -4112,9 +4112,9 @@ window.TANINFY_SONGS = [
   {
     title: "Dadim Raft Toro",
     artist: "Behzad Leito & Sogand",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDadim%20Raft%20Toro%20-%20Leito.mp3?versionId=",
     cover: "",
     featured: true
@@ -4124,7 +4124,7 @@ window.TANINFY_SONGS = [
     artist: "Touraj Shabankhani",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTouraj%20Shabankhani%20-%20Hanoozam%20%28320%29.mp3?versionId=",
     cover: "",
     featured: true
@@ -4133,8 +4133,8 @@ window.TANINFY_SONGS = [
     title: "The Way It Used To Be",
     artist: "Engelbert Humperdinck",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "The Way It Used to Be",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FThe%20Way%20It%20Used%20To%20Be%20-%20Engelbert%20Humperdinck.mp3?versionId=",
     cover: "",
     featured: true
@@ -4144,7 +4144,7 @@ window.TANINFY_SONGS = [
     artist: "Viguen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMara%20Beboos%20%5BExclusive%5D-%20Viguen.mp3?versionId=",
     cover: "",
     featured: true
@@ -4152,9 +4152,9 @@ window.TANINFY_SONGS = [
   {
     title: "Beyond The Blue",
     artist: "Secret Garden",
-    genre: "Pop",
+    genre: "New Age",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBeyond%20The%20Blue%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -4162,9 +4162,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ey Jan",
     artist: "Beigi & Khalse",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEy%20Jan%20%5BBeigi%20&%20Khalse%5D.mp3?versionId=",
     cover: "",
     featured: true
@@ -4173,8 +4173,8 @@ window.TANINFY_SONGS = [
     title: "Love Story",
     artist: "Andy Williams",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Love Story",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLove%20Story%20-%20Andy%20Williams.mp3?versionId=",
     cover: "",
     featured: true
@@ -4182,9 +4182,9 @@ window.TANINFY_SONGS = [
   {
     title: "Too Many Nights",
     artist: "Metro Boomin",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Hip-Hop",
+    album: "Heroes & Villains",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FToo%20Many%20Nights%20-%20Metro%20Boomin.mp3?versionId=",
     cover: "",
     featured: true
@@ -4192,9 +4192,9 @@ window.TANINFY_SONGS = [
   {
     title: "No Me",
     artist: "Kensington",
-    genre: "Pop",
+    genre: "Alternative",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNo%20Me%20-%20Kensington.mp3?versionId=",
     cover: "",
     featured: true
@@ -4203,8 +4203,8 @@ window.TANINFY_SONGS = [
     title: "Dirty Diana",
     artist: "Michael Jackson",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Bad",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDirty%20Diana%20-%20Michael%20Jackson.mp3?versionId=",
     cover: "",
     featured: true
@@ -4213,8 +4213,8 @@ window.TANINFY_SONGS = [
     title: "Wake Up In The Sky",
     artist: "Bruno Mars",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Evil Genius",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWake%20Up%20In%20The%20Sky%20-%20Bruno%20Mars.mp3?versionId=",
     cover: "",
     featured: true
@@ -4222,9 +4222,9 @@ window.TANINFY_SONGS = [
   {
     title: "Panjta Naghashi",
     artist: "Samin Baghcheban",
-    genre: "Pop",
+    genre: "Classical",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPanjta%20Naghashi%20-%20Samin%20Baghcheban.mp3?versionId=",
     cover: "",
     featured: true
@@ -4232,9 +4232,9 @@ window.TANINFY_SONGS = [
   {
     title: "Creepin",
     artist: "The Weeknd",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "R&B",
+    album: "Heroes & Villains",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCreepin%20-%20The%20Weeknd.mp3?versionId=",
     cover: "",
     featured: true
@@ -4242,9 +4242,9 @@ window.TANINFY_SONGS = [
   {
     title: "Darling",
     artist: "Dblock Europe",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDarling%20-%20Dblock%20Europe.mp3?versionId=",
     cover: "",
     featured: true
@@ -4252,9 +4252,9 @@ window.TANINFY_SONGS = [
   {
     title: "Nocturne [2007]",
     artist: "Secret Garden",
-    genre: "Pop",
+    genre: "New Age",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNocturne%20%5B2007%5D-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -4262,9 +4262,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ave Maria",
     artist: "Barbara Bonney",
-    genre: "Pop",
+    genre: "Classical",
     album: "",
-    language: "",
+    language: "لاتین",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAve%20Maria%20-%20Barbara%20Bonney.mp3?versionId=",
     cover: "",
     featured: true
@@ -4273,8 +4273,8 @@ window.TANINFY_SONGS = [
     title: "Cinnamon Girl",
     artist: "Lana Del Rey",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Norman Fucking Rockwell!",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCinnamon%20Girl%20-%20Lana%20Del%20Rey.mp3?versionId=",
     cover: "",
     featured: true
@@ -4282,9 +4282,9 @@ window.TANINFY_SONGS = [
   {
     title: "Nocturne",
     artist: " Secret Garden",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "New Age",
+    album: "Songs from a Secret Garden",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNocturne%20-%20Secret%20Garden.mp3?versionId=",
     cover: "",
     featured: true
@@ -4294,7 +4294,7 @@ window.TANINFY_SONGS = [
     artist: "Dedublüman & Cem Adrian",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FA%C5%9EK%20-%20Dedubl%C3%BCman%20Ft%20Cem%20Adrian.mp3?versionId=",
     cover: "",
     featured: true
@@ -4303,8 +4303,8 @@ window.TANINFY_SONGS = [
     title: "As It Was",
     artist: "Harry Styles",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Harry's House",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAs%20It%20Was%20-%20Harry%20Styles.mp3?versionId=",
     cover: "",
     featured: true
@@ -4314,7 +4314,7 @@ window.TANINFY_SONGS = [
     artist: "Hazy",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHazy%20-%20Red%20Snow%20%28Acoustic%20Version%29.mp3?versionId=",
     cover: "",
     featured: true
@@ -4324,7 +4324,7 @@ window.TANINFY_SONGS = [
     artist: "Dariush",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCheshme%20Man%20-%20Dariush.mp3?versionId=",
     cover: "",
     featured: true
@@ -4332,9 +4332,9 @@ window.TANINFY_SONGS = [
   {
     title: "Brother Mine",
     artist: "David Arnold & Michael Price",
-    genre: "Pop",
+    genre: "Soundtrack",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBrother%20Mine%20-%20David%20Arnold%20And%20Michael%20Price.mp3?versionId=",
     cover: "",
     featured: true
@@ -4342,9 +4342,9 @@ window.TANINFY_SONGS = [
   {
     title: "Gonjishk,Barf,Baroon",
     artist: "Evlin Baghcheban",
-    genre: "Pop",
+    genre: "Classical",
     album: "",
-    language: "",
+    language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGonjishk%2CBarf%2CBaroon%20-%20Evlin%20Baghcheban.mp3?versionId=",
     cover: "",
     featured: true
@@ -4353,8 +4353,8 @@ window.TANINFY_SONGS = [
     title: "Shape Of My Heart",
     artist: "Sting",
     genre: "Pop",
-    album: "",
-    language: "",
+    album: "Ten Summoner's Tales",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FShape%20Of%20My%20Heart%20-%20Sting.mp3?versionId=",
     cover: "",
     featured: true
@@ -4362,9 +4362,9 @@ window.TANINFY_SONGS = [
   {
     title: "Dashte Parvaneha",
     artist: "Koorosh & Sogand",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDashte%20Parvaneha%20-%20Koorosh.mp3?versionId=",
     cover: "",
     featured: true
@@ -4374,7 +4374,7 @@ window.TANINFY_SONGS = [
     artist: "Beneld & BURY",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFeel%20-%20Beneld%2C%20BURY.mp3?versionId=",
     cover: "",
     featured: true
@@ -4384,7 +4384,7 @@ window.TANINFY_SONGS = [
     artist: "Sezen Aksu",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FK%C3%BC%C3%A7%C3%BC%C4%9F%C3%BCm%20-%20Sezen%20Aksu.mp3?versionId=",
     cover: "",
     featured: true
@@ -4392,9 +4392,9 @@ window.TANINFY_SONGS = [
   {
     title: "Zendegi Hamine (Acoustic)",
     artist: "Arta & Koorosh",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FZendegi%20Hamine%20-%20Arta%20&%20Koorosh.mp3?versionId=",
     cover: "",
     featured: true
@@ -4402,9 +4402,9 @@ window.TANINFY_SONGS = [
   {
     title: "Night call",
     artist: "London grammer",
-    genre: "Pop",
+    genre: "Alternative",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLondon%20grammer%20-%20Night%20call.mp3?versionId=",
     cover: "",
     featured: true
@@ -4412,9 +4412,9 @@ window.TANINFY_SONGS = [
   {
     title: "Amanati",
     artist: "Sijal",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAmanati%20-%20Sijal.mp3?versionId=",
     cover: "",
     featured: true
@@ -4422,9 +4422,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ready For War",
     artist: " Remix",
-    genre: "Pop",
+    genre: "Hip-Hop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FReady%20For%20War%20%5BRemix%5D-%202Pac.mp3?versionId=",
     cover: "",
     featured: true
@@ -4434,7 +4434,7 @@ window.TANINFY_SONGS = [
     artist: "Alec Benjamin",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIf%20I%20Killed%20Someone%20For%20You%20-%20Alec%20Benjamin.mp3?versionId=",
     cover: "",
     featured: true
@@ -4444,7 +4444,7 @@ window.TANINFY_SONGS = [
     artist: "Alek Olsen",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSomeday%20I%27ll%20Get%20It%20-%20Alek%20Olsen.mp3?versionId=",
     cover: "",
     featured: true
@@ -4452,9 +4452,9 @@ window.TANINFY_SONGS = [
   {
     title: "Ready Teddy",
     artist: "Elvis Presley",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Rock & Roll",
+    album: "Elvis",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FReady%20Teddy%20-%20Elvis%20Presley.mp3?versionId=",
     cover: "",
     featured: true
@@ -4464,7 +4464,7 @@ window.TANINFY_SONGS = [
     artist: "Fereydoun Farokhzad",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMorghane%20Ghamgin%20-%20Fereydoun%20Farokhzad.mp3?versionId=",
     cover: "",
     featured: true
@@ -4474,7 +4474,7 @@ window.TANINFY_SONGS = [
     artist: "Amir Tataloo",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTanasokh%20-%20Amir%20Tataloo.mp3?versionId=",
     cover: "",
     featured: true
@@ -4482,9 +4482,9 @@ window.TANINFY_SONGS = [
   {
     title: "We Are The People",
     artist: "Empire Of The Sun",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Synth-pop",
+    album: "Ice on the Dune",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWe%20Are%20The%20People%20-%20Empire%20Of%20The%20Sun.mp3?versionId=",
     cover: "",
     featured: true
@@ -4492,9 +4492,9 @@ window.TANINFY_SONGS = [
   {
     title: "You Know Im No Good",
     artist: "Amy Winehouse",
-    genre: "Pop",
-    album: "",
-    language: "",
+    genre: "Soul",
+    album: "Back to Black",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYou%20Know%20Im%20No%20Good%20-%20Amy%20Winehouse.mp3?versionId=",
     cover: "",
     featured: true
@@ -4504,7 +4504,7 @@ window.TANINFY_SONGS = [
     artist: "Demis Roussos",
     genre: "Pop",
     album: "",
-    language: "",
+    language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGoodbye%20My%20Love%20Goodbye%20-%20Demis%20Roussos.mp3?versionId=",
     cover: "",
     featured: true
