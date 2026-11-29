@@ -9,18 +9,18 @@ window.TANINFY_ARTISTS = [
   since: 2018
 },
 {
-  name: "Canozan",
-  image: "آواتار دایره‌ای",
-  cover: "عکس بزرگ پشت هدر",
+  name: "Ahmet Kaya",
+  image: "https://img.welt.de/img/kultur/mobile242868247/8272500167-ci102l-w1024/Ahmet-Kaya-28-Oktober-1957-in-Malaty.jpg",
+  cover: "https://th.bing.com/th/id/OIP.Xm2y3HBWdIvJ4iHLseCryQHaEK?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
   verified: true,
   tagline: "خواننده، ترانه‌سرا و آهنگساز",
   bio: "Canozan، صدایی متفاوت در دنیای موسیقی...",
   since: 2018
 },
 {
-  name: "Canozan",
-  image: "آواتار دایره‌ای",
-  cover: "عکس بزرگ پشت هدر",
+  name: "Adele",
+  image: "https://tse3.mm.bing.net/th/id/OIP.6oExf3vI67mtDNHTfezCLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+  cover: "https://tse4.mm.bing.net/th/id/OIP.MfJ94qHDbmRma52MjTbCtwHaE5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
   verified: true,
   tagline: "خواننده، ترانه‌سرا و آهنگساز",
   bio: "Canozan، صدایی متفاوت در دنیای موسیقی...",
