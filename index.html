@@ -9253,4 +9253,612 @@ body.light-theme .playlist-detail-song.is-playing .playlist-detail-song-play{col
   }).observe(document.body,{childList:true,subtree:true,characterData:true});
 })();
 </script>
+<!-- =====================================================================
+     TANINFY — ARTIST PAGE REDESIGN + REAL FOLLOWERS
+     Paste this whole block at the very END of index.html (after the last
+     </script>). To revert: delete it.
+     Needs: new Firestore rule for artistFollowers (see the chat message).
+====================================================================== -->
+<style id="txaStyle">
+#artistProfile.txa{
+  --a:var(--pink,#d5a0ad);
+  --a-deep:color-mix(in srgb,var(--a) 42%,#1a0b12);
+  --a-soft:color-mix(in srgb,var(--a) 16%,transparent);
+  --a-line:color-mix(in srgb,var(--a) 26%,transparent);
+  --txa-bg:#080708;--txa-text:#f8f1f3;--txa-muted:#a99ba1;--txa-card:#120d10;
+  background:var(--txa-bg)!important;color:var(--txa-text);direction:rtl;
+  overflow-x:hidden;overflow-y:auto;font-family:"Vazirmatn",Tahoma,sans-serif;
+}
+body.light-theme #artistProfile.txa{--txa-bg:#f4eff1;--txa-text:#2b1d23;--txa-muted:#7a6a71;--txa-card:#fff}
+body.txa-open{overflow:hidden}
+body.txa-open .player{z-index:100002!important}
+@media(min-width:651px){body.txa-open .player{left:24px!important}}
+
+/* top bar */
+.txa-top{position:absolute;top:0;left:0;right:0;z-index:6;height:68px;padding:0 clamp(16px,3vw,34px);
+  display:flex;align-items:center;justify-content:space-between;direction:ltr}
+.txa-back{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#fff;
+  background:rgba(10,7,9,.45);border:1px solid rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background .2s,transform .2s}
+.txa-back:hover{background:var(--a-soft);transform:scale(1.06)}
+.txa-back svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.txa-brand{display:flex;align-items:center;gap:9px;color:#fff;font-size:15px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.txa-brand b{font-weight:700;letter-spacing:.2px}
+.txa-brand span{opacity:.75;font-size:13px}
+.txa-brand svg{height:26px;width:auto;fill:var(--a)}
+
+/* hero */
+.txa-hero{position:relative;isolation:isolate;min-height:clamp(380px,46vh,470px);display:flex;align-items:flex-end;overflow:hidden}
+.txa-cover{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.txa-cover.is-fallback{filter:blur(22px) saturate(1.2) brightness(.7);transform:scale(1.18)}
+.txa-hero::before{content:"";position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(to left,rgba(8,6,8,.1) 0%,rgba(8,6,8,.55) 55%,rgba(8,6,8,.82) 100%)}
+.txa-hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:62%;z-index:-1;
+  background:linear-gradient(to bottom,transparent,var(--txa-bg))}
+.txa-hero-in{width:min(1280px,100% - 2*clamp(16px,3vw,40px));margin:0 auto;padding:96px 0 26px;
+  display:flex;align-items:flex-end;gap:clamp(18px,2.4vw,34px)}
+.txa-avatar{flex:0 0 auto;width:clamp(120px,15vw,200px);aspect-ratio:1;border-radius:50%;padding:3px;
+  background:linear-gradient(145deg,var(--a),var(--a-deep));
+  box-shadow:0 24px 60px -16px rgba(0,0,0,.8),0 0 50px -8px var(--a-line)}
+.txa-avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;background:#1a1014;border:3px solid #0d0a0c}
+.txa-info{min-width:0;flex:1;color:#fff}
+.txa-info h1{margin:0;display:flex;align-items:center;gap:12px;font-size:clamp(34px,5vw,60px);line-height:1.1;font-weight:700;
+  letter-spacing:-.5px;unicode-bidi:plaintext;text-shadow:0 4px 24px rgba(0,0,0,.55)}
+.txa-info h1 svg{flex:0 0 auto;width:.5em;height:.5em;fill:var(--a)}
+.txa-tag{margin:8px 0 0;color:rgba(255,255,255,.78);font-size:clamp(13px,1.4vw,16px)}
+.txa-stats{margin:10px 0 0;color:rgba(255,255,255,.66);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.txa-stats i{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.6}
+.txa-actions{display:flex;align-items:center;gap:12px;margin-top:20px}
+.txa-follow{min-width:150px;height:48px;padding:0 26px;border-radius:999px;cursor:pointer;color:#fff;
+  font:600 14px "Vazirmatn",Tahoma,sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--a) 70%,#3a0d1b),color-mix(in srgb,var(--a) 38%,#170b10));
+  border:1px solid var(--a-line);box-shadow:0 12px 30px -10px var(--a-line);transition:transform .2s,box-shadow .25s,background .25s}
+.txa-follow:hover{transform:translateY(-2px)}
+.txa-follow:disabled{opacity:.6;cursor:wait}
+.txa-follow.is-following{background:rgba(255,255,255,.04);color:var(--a);border:1.5px solid var(--a);
+  box-shadow:0 0 0 1px var(--a-soft),0 0 28px -8px var(--a-line)}
+.txa-follow svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.txa-round{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;cursor:pointer;color:#fff;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:background .2s,transform .2s}
+.txa-round:hover{background:var(--a-soft);transform:scale(1.06)}
+.txa-round svg{width:22px;height:22px;fill:currentColor}
+
+/* tabs */
+.txa-tabs-wrap{width:min(1280px,100% - 2*clamp(16px,3vw,40px));margin:0 auto}
+.txa-tabs{display:flex;gap:clamp(4px,2vw,26px);border-bottom:1px solid var(--a-line);overflow-x:auto;scrollbar-width:none}
+.txa-tabs::-webkit-scrollbar{display:none}
+.txa-tab{position:relative;flex:0 0 auto;padding:14px clamp(12px,2vw,24px);border:0;background:transparent;cursor:pointer;
+  color:var(--txa-muted);font:600 15px "Vazirmatn",Tahoma,sans-serif;transition:color .2s}
+.txa-tab:hover{color:var(--txa-text)}
+.txa-tab::after{content:"";position:absolute;left:10%;right:10%;bottom:-1px;height:3px;border-radius:3px 3px 0 0;
+  background:var(--a);box-shadow:0 0 16px var(--a);transform:scaleX(0);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.txa-tab.active{color:var(--a)}
+.txa-tab.active::after{transform:scaleX(1)}
+
+/* body */
+.txa-body{width:min(1280px,100% - 2*clamp(16px,3vw,40px));margin:0 auto;padding:28px 0 150px;
+  display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start}
+.txa-pane{display:none}
+.txa-body[data-tab="songs"] [data-pane="songs"],
+.txa-body[data-tab="albums"] [data-pane="albums"],
+.txa-body[data-tab="playlists"] [data-pane="playlists"]{display:block}
+.txa-body:not([data-tab="songs"]):not([data-tab="about"]) .txa-about{display:none}
+.txa-body:not([data-tab="songs"]):not([data-tab="about"]){grid-template-columns:minmax(0,1fr)}
+.txa-body[data-tab="about"]{grid-template-columns:minmax(0,760px)}
+.txa-body[data-tab="about"] .txa-main{display:none}
+.txa-sec-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.txa-sec-head h2{margin:0;font-size:20px;font-weight:700}
+.txa-count{color:var(--txa-muted);font-size:12px}
+.txa-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 8px 6px 14px;border-radius:999px;cursor:pointer;
+  background:var(--a-soft);border:1px solid var(--a-line);color:var(--a);font:600 12px "Vazirmatn",Tahoma,sans-serif}
+.txa-chip b{font-size:16px;line-height:1;font-weight:400}
+.txa-empty{padding:34px 10px;text-align:center;color:var(--txa-muted);font-size:13px}
+
+/* song cards */
+.txa-songs{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.txa-song{position:relative;overflow:hidden;aspect-ratio:1/1.12;border-radius:18px;cursor:pointer;isolation:isolate;
+  background:var(--txa-card);border:1px solid var(--a-line);outline:0;
+  box-shadow:0 16px 38px -18px rgba(0,0,0,.75);transition:transform .3s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .3s}
+.txa-song:hover,.txa-song:focus-visible{transform:translateY(-4px);border-color:var(--a);box-shadow:0 22px 48px -16px var(--a-line)}
+.txa-song img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.txa-song:hover img{transform:scale(1.06)}
+.txa-song-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(8,5,8,.9) 0%,rgba(8,5,8,.35) 48%,rgba(8,5,8,.08) 100%)}
+.txa-song-play{position:absolute;left:50%;top:40%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;background:rgba(20,10,15,.5);border:1px solid rgba(255,255,255,.28);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s,transform .25s,box-shadow .25s}
+.txa-song:hover .txa-song-play{background:color-mix(in srgb,var(--a) 55%,#2a0c18);transform:scale(1.08)}
+.txa-song.is-playing .txa-song-play{background:color-mix(in srgb,var(--a) 70%,#2a0c18);box-shadow:0 0 0 6px var(--a-soft),0 0 30px var(--a-line)}
+.txa-song.is-playing{border-color:var(--a)}
+.txa-song-play svg{width:22px;height:22px;fill:currentColor}
+.txa-song-meta{position:absolute;left:14px;right:46px;bottom:12px;color:#fff;direction:ltr}
+.txa-song-meta strong,.txa-song-meta span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext;text-align:start}
+.txa-song-meta strong{font-size:15px;font-weight:700}
+.txa-song-meta span{font-size:12px;color:rgba(255,255,255,.66);margin-top:1px}
+.txa-dots{position:absolute;right:8px;bottom:9px;width:34px;height:34px;border:0;border-radius:50%;display:grid;place-items:center;cursor:pointer;
+  background:transparent;color:#fff;transition:background .2s}
+.txa-dots:hover{background:rgba(255,255,255,.16)}
+.txa-dots svg{width:20px;height:20px;fill:currentColor}
+
+/* album / playlist cards */
+.txa-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:22px 16px}
+.txa-tile{cursor:pointer;text-align:start;background:transparent;border:0;padding:0;color:inherit;font:inherit;transition:transform .25s}
+.txa-tile:hover{transform:translateY(-4px)}
+.txa-tile img,.txa-tile .txa-tile-ph{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:#21141a;
+  border:1px solid var(--a-line);box-shadow:0 14px 34px -16px rgba(0,0,0,.7)}
+.txa-tile-ph{display:grid!important;place-items:center;font-size:42px;color:var(--a)}
+.txa-tile strong{display:block;margin-top:11px;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}
+.txa-tile span{display:block;margin-top:2px;font-size:12px;color:var(--txa-muted)}
+
+/* about card */
+.txa-about{position:relative;overflow:hidden;padding:24px;border-radius:22px;
+  background:linear-gradient(145deg,color-mix(in srgb,var(--a) 9%,var(--txa-card)),var(--txa-card));
+  border:1px solid var(--a-line);box-shadow:0 20px 50px -26px rgba(0,0,0,.8)}
+.txa-about h2{margin:0 0 12px;font-size:19px;font-weight:700;position:relative}
+.txa-bio{margin:0;color:var(--txa-muted);font-size:13.5px;line-height:2.05;position:relative;white-space:pre-line}
+.txa-bio.clamp{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.txa-more{margin:10px 0 0;padding:7px 14px;border-radius:999px;border:1px solid var(--a-line);background:transparent;cursor:pointer;
+  color:var(--txa-text);font:12px "Vazirmatn",Tahoma,sans-serif;position:relative}
+.txa-more:hover{background:var(--a-soft)}
+.txa-facts{list-style:none;margin:18px 0 0;padding:16px 0 0;border-top:1px solid var(--a-line);display:grid;gap:12px;position:relative}
+.txa-facts li{display:flex;align-items:center;gap:11px;font-size:13px;color:var(--txa-muted)}
+.txa-facts svg{width:19px;height:19px;flex:0 0 19px;stroke:var(--a);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.txa-facts b{color:var(--txa-text);font-weight:600}
+.txa-wave{position:absolute;left:-12px;bottom:-14px;width:150px;height:130px;opacity:.28;pointer-events:none}
+.txa-wave rect{fill:var(--a)}
+
+/* song menu */
+.txa-menu{position:fixed;z-index:100010;min-width:210px;padding:6px;border-radius:15px;direction:rtl;
+  background:rgba(24,16,21,.98);border:1px solid var(--a-line);box-shadow:0 18px 44px rgba(0,0,0,.55);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);animation:txaPop .16s ease}
+body.light-theme .txa-menu{background:rgba(255,255,255,.98)}
+@keyframes txaPop{from{opacity:0;transform:scale(.96) translateY(-4px)}}
+.txa-menu button{display:flex;align-items:center;gap:11px;width:100%;padding:11px 12px;border:0;border-radius:10px;background:transparent;cursor:pointer;
+  color:var(--txa-text,#f4edf0);font:500 13px "Vazirmatn",Tahoma,sans-serif;text-align:right}
+body:not(.light-theme) .txa-menu button{color:#f4edf0}
+body.light-theme .txa-menu button{color:#2b1d23}
+.txa-menu button:hover{background:var(--a-soft)}
+.txa-menu svg{width:18px;height:18px;stroke:var(--pink,#d5a0ad);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+@media(max-width:900px){
+  .txa-body{grid-template-columns:minmax(0,1fr)!important}
+  .txa-about{order:2}
+}
+@media(max-width:650px){
+  .txa-hero{min-height:420px}
+  .txa-hero-in{flex-direction:column;align-items:flex-start;gap:14px;padding-top:84px}
+  .txa-avatar{width:clamp(130px,38vw,170px)}
+  .txa-hero::before{background:linear-gradient(to bottom,rgba(8,6,8,.2),rgba(8,6,8,.55))}
+  .txa-follow{flex:1;min-width:0}
+  .txa-actions{width:100%}
+  .txa-songs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .txa-song{aspect-ratio:1/1.05;border-radius:15px}
+  .txa-song-play{width:46px;height:46px;margin:-23px 0 0 -23px}
+  .txa-song-play svg{width:18px;height:18px}
+  .txa-song-meta strong{font-size:13px}
+  .txa-song-meta span{font-size:11px}
+  .txa-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .txa-body{padding-bottom:170px}
+}
+@media(prefers-reduced-motion:reduce){.txa-song,.txa-song img,.txa-tile{transition:none}}
+</style>
+
+<script id="txaGlue">
+/* ---------- A) Real followers: shared helpers (classic script) ---------- */
+window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
+(function(){
+  "use strict";
+  var fKey = function(name){ return encodeURIComponent(artistKey(name)); };
+  window.txaFollowKey = fKey;
+
+  /* Keep artistFollowers/{artist}/users/{uid} in step with the user's followed-artist list.
+     Wraps saveFavoriteArtists + setTaninfyFavorites so EVERY follow/unfollow path is covered
+     (artist page, artists directory, favorites page, login sync). */
+  function safeGet(k){ try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } }
+  function safeSet(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+
+  var syncing = Promise.resolve();
+  function syncFollows(){
+    syncing = syncing.then(async function(){
+      var user = window.taninfyCurrentUser;
+      if(!user) return;
+      try{ await window.txFollowersReady; }catch(e){ return; }
+      var cacheKey = "tx-follow-synced-" + user.uid;
+      var current = {};
+      (favoriteArtists||[]).forEach(function(a){ if(a && a.name) current[fKey(a.name)] = 1; });
+      var prev = window.__txPrev && window.__txPrev.uid === user.uid
+        ? window.__txPrev.keys
+        : (function(){ var c = safeGet(cacheKey); var o={}; (Array.isArray(c)?c:[]).forEach(function(k){o[k]=1;}); return o; })();
+      var jobs = [];
+      Object.keys(current).forEach(function(k){ if(!prev[k] || !window.__txPrev) jobs.push(window.txFollowers.set(k,user.uid,true)); });
+      Object.keys(prev).forEach(function(k){ if(!current[k]) jobs.push(window.txFollowers.set(k,user.uid,false)); });
+      try{ await Promise.all(jobs); }
+      catch(e){ console.warn("Follower counts could not be updated (check Firestore rules for artistFollowers).", e); return; }
+      window.__txPrev = { uid:user.uid, keys:current };
+      safeSet(cacheKey, Object.keys(current));
+    });
+    return syncing;
+  }
+
+  var origSave = window.saveFavoriteArtists;
+  window.saveFavoriteArtists = function(){
+    var r = origSave.apply(this, arguments);
+    window.__txSyncP = syncFollows();
+    return r;
+  };
+  var origSet = window.setTaninfyFavorites;
+  window.setTaninfyFavorites = function(){
+    var r = origSet.apply(this, arguments);
+    window.__txSyncP = syncFollows();
+    return r;
+  };
+
+  /* ---------- B) The artist page ---------- */
+  var root = document.getElementById("artistProfile");
+  if(!root) return;
+  root.classList.add("txa");
+
+  var I = {
+    back:'<svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>',
+    play:'<svg viewBox="0 0 24 24"><path d="M8 5.2v13.6a.9.9 0 0 0 1.37.77l10.8-6.8a.9.9 0 0 0 0-1.54L9.37 4.43A.9.9 0 0 0 8 5.2z"/></svg>',
+    pause:'<svg viewBox="0 0 24 24"><rect x="6" y="4.5" width="4.4" height="15" rx="1.5"/><rect x="13.6" y="4.5" width="4.4" height="15" rx="1.5"/></svg>',
+    dots:'<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="12" cy="19" r="1.8"/></svg>',
+    more:'<svg viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="18.5" cy="12" r="1.8"/></svg>',
+    check:'<svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+    plus:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
+    badge:'<svg viewBox="0 0 24 24"><path d="M12 1.8 14.6 4l3.4-.2.9 3.3 2.9 1.8-1.1 3.2 1.1 3.2-2.9 1.8-.9 3.3-3.4-.2L12 22.2 9.4 20l-3.4.2-.9-3.3-2.9-1.8 1.1-3.2-1.1-3.2L5.1 7.1 6 3.8 9.4 4z"/><path d="m8.2 12.2 2.6 2.6 5-5.2" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+    note:'<svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>',
+    users:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>',
+    cal:'<svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>',
+    link:'<svg viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg>',
+    heart:'<svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+    bars:'<svg viewBox="0 0 28 26"><rect x="1" y="8" width="2.6" height="10" rx="1.3"/><rect x="6" y="3" width="2.6" height="20" rx="1.3"/><rect x="11" y="10" width="2.6" height="6" rx="1.3"/><rect x="16" y="1" width="2.6" height="24" rx="1.3"/><rect x="21" y="6" width="2.6" height="14" rx="1.3"/></svg>'
+  };
+  var waveSvg='<svg class="txa-wave" viewBox="0 0 150 130" aria-hidden="true">'+
+    [[8,50,30],[26,30,70],[44,14,102],[62,38,54],[80,6,118],[98,32,66],[116,52,26],[134,64,2]]
+    .map(function(b){return '<rect x="'+b[0]+'" y="'+b[1]+'" width="7" height="'+(130-b[1]-b[2]%40)+'" rx="3.5"/>';}).join("")+'</svg>';
+
+  root.innerHTML =
+    '<div class="txa-top"><button class="txa-back" id="txaBack" type="button" aria-label="بازگشت">'+I.back+'</button>'+
+      '<div class="txa-brand">'+I.bars+'<b>Taninfy</b><span>/ طنین‌فای</span></div></div>'+
+    '<header class="txa-hero">'+
+      '<img class="txa-cover" id="txaCover" alt="">'+
+      '<div class="txa-hero-in">'+
+        '<div class="txa-avatar"><img id="txaAvatar" alt=""></div>'+
+        '<div class="txa-info">'+
+          '<h1><span id="txaName"></span><span id="txaBadge" hidden>'+I.badge+'</span></h1>'+
+          '<p class="txa-tag" id="txaTag"></p>'+
+          '<div class="txa-stats" id="txaStats"></div>'+
+          '<div class="txa-actions">'+
+            '<button class="txa-follow" id="txaFollow" type="button"></button>'+
+            '<button class="txa-round" id="txaShare" type="button" aria-label="اشتراک‌گذاری پروفایل">'+I.more+'</button>'+
+          '</div>'+
+        '</div>'+
+      '</div>'+
+    '</header>'+
+    '<div class="txa-tabs-wrap"><nav class="txa-tabs" id="txaTabs" role="tablist">'+
+      '<button class="txa-tab active" data-tab="songs" role="tab" type="button">آهنگ‌ها</button>'+
+      '<button class="txa-tab" data-tab="albums" role="tab" type="button">آلبوم‌ها</button>'+
+      '<button class="txa-tab" data-tab="playlists" role="tab" type="button">پلی‌لیست‌ها</button>'+
+      '<button class="txa-tab" data-tab="about" role="tab" type="button">درباره</button>'+
+    '</nav></div>'+
+    '<div class="txa-body" id="txaBody" data-tab="songs">'+
+      '<section class="txa-main">'+
+        '<div class="txa-pane" data-pane="songs" id="txaPaneSongs"></div>'+
+        '<div class="txa-pane" data-pane="albums" id="txaPaneAlbums"></div>'+
+        '<div class="txa-pane" data-pane="playlists" id="txaPanePlaylists"></div>'+
+      '</section>'+
+      '<aside class="txa-about" id="txaAbout">'+waveSvg+
+        '<h2>درباره هنرمند</h2><p class="txa-bio clamp" id="txaBio"></p>'+
+        '<button class="txa-more" id="txaBioMore" type="button" hidden>مشاهده بیشتر ⌄</button>'+
+        '<ul class="txa-facts" id="txaFacts"></ul>'+
+      '</aside>'+
+    '</div>';
+
+  var $ = function(id){ return document.getElementById(id); };
+  var cur = null;                 // {artist, meta, key, followers, album}
+  var fa = function(n){ return Number(n).toLocaleString("fa-IR"); };
+  var esc = function(v){ return typeof escapeHtml==="function" ? escapeHtml(v) : String(v); };
+
+  function metaFor(name){
+    var list = Array.isArray(window.TANINFY_ARTISTS) ? window.TANINFY_ARTISTS : [];
+    var k = artistKey(name);
+    for(var i=0;i<list.length;i++){
+      var e=list[i]; if(!e||!e.name) continue;
+      if(artistKey(e.name)===k) return e;
+      if(splitArtistNames(e.name).some(function(n){return artistKey(n)===k;})) return e;
+    }
+    return {};
+  }
+
+  /* ----- header ----- */
+  function renderStats(){
+    var n = cur.artist.songs.length;
+    var f = cur.followers==null ? "…" : fa(cur.followers);
+    $("txaStats").innerHTML = '<span>'+f+' دنبال‌کننده</span><i></i><span>'+fa(n)+' آهنگ</span>';
+    var facts = $("txaFacts");
+    var rows = '<li>'+I.note+'<span><b>'+fa(n)+'</b> آهنگ</span></li>'+
+      '<li>'+I.users+'<span><b>'+f+'</b> دنبال‌کننده</span></li>';
+    if(cur.meta.since) rows += '<li>'+I.cal+'<span>از <b>'+esc(String(cur.meta.since).replace(/\d/g,function(d){return "۰۱۲۳۴۵۶۷۸۹"[d];}))+'</b></span></li>';
+    facts.innerHTML = rows;
+  }
+  function renderFollow(){
+    var on = isFavoriteArtist(cur.artist.name);
+    var b = $("txaFollow");
+    b.classList.toggle("is-following", on);
+    b.innerHTML = on ? 'دنبال شده '+I.check : 'دنبال کردن '+I.plus;
+  }
+  async function refreshCount(){
+    var key = cur.key;
+    try{
+      await window.txFollowersReady;
+      var n = await window.txFollowers.count(key);
+      if(cur && cur.key===key){ cur.followers = n; renderStats(); }
+    }catch(e){
+      console.warn("Follower count unavailable.", e);
+      if(cur && cur.key===key){ cur.followers = cur.followers==null ? 0 : cur.followers; renderStats(); }
+    }
+  }
+
+  /* ----- songs ----- */
+  function songList(){
+    var all = cur.album ? cur.album.songs : cur.artist.songs;
+    return all.filter(function(x){ return x && x.song; });
+  }
+  function renderSongs(){
+    var list = songList(), ctx = list.map(function(x){return x.index;});
+    var head = '<div class="txa-sec-head"><h2>آهنگ‌ها</h2><span class="txa-count">'+fa(list.length)+' آهنگ</span>'+
+      (cur.album ? '<button type="button" class="txa-chip" id="txaChip">آلبوم: '+esc(cur.album.name)+' <b>×</b></button>' : '')+'</div>';
+    if(!list.length){ $("txaPaneSongs").innerHTML = head+'<div class="txa-empty">هنوز آهنگی برای این هنرمند اضافه نشده.</div>'; return; }
+    $("txaPaneSongs").innerHTML = head+'<div class="txa-songs">'+list.map(function(x){
+      var s=x.song;
+      return '<article class="txa-song" tabindex="0" role="button" data-index="'+x.index+'" aria-label="پخش '+esc(s.title||"آهنگ")+'">'+
+        '<img src="'+esc(s.cover||"")+'" alt="" loading="lazy"><div class="txa-song-shade"></div>'+
+        '<span class="txa-song-play">'+I.play+'</span>'+
+        '<div class="txa-song-meta"><strong>'+esc(s.title||"بدون نام")+'</strong><span>'+esc(s.artist||cur.artist.name)+'</span></div>'+
+        '<button type="button" class="txa-dots" aria-label="گزینه‌ها">'+I.dots+'</button></article>';
+    }).join("")+'</div>';
+    $("txaPaneSongs").dataset.ctx = JSON.stringify(ctx);
+    $("txaChip")?.addEventListener("click", function(){ cur.album=null; renderSongs(); });
+    updatePlaying();
+  }
+  function updatePlaying(){
+    root.querySelectorAll(".txa-song").forEach(function(c){
+      var idx = Number(c.dataset.index);
+      var on = idx===currentTrackIndex && !audioPlayer.paused;
+      c.classList.toggle("is-playing", on);
+      var p = c.querySelector(".txa-song-play"); if(p) p.innerHTML = on ? I.pause : I.play;
+    });
+  }
+  ["play","pause","ended","loadstart"].forEach(function(e){ audioPlayer.addEventListener(e, updatePlaying); });
+
+  /* ----- albums + playlists ----- */
+  function renderAlbums(){
+    var al = cur.artist.albums;
+    $("txaPaneAlbums").innerHTML = '<div class="txa-sec-head"><h2>آلبوم‌ها</h2><span class="txa-count">'+fa(al.length)+' آلبوم</span></div>'+
+      (al.length ? '<div class="txa-tiles">'+al.map(function(a,i){
+        return '<button type="button" class="txa-tile" data-album="'+i+'"><img src="'+esc(a.cover||"")+'" alt="" loading="lazy"><strong>'+esc(a.name)+'</strong><span>'+fa(a.songs.length)+' آهنگ</span></button>';
+      }).join("")+'</div>' : '<div class="txa-empty">آلبومی ثبت نشده.</div>');
+  }
+  function artistPlaylists(){
+    var k = artistKey(cur.artist.name);
+    return getTaninfyPlaylists().filter(function(pl){
+      return (Array.isArray(pl.songs)?pl.songs:[]).some(function(ref){
+        var s = getPlaylistSong(ref);
+        return s && splitArtistNames(s.artist).some(function(n){return artistKey(n)===k;});
+      });
+    });
+  }
+  function renderPlaylists(){
+    var pls = artistPlaylists();
+    $("txaPanePlaylists").innerHTML = '<div class="txa-sec-head"><h2>پلی‌لیست‌ها</h2><span class="txa-count">'+fa(pls.length)+' پلی‌لیست</span></div>'+
+      (pls.length ? '<div class="txa-tiles">'+pls.map(function(pl,i){
+        var songs=(pl.songs||[]).map(getPlaylistSong).filter(Boolean);
+        var cover = playlistCover(pl,songs);
+        return '<button type="button" class="txa-tile" data-pl="'+i+'">'+(cover?'<img src="'+esc(cover)+'" alt="" loading="lazy">':'<div class="txa-tile-ph">♫</div>')+
+          '<strong>'+esc(pl.name||"Playlist")+'</strong><span>'+fa(songs.length)+' آهنگ</span></button>';
+      }).join("")+'</div>' : '<div class="txa-empty">این هنرمند هنوز در پلی‌لیستی نیست.</div>');
+    $("txaPanePlaylists")._pls = pls;
+  }
+
+  /* ----- tabs ----- */
+  function setTab(t){
+    $("txaBody").dataset.tab = t;
+    root.querySelectorAll(".txa-tab").forEach(function(b){ b.classList.toggle("active", b.dataset.tab===t); });
+    if(t==="albums") renderAlbums();
+    if(t==="playlists") renderPlaylists();
+    root.scrollTo({top: Math.max(0, $("txaTabs").offsetTop - 70), behavior:"smooth"});
+  }
+  $("txaTabs").addEventListener("click", function(e){
+    var b = e.target.closest(".txa-tab"); if(b) setTab(b.dataset.tab);
+  });
+
+  /* ----- open ----- */
+  function openArtist(name, addHistory){
+    if(addHistory===undefined) addHistory = true;
+    var artist = getArtists().find(function(a){ return artistKey(a.name)===artistKey(name); });
+    if(!artist) return;
+    var meta = metaFor(artist.name);
+    cur = { artist:artist, meta:meta, key:fKey(artist.name), followers:null, album:null };
+
+    var avatar = artist.image || meta.image || "";
+    var cover = meta.cover || "";
+    var coverEl = $("txaCover");
+    coverEl.classList.toggle("is-fallback", !cover);
+    coverEl.removeAttribute("src");
+    var cSrc = cover || avatar || (artist.songs[0] && artist.songs[0].song.cover) || "";
+    if(cSrc) coverEl.src = cSrc;
+    var av = $("txaAvatar"); av.removeAttribute("src");
+    var aSrc = avatar || (artist.songs[0] && artist.songs[0].song.cover) || "";
+    if(aSrc) av.src = aSrc; av.alt = artist.name;
+
+    $("txaName").textContent = artist.name;
+    $("txaBadge").hidden = !meta.verified;
+    $("txaTag").textContent = meta.tagline || meta.genre || artist.genre || "";
+    $("txaTag").style.display = $("txaTag").textContent ? "" : "none";
+
+    var bio = meta.bio || "";
+    var bioEl = $("txaBio");
+    bioEl.textContent = bio || "هنوز توضیحی برای این هنرمند ثبت نشده است.";
+    bioEl.classList.add("clamp");
+    var moreBtn = $("txaBioMore"); moreBtn.hidden = bio.length < 140; moreBtn.textContent = "مشاهده بیشتر ⌄";
+
+    renderStats(); renderFollow(); renderSongs();
+    setTab("songs");
+    root.scrollTop = 0;
+
+    root.classList.add("active");
+    root.setAttribute("aria-hidden","false");
+    if(typeof searchSuggestions!=="undefined") searchSuggestions.classList.remove("active");
+    if(addHistory) history.pushState({taninfy:true,artist:artist.name},"","#artist-"+encodeURIComponent(artist.name));
+    refreshCount();
+  }
+  window.openArtistProfile = openArtist;
+
+  /* ----- events ----- */
+  $("txaBack").addEventListener("click", function(){ closeArtistProfile(true); });
+  $("txaBioMore").addEventListener("click", function(){
+    var c = $("txaBio").classList.toggle("clamp");
+    this.textContent = c ? "مشاهده بیشتر ⌄" : "کمتر ⌃";
+  });
+
+  $("txaFollow").addEventListener("click", async function(){
+    if(!cur) return;
+    var btn = this, a = cur.artist, key = cur.key;
+    btn.disabled = true;
+    var before = isFavoriteArtist(a.name);
+    var ok = await toggleFavoriteArtist({ name:a.name, image:a.image||"" });
+    if(!ok){ btn.disabled = false; closeArtistProfile(false); return; }   // not signed in → login page opens
+    var after = isFavoriteArtist(a.name);
+    if(cur && cur.key===key){
+      renderFollow();
+      if(after!==before && cur.followers!=null){ cur.followers = Math.max(0, cur.followers + (after?1:-1)); renderStats(); }
+    }
+    try{ await window.__txSyncP; }catch(e){}
+    if(cur && cur.key===key) await refreshCount();
+    btn.disabled = false;
+    if(typeof showSuccessCheck==="function") showSuccessCheck(after ? "دنبال شد" : "دنبال کردن لغو شد");
+  });
+
+  $("txaShare").addEventListener("click", async function(){
+    if(!cur) return;
+    var u = new URL(location.href); u.search=""; u.hash = "artist-"+encodeURIComponent(cur.artist.name);
+    var url = u.toString();
+    try{
+      if(navigator.share){ await navigator.share({title:cur.artist.name+" · Taninfy", url:url}); return; }
+      await navigator.clipboard.writeText(url);
+      if(typeof showSuccessCheck==="function") showSuccessCheck("لینک پروفایل کپی شد");
+    }catch(e){}
+  });
+
+  $("txaPaneAlbums").addEventListener("click", function(e){
+    var t = e.target.closest(".txa-tile"); if(!t) return;
+    cur.album = cur.artist.albums[Number(t.dataset.album)] || null;
+    renderSongs(); setTab("songs");
+  });
+  $("txaPanePlaylists").addEventListener("click", function(e){
+    var t = e.target.closest(".txa-tile"); if(!t) return;
+    var pl = ($("txaPanePlaylists")._pls||[])[Number(t.dataset.pl)]; if(!pl) return;
+    closeArtistProfile(false);
+    openTaninfyPlaylist(pl);
+  });
+
+  /* song cards + ⋮ menu */
+  var menuEl = null;
+  function closeMenu(){ if(menuEl){ menuEl.remove(); menuEl=null; } }
+  async function toggleSongFav(idx){
+    var s = songCatalog[idx]; if(!s) return;
+    if(window.taninfyAuthReady) await window.taninfyAuthReady;
+    if(!window.taninfyCurrentUser){
+      var st=$("loginStatus"); if(st) st.textContent="برای لایک کردن آهنگ، اول باید در Taninfy ثبت‌نام کنی.";
+      closeArtistProfile(false); showPage("login"); return;
+    }
+    var i = favorites.findIndex(function(f){ return f.songId===s.id || (f.title===s.title && f.artist===s.artist); });
+    if(i>=0) favorites.splice(i,1);
+    else favorites.push({ songId:s.id||String(idx), title:s.title||"بدون نام", artist:s.artist||"هنرمند نامشخص" });
+    saveFavorites(); renderFavorites(); syncHearts();
+    if(typeof showSuccessCheck==="function") showSuccessCheck(i>=0 ? "از علاقه‌مندی‌ها حذف شد" : "به علاقه‌مندی‌ها اضافه شد");
+  }
+  async function copySongLink(idx){
+    var s = songCatalog[idx]; if(!s) return;
+    var u = new URL(location.href); u.hash=""; u.search=""; u.searchParams.set("song", s.id!=null ? s.id : idx);
+    try{ await navigator.clipboard.writeText(u.toString()); if(typeof showSuccessCheck==="function") showSuccessCheck("لینک آهنگ کپی شد"); }
+    catch(e){ window.prompt("لینک آهنگ را کپی کن:", u.toString()); }
+  }
+  function openMenu(btn, idx){
+    closeMenu();
+    var s = songCatalog[idx]; if(!s) return;
+    var isFav = favorites.some(function(f){ return f.songId===s.id || (f.title===s.title && f.artist===s.artist); });
+    menuEl = document.createElement("div"); menuEl.className="txa-menu"; menuEl.setAttribute("role","menu");
+    menuEl.innerHTML = '<button type="button" data-a="fav">'+I.heart+'<span>'+(isFav?"حذف از علاقه‌مندی‌ها":"افزودن به علاقه‌مندی‌ها")+'</span></button>'+
+                       '<button type="button" data-a="link">'+I.link+'<span>کپی لینک آهنگ</span></button>';
+    document.body.appendChild(menuEl);
+    var r = btn.getBoundingClientRect(), w = menuEl.offsetWidth, h = menuEl.offsetHeight;
+    menuEl.style.left = Math.max(8, Math.min(innerWidth-w-8, r.right-w)) + "px";
+    menuEl.style.top  = (r.bottom+h+12 > innerHeight ? Math.max(8, r.top-h-6) : r.bottom+6) + "px";
+    menuEl.addEventListener("click", function(e){
+      var b = e.target.closest("button"); if(!b) return;
+      var a = b.dataset.a; closeMenu();
+      if(a==="fav") toggleSongFav(idx); else copySongLink(idx);
+    });
+  }
+  document.addEventListener("click", function(e){ if(menuEl && !menuEl.contains(e.target) && !e.target.closest(".txa-dots")) closeMenu(); });
+  root.addEventListener("scroll", closeMenu, {passive:true});
+
+  function playCard(card){
+    var idx = Number(card.dataset.index); if(!songCatalog[idx]) return;
+    var ctx=[]; try{ ctx = JSON.parse($("txaPaneSongs").dataset.ctx||"[]"); }catch(e){}
+    if(currentTrackIndex===idx && !audioPlayer.paused){ userPaused=true; audioPlayer.pause(); return; }
+    if(currentTrackIndex===idx && audioPlayer.paused){ audioPlayer.play().catch(function(){}); return; }
+    setPlayerTrack(idx, true, ctx.length ? ctx : null);
+  }
+  $("txaPaneSongs").addEventListener("click", function(e){
+    var d = e.target.closest(".txa-dots");
+    var card = e.target.closest(".txa-song"); if(!card) return;
+    if(d){ e.stopPropagation(); openMenu(d, Number(card.dataset.index)); return; }
+    playCard(card);
+  });
+  $("txaPaneSongs").addEventListener("keydown", function(e){
+    if(e.key!=="Enter" && e.key!==" ") return;
+    var card = e.target.closest(".txa-song"); if(!card || e.target.closest(".txa-dots")) return;
+    e.preventDefault(); playCard(card);
+  });
+
+  /* body class (lifts the mini-player above the overlay) */
+  new MutationObserver(function(){ document.body.classList.toggle("txa-open", root.classList.contains("active")); closeMenu(); })
+    .observe(root,{attributes:true,attributeFilter:["class"]});
+
+  /* deep link: index.html#artist-Name */
+  window.addEventListener("load", function(){
+    var m = location.hash.match(/^#artist-(.+)$/);
+    if(m){ try{ openArtist(decodeURIComponent(m[1]), false); }catch(e){} }
+  });
+})();
+</script>
+
+<script type="module" id="txaFirebase">
+import { getApp } from "https://www.gstatic.com/firebasejs/13.2.0/firebase-app.js";
+import { getFirestore, doc, setDoc, deleteDoc, collection, getCountFromServer }
+  from "https://www.gstatic.com/firebasejs/13.2.0/firebase-firestore.js";
+
+const db = getFirestore(getApp());
+
+/* One tiny document per (artist, follower): artistFollowers/{artist}/users/{uid}.
+   The follower number on the page is simply the count of those documents, so it
+   can never drift, and following twice can never count twice. */
+window.txFollowers = {
+  async count(key){
+    const snap = await getCountFromServer(collection(db, "artistFollowers", key, "users"));
+    return snap.data().count;
+  },
+  async set(key, uid, on){
+    const ref = doc(db, "artistFollowers", key, "users", uid);
+    if(on) await setDoc(ref, { uid, at: Date.now() });
+    else await deleteDoc(ref);
+  }
+};
+window.__txFRes && window.__txFRes();
+</script>
+<!-- ====================== END TANINFY ARTIST PAGE ====================== -->
+
 <!-- ====================== END TANINFY BUTTON POLISH ====================== -->
