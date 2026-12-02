@@ -4296,7 +4296,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FA%C5%9EK%20-%20Dedubl%C3%BCman%20Ft%20Cem%20Adrian.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.cn8Iz1Ioic40jz1_mBsLmQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4306,7 +4306,7 @@ window.TANINFY_SONGS = [
     album: "Harry's House",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAs%20It%20Was%20-%20Harry%20Styles.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.Nv0jmaUZv-1Jz-fHVGzGXwHaNK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4326,7 +4326,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCheshme%20Man%20-%20Dariush.mp3?versionId=",
-    cover: "",
+    cover: "https://m.media-amazon.com/images/I/71CeSwfXRuL._AC_SL1200_.jpg",
     featured: true
   },
   {
@@ -4336,7 +4336,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBrother%20Mine%20-%20David%20Arnold%20And%20Michael%20Price.mp3?versionId=",
-    cover: "",
+    cover: "https://i.ytimg.com/vi/L7A1XDyuFcM/maxresdefault.jpg",
     featured: true
   },
   {
@@ -4346,7 +4346,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGonjishk%2CBarf%2CBaroon%20-%20Evlin%20Baghcheban.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.BDEProHnCdIVDdKA0Qj4EQHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4356,7 +4356,7 @@ window.TANINFY_SONGS = [
     album: "Ten Summoner's Tales",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FShape%20Of%20My%20Heart%20-%20Sting.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.fkysv7ANCBI96qIwgybk9gHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4366,7 +4366,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDashte%20Parvaneha%20-%20Koorosh.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.d4_COdrYNmSEIS4ac-oCYwHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4376,7 +4376,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFeel%20-%20Beneld%2C%20BURY.mp3?versionId=",
-    cover: "",
+    cover: "https://artwork.anghcdn.co/webp/?id=235618020&size=296",
     featured: true
   },
   {
@@ -4386,7 +4386,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FK%C3%BC%C3%A7%C3%BC%C4%9F%C3%BCm%20-%20Sezen%20Aksu.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.uaeh2G0aANJ6Bys2_ccvfAHaEN?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4396,7 +4396,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FZendegi%20Hamine%20-%20Arta%20&%20Koorosh.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-lhEF9oAL7H4fZCAb-fyObtg-t1080x1080.jpg",
     featured: true
   },
   {
@@ -4406,7 +4406,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLondon%20grammer%20-%20Night%20call.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.0uN0uiE_qhOqaxjEbckuLAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4416,7 +4416,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAmanati%20-%20Sijal.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.rYE-x71TMpSr3OG7hby3xwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4426,7 +4426,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FReady%20For%20War%20%5BRemix%5D-%202Pac.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.t3xOdc5eeH6N51_JiURHOgHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4436,7 +4436,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIf%20I%20Killed%20Someone%20For%20You%20-%20Alec%20Benjamin.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.0xMJiV1mWlJKnOWUJ7qWQQHaJP?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4446,7 +4446,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSomeday%20I%27ll%20Get%20It%20-%20Alek%20Olsen.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.hjUJqqhYfjdFAdigWQICBAHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4456,7 +4456,7 @@ window.TANINFY_SONGS = [
     album: "Elvis",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FReady%20Teddy%20-%20Elvis%20Presley.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.HezuVyH8Gv4W8XWfVN4nEgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4466,7 +4466,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMorghane%20Ghamgin%20-%20Fereydoun%20Farokhzad.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.LIy1yc9JHEJir245dq4D7wAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4476,7 +4476,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTanasokh%20-%20Amir%20Tataloo.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.F0uMqly6t73OocqbOKj7BwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4486,7 +4486,7 @@ window.TANINFY_SONGS = [
     album: "Ice on the Dune",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWe%20Are%20The%20People%20-%20Empire%20Of%20The%20Sun.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.SZ5K6djkKfbqFvH2yIBW5gHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4496,7 +4496,7 @@ window.TANINFY_SONGS = [
     album: "Back to Black",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYou%20Know%20Im%20No%20Good%20-%20Amy%20Winehouse.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.aTftKGnQ384oOLUzAZvh5AHaHf?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4506,7 +4506,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGoodbye%20My%20Love%20Goodbye%20-%20Demis%20Roussos.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Ijp0dv-pcosGI0RX982xbAHaHd?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4516,7 +4516,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSaghi%20-%20Kooroah%20&%20The%20Don.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.N1AAkMGiG_m3Qt1H_8vkJQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4536,7 +4536,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNo%20Time%20To%20Die%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.OKu5Ita3oB-J5BOXHutBvQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4556,7 +4556,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOcean%20Eyes%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.fuFRgmxVu2ForPlF5_FP1gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4586,7 +4586,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYasaklarda%20-%20Cevdet%20Ba%C4%9Fca.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.QQlrnPDh6_uW4JuayTqSsgHaEF?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4596,7 +4596,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOnce%20Upon%20a%20Time%20in%20Iran%20-%20Kayhan%20Kalhor.mp3?versionId=",
-    cover: "",
+    cover: "https://static.qobuz.com/images/covers/xa/tx/uutq8lwsstxxa_600.jpg",
     featured: true
   },
   {
@@ -4606,7 +4606,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWolf%20River%20-%20Reign%20Wolf.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/e7a41508a9eef5e095376c3c0d178e39.600x600x1.jpg",
     featured: true
   },
   {
@@ -4616,7 +4616,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDon%27t%20Wanna%20Be%20Here%20-%20Naits%20X%20Boyfifty.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-ZluSnjdCUTAqsY4l-VWFzMA-t500x500.png",
     featured: true
   },
   {
@@ -4626,7 +4626,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAmura%20-%20Minimum%20%28320%29.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.Yl4Ofqw0dulK1kWdFUuOqwHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4636,7 +4636,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSABI%20x%20MIA%20BOYKA%20-%20%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BD%D0%B8%D0%BC%D1%83%D0%BC.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/OIP.znIpQbWCv0X8I5u-_afIAAAAAA?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4646,7 +4646,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2F04%2003%27%20Bonnie%20&%20Clyde.mp3?versionId=",
-    cover: "",
+    cover: "https://img.discogs.com/SgeaFAHgV6DQNJsOePaDRlq_cgA=/fit-in/600x596/filters:strip_icc():format(jpeg):mode_rgb():quality(90)/discogs-images/R-7745225-1447899059-2707.jpeg.jpg",
     featured: true
   },
   {
@@ -4656,7 +4656,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAkhariya%20Baghalet%20Bo%20Raftan%20Midad%20UpMusics.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.cElXMdhSazabRucnP4UkqAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
