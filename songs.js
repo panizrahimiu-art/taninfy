@@ -195,7 +195,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "25",
     language: "انگلیسی",
-    src: "https://download.bibis.ir/Music/English/Adele/Adele-All-I-Ask_bibis.ir.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAll%20I%20Ask%20-%20Adele.mp3?versionId=",
     cover: "https://hanimusic.ir/api/cover/Adele/When%20We%20Were%20Young.jpg",
     featured: true
   },
@@ -1665,7 +1665,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "",
     language: "فارسی",
-    src: "https://dl.mokhtalefmusic.com/music/1402/07/15/Arta%20ft%20Parsa%20-%20Dead%20Inside.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDead%20Inside%20-%20Parsa%20&%20Arta.mp3?versionId=",
     cover: "https://solahang.ir/wp-content/uploads/2023/10/Arta-Parsa-Dead-Inside-img.jpg",
     featured: true
   },
@@ -1765,7 +1765,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "",
     language: "فارسی",
-    src: "https://dl.mahtabmusic.ir/1403/12/single/Mehrad%20Hidden%20-%20Mano%20Bespar.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMano%20Bespar%20-%20Mehrad%20Hidden.mp3?versionId=",
     cover: "https://www.playmusic.ir/images/thumbnails/music/2025/02/19/117444_400.webp",
     featured: true
   },
@@ -1825,7 +1825,7 @@ window.TANINFY_SONGS = [
     genre: "Traditional",
     album: "",
     language: "فارسی",
-    src: "https://dl2.hitseda.com/1403/%D9%BE%D9%84%DB%8C-%D9%84%DB%8C%D8%B3%D8%AA/%D9%87%D9%85%D8%A7%DB%8C%D9%88%D9%86-%D8%B4%D8%AC%D8%B1%DB%8C%D8%A7%D9%86/Homayoun%20Shajarian%20-%20Irane%20Man.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIrane%20Man%20-%20Homayoun%20Shajarian.mp3?versionId=",
     cover: "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/33/ec/23/33ec23c8-6474-9100-19cb-5f9e6ce6368c/4f02ac0c-7905-4783-b6cc-b2789a42c6d2.jpg/1200x630bf-60.jpg",
     featured: true
   },
@@ -4657,6 +4657,296 @@ window.TANINFY_SONGS = [
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAkhariya%20Baghalet%20Bo%20Raftan%20Midad%20UpMusics.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.cElXMdhSazabRucnP4UkqAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    title: "Swan Lake [Scene]",
+    artist: "Pyotr Ilyich Tchaikovsky",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSwan%20Lake%20%5BScene%5D%20-%20Pyotr%20Ilyich%20Tchaikovsky.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Male Fantasy",
+    artist: "Billie Eilish",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMale%20Fantasy%20-%20Billie%20Eilish.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Cantoluna",
+    artist: "Secret Garden",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCantoluna%20-%20Secret%20Garden.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Fly Me To The Moon",
+    artist: "Frank Sinatra",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFly%20Me%20To%20The%20Moon%20-%20Frank%20Sinatra.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Meet You At The Graveyard",
+    artist: "Cleffy",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMeet%20You%20At%20The%20Graveyard%20-%20Cleffy.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Ozledim",
+    artist: "Murat Boz",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOzledim%20-%20Murat%20Boz.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Love Is",
+    artist: "Xaniar Khosravi & Dekamond",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLove%20Is%20-%20Xaniar%20Khosravi%20And%20Dekamond.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Mese Sam",
+    artist: "Mehyad & Lenna",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMese%20Sam%20-%20Mehyad%20&%20Lenna.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Oops I Did It Again",
+    artist: "Britney Spears",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOops%20I%20Did%20It%20Again%20-%20Britney%20Spears.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "TV",
+    artist: "Billie Eilish",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTV%20-%20Billie%20Eilish.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Khodafez",
+    artist: "Mehrad Hidden & Sepehr Khalse",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhodafez%20-%20Mehrad%20Hidden%20&%20Sepehr%20Khalse.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Skyfall",
+    artist: "Adele",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSkyfall%20-%20Adele.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Who Is It",
+    artist: "Michael Jackson",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWho%20Is%20It%20-%20Michael%20Jackson.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Rolling In The Deep",
+    artist: "Adele",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FRolling%20In%20The%20Deep%20-%20Adele.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Fayde Nadare",
+    artist: "Alireza Eftekhari",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFayde%20Nadare%20-%20Alireza%20Eftekhari.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Jadeye Yektarafe",
+    artist: "Morteza Pashaei",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJadeye%20Yektarafe%20-%20Morteza%20Pashaei.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Easy On Me",
+    artist: "Adele",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEasy%20On%20Me%20-%20Adele.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Sigma",
+    artist: "Secret Garden",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSigma%20-%20Secret%20Garden.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Khial Mikardam",
+    artist: "Amin Habibi",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhial%20Mikardam%20Pisham%20Mimoone%20%28320%29.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Norouz To Rahe",
+    artist: "Evlin Baghcheban",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNorouz%20To%20Rahe%20-%20Evlin%20Baghcheban.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Waltz No.II",
+    artist: "André Rieu",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWaltz%20No.II%20-%20Andr%C3%A9%20Rieu.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Bezan Baroon",
+    artist: "Dekamond",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBezan%20Baroon%20-%20Dekamond.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Say Say Say",
+    artist: "Michael Jackson",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSay%20Say%20Say%20-%20Michael%20Jackson.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
     featured: true
   },
   {
