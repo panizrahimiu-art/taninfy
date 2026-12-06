@@ -175,7 +175,7 @@ window.TANINFY_SONGS = [
     genre: "Dream Pop",
     album: "X's",
     language: "انگلیسی",
-    src: "https://bedunim.ir/wp-content/uploads/2024/06/Cigarettes_After_Sex_Baby_Blue_Movie_fkp8jLNJEpU_140.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCigarettes%20After%20Sex%20-%20Baby%20Blue%20Movie.mp3?versionId=",
     cover: "https://persianmoozek.ir/_next/image?url=https%3A%2F%2Fdlpersianmoozek.476978.ir.cdn.ir%2Fgallery%2FCigarettes%20After%20Sex%2FX%27s.jpg&w=640&q=75",
     featured: true
   },
@@ -305,7 +305,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "25",
     language: "انگلیسی",
-    src: "https://download.bibis.ir/Music/English/Adele/Adele-I-miss-you_bibis.ir.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Miss%20You%20-%20Adele.mp3?versionId=",
     cover: "https://www.appahangx.com/cdn/tracks-cover/1403/06/7426172494888629641724948886606217249488863186.jpg",
     featured: true
   },
@@ -375,7 +375,7 @@ window.TANINFY_SONGS = [
     genre: "Arabesk",
     album: "",
     language: "ترکی استانبولی",
-    src: "https://dl.navazmusics.com/Singers/A/Ahmet%20Kaya/320/Penceresiz%20Kaldim%20Anne%28navazmusic%29.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPenceresiz%20Kaldim%20Anne%20-%20Ahmet%20Kaya.mp3?versionId=",
     cover: "https://th.bing.com/th/id/OIP.tfmGGPsK3un74ZcaSr16ugHaHP?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -1075,7 +1075,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "Talk That Talk",
     language: "انگلیسی",
-    src: "https://download.bibis.ir/Music/English/Rihanna/Rihanna-Drunk-On-Love_bibis.ir.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDrunk%20On%20Love%20-%20Rihanna.mp3?versionId=",
     cover: "https://bibis.ir/wp-content/uploads/2024/03/Rihanna-Drunk-on-Love_bibis.ir_.jpg",
     featured: true
   },
@@ -4886,6 +4886,216 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSay%20Say%20Say%20-%20Michael%20Jackson.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Chihiro",
+    artist: "Billie Eilish",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FChihiro%20-%20Billie%20Eilish.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Beanie",
+    artist: "Chezile",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBeanie%20-%20Chezile.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Parisienne Moonlight",
+    artist: "Anathema",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAnathema-Parisienne-Moonlight.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Booye Gandom",
+    artist: "Dariush",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBooye%20Gandom%20-%20Dariush.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "U-Turn (Lili)",
+    artist: "Aaron",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLili%20U%20Turn%20-%20Aaron.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Mara Beboos",
+    artist: "Sogand",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMara%20Beboos%20-%20Sogand.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Hamin Moonde Bood",
+    artist: "Mohsen Chavoshi",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamin%20Moonde%20Bood%20-%20Mohsen%20Chavoshi.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Good Love Die",
+    artist: "Chance Peña",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGood%20Love%20Die%20-%20Chance%20Pe%C3%B1a.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "Set Fire To The Rain",
+    artist: "Adele",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSet%20Fire%20To%20The%20Rain%20-%20Adele.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "The Music Played",
+    artist: "Matt Monro",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMatt%20Monro%20-%20The%20Music%20Played.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
     cover: "",
     featured: true
   },
