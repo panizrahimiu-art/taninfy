@@ -186,7 +186,7 @@ window.TANINFY_SONGS = [
     album: "Be Man Nago Doset Daram - Single",
     language: "فارسی",
     src: "https://musicstaj.musitraf.com/song404/paeiz/Be%20Man%20Nago%20Doset%20Daram.mp3",
-    cover: "https://gitarmuzic.com/wp-content/uploads/2025/07/dariush-be-man-nago-doset-daram.jpg",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.yeqNgUxzZ6LQ8QkPXirprgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -1266,7 +1266,7 @@ window.TANINFY_SONGS = [
     album: "Man Bayad Miraftam - Single",
     language: "فارسی",
     src: "https://dl.ememay.ir/2024/10/Mohsen-Chavoshi-Man-Bayad-Miraftam.mp3",
-    cover: "https://i.ytimg.com/vi/v8MbHq5mCwM/maxresdefault.jpg",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.1ULp3zZaYMY7qxxOV05BIAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3196,7 +3196,7 @@ window.TANINFY_SONGS = [
     album: "Dele Man Migeryad - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDele%20Man%20Migeryad%20-%20Homayoun%20Shajarian.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.aRl_5GIXYtfpWH8mBd1srAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3870,16 +3870,6 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    title: "Be Man Nago",
-    artist: "Dariush",
-    genre: "Pop",
-    album: "Be Man Nago - Single",
-    language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBe%20Man%20Nago%20-%20Dariush.mp3?versionId=",
-    cover: "https://images.genius.com/40f71de136e66dfe6acea077b7b03e9a.599x599x1.jpg",
-    featured: true
-  },
-  {
     title: "Ayrilik",
     artist: "Selda Bağcan",
     genre: "Folk",
@@ -4046,7 +4036,7 @@ window.TANINFY_SONGS = [
     album: "Bipanah - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBipanah%20-%20Viguen.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.j-bv-ev9xWtsnHcAHkNYsQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4086,7 +4076,7 @@ window.TANINFY_SONGS = [
     album: "Dadim Raft Toro - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDadim%20Raft%20Toro%20-%20Leito.mp3?versionId=",
-    cover: "",
+    cover: "https://m.media-amazon.com/images/I/61kjfG9wTdL.jpg",
     featured: true
   },
   {
@@ -4096,7 +4086,7 @@ window.TANINFY_SONGS = [
     album: "Hanoozam - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTouraj%20Shabankhani%20-%20Hanoozam%20%28320%29.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.ey-v2vZDcsgG5njiBsDdwQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4131,12 +4121,12 @@ window.TANINFY_SONGS = [
   },
   {
     title: "Ey Jan",
-    artist: "Beigi & Khalse",
+    artist: "Sami Beigi & Sepehr Khalse",
     genre: "Hip-Hop",
     album: "Ey Jan - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEy%20Jan%20%5BBeigi%20&%20Khalse%5D.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.71Epj5MCgrq3ySz3u-_DQgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4146,7 +4136,7 @@ window.TANINFY_SONGS = [
     album: "Love Story",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLove%20Story%20-%20Andy%20Williams.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.gf1j0V8FdwHWbkp1OiVVjAHaE5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4156,7 +4146,7 @@ window.TANINFY_SONGS = [
     album: "Heroes & Villains",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FToo%20Many%20Nights%20-%20Metro%20Boomin.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.4Glad8x8NX0_7ia5kY54QQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4216,7 +4206,7 @@ window.TANINFY_SONGS = [
     album: "Darling - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDarling%20-%20Dblock%20Europe.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.M2pI8VpAsiQz9EVJxR9D-QHaHo?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4236,7 +4226,7 @@ window.TANINFY_SONGS = [
     album: "Ave Maria - Single",
     language: "لاتین",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAve%20Maria%20-%20Barbara%20Bonney.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th/id/R.b312a03a5364dce19ec564acff3a0816?rik=jWxZi6A5Bx8A1w&pid=ImgRaw&r=0",
     featured: true
   },
   {
