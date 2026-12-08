@@ -2976,7 +2976,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOne%20And%20Only%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3696,7 +3696,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FRumour-Has-It-Adele-320.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3816,7 +3816,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTurning%20Tables%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3966,7 +3966,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLovesong%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4546,7 +4546,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDont%20You%20Remember%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4766,7 +4766,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FRolling%20In%20The%20Deep%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4946,7 +4946,7 @@ window.TANINFY_SONGS = [
     album: "21",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSet%20Fire%20To%20The%20Rain%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.UiprkSWacpbJLrw6U-Y7wwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
