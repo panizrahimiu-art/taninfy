@@ -4666,7 +4666,7 @@ window.TANINFY_SONGS = [
     album: "It Might as Well Be Swing",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFly%20Me%20To%20The%20Moon%20-%20Frank%20Sinatra.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.J05YRS1sBXoanXq5LlE_IQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4676,7 +4676,7 @@ window.TANINFY_SONGS = [
     album: "Meet You At The Graveyard - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMeet%20You%20At%20The%20Graveyard%20-%20Cleffy.mp3?versionId=",
-    cover: "",
+    cover: "https://t2.genius.com/unsafe/600x600/https://images.genius.com/7b5d751a43a94f4ab2ccfe2943b6fd29.1000x1000x1.png",
     featured: true
   },
   {
@@ -4686,7 +4686,7 @@ window.TANINFY_SONGS = [
     album: "Ozledim - Single",
     language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOzledim%20-%20Murat%20Boz.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.eUi6Q8UedFzQGO8PjoCaGQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4696,7 +4696,7 @@ window.TANINFY_SONGS = [
     album: "Love Is - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLove%20Is%20-%20Xaniar%20Khosravi%20And%20Dekamond.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.kUlnwfoP12fa0D2ExZTfiAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4706,7 +4706,7 @@ window.TANINFY_SONGS = [
     album: "Mese Sam - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMese%20Sam%20-%20Mehyad%20&%20Lenna.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-XXlQzMozz5HrqFMi-ZzywGA-t1080x1080.jpg",
     featured: true
   },
   {
@@ -4716,7 +4716,7 @@ window.TANINFY_SONGS = [
     album: "Oops!... I Did It Again",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOops%20I%20Did%20It%20Again%20-%20Britney%20Spears.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.--tTrZPMUNBIN1hPqLPz6QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4736,7 +4736,7 @@ window.TANINFY_SONGS = [
     album: "Khodafez - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhodafez%20-%20Mehrad%20Hidden%20&%20Sepehr%20Khalse.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.tZSZFY_3gtSc5njXpdGGEQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4746,7 +4746,7 @@ window.TANINFY_SONGS = [
     album: "Skyfall - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSkyfall%20-%20Adele.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.D8SO9KzGGwhrM6IRBIwEngHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4776,7 +4776,7 @@ window.TANINFY_SONGS = [
     album: "Fayde Nadare - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFayde%20Nadare%20-%20Alireza%20Eftekhari.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.pal1BtNskZIi2uVvGItOkgAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4786,7 +4786,7 @@ window.TANINFY_SONGS = [
     album: "Jadeye Yektarafe - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJadeye%20Yektarafe%20-%20Morteza%20Pashaei.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.QIO9Iat_JaIr7x36QsPpzQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4816,7 +4816,7 @@ window.TANINFY_SONGS = [
     album: "Khial Mikardam - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKhial%20Mikardam%20Pisham%20Mimoone%20%28320%29.mp3?versionId=",
-    cover: "",
+    cover: "https://iranmusic.ir/wp-content/uploads/2023/01/Amin-Habibi-Khial-Mikardam-Pisham-Mimoone.jpg",
     featured: true
   },
   {
@@ -4826,7 +4826,7 @@ window.TANINFY_SONGS = [
     album: "Rangin Kamoon",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNorouz%20To%20Rahe%20-%20Evlin%20Baghcheban.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.MRKOmlwXLHlbQ3atNPbEBQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4836,7 +4836,7 @@ window.TANINFY_SONGS = [
     album: "Waltz No.II - Single",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWaltz%20No.II%20-%20Andr%C3%A9%20Rieu.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.QoQp4nVZaaKJzvb-mLnFWQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4846,7 +4846,7 @@ window.TANINFY_SONGS = [
     album: "Bezan Baroon - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBezan%20Baroon%20-%20Dekamond.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.tcIFg5VTUbKI2PDHYpU5TQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4856,7 +4856,7 @@ window.TANINFY_SONGS = [
     album: "Pipes of Peace",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSay%20Say%20Say%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "",
+    cover: "https://i1.sndcdn.com/artworks-ujJbyVTjBi7hU8xe-bayC6A-t500x500.jpg",
     featured: true
   },
   {
@@ -4876,7 +4876,7 @@ window.TANINFY_SONGS = [
     album: "Beanie - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBeanie%20-%20Chezile.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.le0_Ky7NxR5HOSADLpUh0wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4886,7 +4886,7 @@ window.TANINFY_SONGS = [
     album: "Judgement",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAnathema-Parisienne-Moonlight.mp3?versionId=",
-    cover: "",
+    cover: "https://i.scdn.co/image/ab67616d00001e02039c7b3731b8197fbf73bbc2",
     featured: true
   },
   {
@@ -4896,7 +4896,7 @@ window.TANINFY_SONGS = [
     album: "Booye Gandom - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBooye%20Gandom%20-%20Dariush.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.OLkJqjSIdFuY88J7r8_QyAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4906,7 +4906,7 @@ window.TANINFY_SONGS = [
     album: "Artificial Animals Riding on Neverland",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLili%20U%20Turn%20-%20Aaron.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.jBW0eyjC8XAS1Dc6SwHQ1QHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4916,7 +4916,7 @@ window.TANINFY_SONGS = [
     album: "Mara Beboos (Sogand) - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMara%20Beboos%20-%20Sogand.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.bA5TZ20G25kDFG5i4Re2hAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4926,7 +4926,7 @@ window.TANINFY_SONGS = [
     album: "Hamin Moonde Bood - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHamin%20Moonde%20Bood%20-%20Mohsen%20Chavoshi.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.kxpSOkktPPCmF8t6Pz2bVwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4936,7 +4936,7 @@ window.TANINFY_SONGS = [
     album: "Good Love Die - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FGood%20Love%20Die%20-%20Chance%20Pe%C3%B1a.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.GsVhMZ5zgeCsspnwvSQQxgHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4956,7 +4956,7 @@ window.TANINFY_SONGS = [
     album: "The Music Played - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMatt%20Monro%20-%20The%20Music%20Played.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.919JwpXkxWvYo1ff1xFPfQAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
