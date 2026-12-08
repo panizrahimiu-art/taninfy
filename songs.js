@@ -4166,7 +4166,7 @@ window.TANINFY_SONGS = [
     album: "Time",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNo%20Me%20-%20Kensington.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.lZACtQdfRxd5Cb5JCNTcEwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
