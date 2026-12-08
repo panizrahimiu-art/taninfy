@@ -1616,7 +1616,7 @@ window.TANINFY_SONGS = [
     album: "Thriller",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBillie%20Jean%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "https://tinixmusic.ir/wp-content/uploads/2026/06/Billie-Jean-Michael-Jackson-1.webp",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.HYESc1OYHv5a-wFT4771pQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2346,7 +2346,7 @@ window.TANINFY_SONGS = [
     album: "Dangerous",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIn%20The%20Closet%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "https://tse4.mm.bing.net/th/id/OIP.-dxJRz3eTEAA4q59oB7SHQHaHa?r=0&w=2500&h=2500&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://th.bing.com/th?id=OIF.6oGuTRzAbWvSXpFkTBZ%2fdg&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2556,7 +2556,7 @@ window.TANINFY_SONGS = [
     album: "Thriller",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBeat%20It%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "https://th.bing.com/th?id=OIF.6cI3XmxfF%2fbbKAOXo5Wobw&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.HYESc1OYHv5a-wFT4771pQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3456,7 +3456,7 @@ window.TANINFY_SONGS = [
     album: "Bad",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLeave%20Me%20Alone%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.4YoX7wP0fJ2VBNZyvVNowQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3476,7 +3476,7 @@ window.TANINFY_SONGS = [
     album: "Bad",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLiberian%20Girl%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.4YoX7wP0fJ2VBNZyvVNowQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4176,7 +4176,7 @@ window.TANINFY_SONGS = [
     album: "Bad",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDirty%20Diana%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.4YoX7wP0fJ2VBNZyvVNowQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4756,7 +4756,7 @@ window.TANINFY_SONGS = [
     album: "Dangerous",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWho%20Is%20It%20-%20Michael%20Jackson.mp3?versionId=",
-    cover: "",
+    cover: "https://th.bing.com/th?id=OIF.6oGuTRzAbWvSXpFkTBZ%2fdg&r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
