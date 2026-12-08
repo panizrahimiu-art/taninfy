@@ -2766,7 +2766,7 @@ window.TANINFY_SONGS = [
     album: "Don't Smile at Me",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBellyache%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://tse4.mm.bing.net/th/id/OIP.HlmW1HJ2ro1I4X9Q5-oVEgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.w6P4yNsJ05ZfwZxKRb5xGwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3136,7 +3136,7 @@ window.TANINFY_SONGS = [
     album: "Happier Than Ever",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHappier%20Than%20Ever%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://www.iamfy.co/cdn/shop/files/m_2Fx1000_2Fbc11e8b1-3096-4331-8387-b3a697f92222.jpg?v=1760820523",
+    cover: "https://tse1.mm.bing.net/th/id/OIF.CQzjFZYPXkDXKJRpFjaFKw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3896,17 +3896,17 @@ window.TANINFY_SONGS = [
     album: "Kucalara Su Sapmisam - Single",
     language: "ترکی آذربایجانی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FKucalara%20Su%20Sapmisam%20-%20Rashid%20Behbudov.mp3?versionId=",
-    cover: "",
+    cover: "https://worldofmusic.ir/upls/artists/rashid-behbudov.jpg",
     featured: true
   },
   {
     title: "Tuborg",
-    artist: "Mehyad",
+    artist: "Mehyad & Lenna",
     genre: "Pop",
     album: "Tuborg - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTuborg%20-%20Mehyad.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.qkv0K1O0HNobuU-nv6qtEAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3916,7 +3916,7 @@ window.TANINFY_SONGS = [
     album: "Doctor Strange (Original Motion Picture Soundtrack)",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FThe%20Hands%20Dealt%20-%20Michael%20Giacchino.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.cig_jdFuVGuKZNlrEYy6nwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3926,7 +3926,7 @@ window.TANINFY_SONGS = [
     album: "Raven",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FFavorite%20-%20Isabel%20LaRosa.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.xsViSXlivMYNauWyYWNRigHaHw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3936,7 +3936,7 @@ window.TANINFY_SONGS = [
     album: "Gücüm Kalmadı - Single",
     language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FG%C3%BCc%C3%BCm%20Kalmad%C4%B1%20-%20Ender%20Gunduzlu%20&%20Metin%20Ar%C4%B1gul.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.MifBgaco8QZzlIgKHvxXRQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3976,7 +3976,7 @@ window.TANINFY_SONGS = [
     album: "SYML",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWhere%27s%20My%20Love%20-%20Syml.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.HhKlCW3DVqlADopq92X9pQHaD4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4006,7 +4006,7 @@ window.TANINFY_SONGS = [
     album: "Don't Smile at Me",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIdontwannabeyouanymore%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.w6P4yNsJ05ZfwZxKRb5xGwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4516,7 +4516,7 @@ window.TANINFY_SONGS = [
     album: "Happier Than Ever",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNDA%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIF.CQzjFZYPXkDXKJRpFjaFKw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4526,7 +4526,7 @@ window.TANINFY_SONGS = [
     album: "Don't Smile at Me",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOcean%20Eyes%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://tse2.mm.bing.net/th/id/OIP.fuFRgmxVu2ForPlF5_FP1gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.w6P4yNsJ05ZfwZxKRb5xGwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4646,7 +4646,7 @@ window.TANINFY_SONGS = [
     album: "Happier Than Ever",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMale%20Fantasy%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIF.CQzjFZYPXkDXKJRpFjaFKw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
