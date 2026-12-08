@@ -896,7 +896,7 @@ window.TANINFY_SONGS = [
     album: "My Moment",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/306555098.mp3",
-    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/e4/9b/19e49b40-706b-058d-20e8-f7580dde6f26/814908022596.jpg/1200x630bf-60.jpg",
+    cover: "https://elevator-media.imgix.net/app/uploads/2016/11/Screen-Shot-2016-11-17-at-10.12.45-AM.png?fm=png&ixlib=php-1.2.1&s=1b47e6290ecb8e054b6873740c7ca222",
     featured: true
   },
   {
