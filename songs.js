@@ -3125,7 +3125,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "Anla - Single",
     language: "ترکی استانبولی",
-    src: "https://tani",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAnla%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
     cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
