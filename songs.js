@@ -256,7 +256,7 @@ window.TANINFY_SONGS = [
     album: "Hysteric - Single",
     language: "فارسی",
     src: "https://solahangs.musitraf.com/Music/1405/07/I/320/Isam%20%26%20Koorosh%20-%20Hysteric%20%28320%29.mp3",
-    cover: "https://csong.ir/dl/1507/dl320/",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.P8gKGb-H9zmhmDuBDVfg9gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
