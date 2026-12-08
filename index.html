@@ -4334,6 +4334,20 @@ body.light-theme .home-artist-photo{border-color:rgba(140,40,67,.22);background:
 
     </section>
 
+    <section class="genre-sec" id="genres">
+
+      <div class="section-title">
+        <div>
+          <h2>ژانرها</h2>
+          <p>یه ژانر رو بزن تا آهنگ‌هاش بیان بالا.</p>
+        </div>
+        <button type="button" class="genre-clear" id="genreClear" hidden>همه ژانرها ✕</button>
+      </div>
+
+      <div class="genre-grid" id="genreGrid"></div>
+
+    </section>
+
     <section class="tracks" id="tracks">
 
       <div class="section-title">
@@ -5425,12 +5439,13 @@ function openTaninfyPlaylist(playlist) {
         return;
       }
 
+      const shufflePool = taninfyRandomFilter(taninfyOpenPlaylistIndices, null);
       let randomIndex;
       do {
-        randomIndex = taninfyOpenPlaylistIndices[
-          Math.floor(Math.random() * taninfyOpenPlaylistIndices.length)
+        randomIndex = shufflePool[
+          Math.floor(Math.random() * shufflePool.length)
         ];
-      } while (randomIndex === currentTrackIndex);
+      } while (randomIndex === currentTrackIndex && shufflePool.length > 1);
 
       setPlayerTrack(randomIndex, true, taninfyOpenPlaylistIndices);
     };
@@ -6047,8 +6062,22 @@ let stallTimer = null;
 let activePlaybackIndices = null;
 let activeContextIsGlobal = false;
 
+/* بی‌کلام = same genres as the "بی‌کلام" tile in the Genres section.
+   Random playback never includes them — unless the song that was picked is itself
+   instrumental (then the random queue stays instrumental). */
+const TANINFY_INSTRUMENTAL_GENRES = ["new age", "classical", "soundtrack"];
+function isInstrumentalSong(index) {
+  const s = songCatalog[index];
+  return !!s && TANINFY_INSTRUMENTAL_GENRES.includes(String(s.genre || "").trim().toLowerCase());
+}
+function taninfyRandomFilter(indices, pickedIndex) {
+  const wantInstrumental = Number.isInteger(pickedIndex) && isInstrumentalSong(pickedIndex);
+  const out = indices.filter(i => isInstrumentalSong(i) === wantInstrumental);
+  return out.length ? out : indices;
+}
+
 function buildShuffledLibraryQueue(firstIndex) {
-  const rest = songCatalog.map((_, i) => i).filter(i => i !== firstIndex);
+  const rest = taninfyRandomFilter(songCatalog.map((_, i) => i).filter(i => i !== firstIndex), firstIndex);
   for (let i = rest.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [rest[i], rest[j]] = [rest[j], rest[i]];
@@ -6459,7 +6488,7 @@ audioPlayer.addEventListener("ended", function() {
     setPlayerTrack(list[pos + 1], true, activePlaybackIndices);
   } else if (pos === list.length - 1 && Array.isArray(activePlaybackIndices)) {
     if (activeContextIsGlobal) {
-      const pool = songCatalog.map((_, i) => i).filter(i => i !== currentTrackIndex);
+      const pool = taninfyRandomFilter(songCatalog.map((_, i) => i).filter(i => i !== currentTrackIndex), currentTrackIndex);
       const pick = pool.length ? pool[Math.floor(Math.random() * pool.length)] : currentTrackIndex;
       setPlayerTrack(pick, true, null);
     } else {
@@ -6568,7 +6597,7 @@ document.getElementById("favoritePlayAll")?.addEventListener("click", () => {
   if (list.length) setPlayerTrack(list[0], true, list);
 });
 document.getElementById("favoriteShuffleAll")?.addEventListener("click", () => {
-  const list = shuffleItems(getFavoriteSongIndices());
+  const list = taninfyRandomFilter(shuffleItems(getFavoriteSongIndices()), null);
   if (list.length) setPlayerTrack(list[0], true, list);
 });
 
@@ -6918,7 +6947,7 @@ let shuffleQueue = [];
 let shuffleHistory = [];
 
 function rebuildShuffleQueue() {
-  const pool = getActivePlaybackIndices().filter(index => index !== currentTrackIndex);
+  const pool = taninfyRandomFilter(getActivePlaybackIndices().filter(index => index !== currentTrackIndex), currentTrackIndex);
   for (let i = pool.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [pool[i], pool[j]] = [pool[j], pool[i]];
@@ -9108,7 +9137,7 @@ body.light-theme .tx-seeall{color:#34232a;background:rgba(255,255,255,.7)}
 
     hero.querySelector('#txHeroFeature').addEventListener('click',function(){ setPlayerTrack(pickIdx,true,null); });
     hero.querySelector('#txHeroShuffle').addEventListener('click',function(){
-      var r=Math.floor(Math.random()*songs.length); setPlayerTrack(r,true,null);
+      var pl=taninfyRandomFilter(songs.map(function(_,i){return i;}),null); var r=pl[Math.floor(Math.random()*pl.length)]; setPlayerTrack(r,true,null);
     });
     hero.querySelector('#txHeroBrowse').addEventListener('click',function(){
       var t=document.getElementById('tracks'); if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
@@ -9807,7 +9836,7 @@ window.txFollowersReady = new Promise(function(res){ window.__txFRes = res; });
     var ctx = [];
     cur.artist.songs.forEach(function(x){ if(x && x.song && ctx.indexOf(x.index)<0) ctx.push(x.index); });
     if(!ctx.length) return;
-    var pick = ctx[Math.floor(Math.random()*ctx.length)];
+    var pl = taninfyRandomFilter(ctx, null); var pick = pl[Math.floor(Math.random()*pl.length)];
     setPlayerTrack(pick, true, ctx);          // queue = this artist's songs only
     playbackMode = 1; applyPlaybackMode();    // shuffle on, rebuilt from the artist's queue
     if(typeof showSuccessCheck==="function") showSuccessCheck("پخش تصادفی: "+cur.artist.name);
@@ -9935,3 +9964,96 @@ window.__txFRes && window.__txFRes();
 <!-- ====================== END TANINFY ARTIST PAGE ====================== -->
 
 <!-- ====================== END TANINFY BUTTON POLISH ====================== -->
+
+<style id="genresAddon">
+/* ===== GENRES (only addition to the original design) ===== */
+.genre-sec{margin:0 0 34px}
+.genre-sec .section-title{align-items:center}
+.genre-clear{padding:7px 16px;border-radius:999px;cursor:pointer;font-size:12px;border:1px solid rgba(213,160,173,.35);background:transparent;color:#d5a0ad;font-family:inherit}
+.genre-clear[hidden]{display:none}
+.genre-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.genre-tile{
+  position:relative;height:118px;padding:0 20px 16px;cursor:pointer;color:#fff;font-family:inherit;
+  display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:right;
+  border:1px solid transparent;border-radius:22px;outline:2px solid transparent;outline-offset:3px;
+  transition:transform .25s cubic-bezier(.2,.7,.2,1),outline-color .2s;
+}
+.genre-tile:hover{transform:translateY(-3px)}
+.genre-tile strong{font-size:22px;font-weight:800;line-height:1.2}
+.genre-tile small{margin-top:2px;font-size:12px;opacity:.75}
+.genre-tile.g-pop{background:#841a38;border-radius:64px 22px 22px 22px}
+.genre-tile.g-rap{background:#110c0f;border-color:rgba(255,255,255,.09)}
+.genre-tile.g-trad{background:#d5a0ad;color:#4b0f20}
+.genre-tile.g-inst{background:#561020;border-radius:22px 22px 64px 22px}
+.genre-tile.active{outline-color:#fff4f7}
+.genre-tile.active::after{content:"✓";position:absolute;top:12px;left:14px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:#fff4f7;color:#4b0f20}
+body.light-theme .genre-tile.g-rap{background:#fff;color:#34232a;border-color:rgba(74,35,49,.14)}
+@media(max-width:700px){.genre-grid{grid-template-columns:1fr 1fr;gap:12px}.genre-tile{height:100px}.genre-tile strong{font-size:19px}}
+</style>
+
+<script id="genresAddonScript">
+/* ===== GENRES: click a genre -> its songs move to the top of "آهنگ‌های منتخب" ===== */
+(function () {
+  "use strict";
+  const tl = document.getElementById("trackList");
+  const box = document.getElementById("genreGrid");
+  if (!tl || !box || typeof songCatalog === "undefined") return;
+
+  /* edit this list to add / rename genres; `match` = genre names used in songs.js */
+  const GENRES = [
+    { key: "pop",  label: "پاپ",     cls: "g-pop",  match: ["Pop", "Pop Rock", "Synth-pop", "Dream Pop"] },
+    { key: "rap",  label: "رپ",      cls: "g-rap",  match: ["Hip-Hop"] },
+    { key: "trad", label: "سنتی",    cls: "g-trad", match: ["Traditional"] },
+    { key: "inst", label: "بی‌کلام", cls: "g-inst", match: ["New Age", "Classical", "Soundtrack"] }
+  ];
+  const norm = s => String(s || "").trim().toLowerCase();
+  const fa = n => Number(n).toLocaleString("fa-IR");
+  GENRES.forEach(g => {
+    g.set = new Set(g.match.map(norm));
+    g.count = songCatalog.filter(s => s && s.title && s.src && g.set.has(norm(s.genre))).length;
+  });
+
+  const heading = document.querySelector("#tracks .section-title h2");
+  const baseTitle = heading ? heading.textContent : "";
+  const clearBtn = document.getElementById("genreClear");
+  let active = null;
+
+  function apply() {
+    const rows = [...tl.querySelectorAll(".track")];
+    rows.forEach((r, i) => { if (r.dataset.exPos === undefined) r.dataset.exPos = i; });
+    const g = GENRES.find(x => x.key === active);
+    const isMatch = r => !!g && g.set.has(norm((songCatalog[Number(r.dataset.songIndex)] || {}).genre));
+    rows.sort((a, b) => (isMatch(b) - isMatch(a)) || (a.dataset.exPos - b.dataset.exPos));
+    rows.forEach(r => tl.appendChild(r));
+    if (heading) heading.textContent = g ? "آهنگ‌های " + g.label : baseTitle;
+    if (clearBtn) clearBtn.hidden = !g;
+    box.querySelectorAll(".genre-tile").forEach(t => {
+      t.classList.toggle("active", t.dataset.key === active);
+      t.setAttribute("aria-pressed", t.dataset.key === active);
+    });
+  }
+
+  GENRES.forEach(g => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "genre-tile " + g.cls;
+    b.dataset.key = g.key;
+    b.innerHTML = "<strong></strong><small></small>";
+    b.querySelector("strong").textContent = g.label;
+    b.querySelector("small").textContent = fa(g.count) + " آهنگ";
+    b.addEventListener("click", () => {
+      active = active === g.key ? null : g.key;
+      apply();
+      const t = document.getElementById("tracks").getBoundingClientRect();
+      if (active && (t.top > innerHeight * 0.6 || t.top < 0)) document.getElementById("tracks").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    box.appendChild(b);
+  });
+  if (clearBtn) clearBtn.addEventListener("click", () => { active = null; apply(); });
+
+  /* if the site rebuilds the song grid (e.g. after login), re-apply the chosen genre */
+  new MutationObserver(() => {
+    if ([...tl.querySelectorAll(".track")].some(r => r.dataset.exPos === undefined)) apply();
+  }).observe(tl, { childList: true });
+})();
+</script>
