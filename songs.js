@@ -2806,7 +2806,7 @@ window.TANINFY_SONGS = [
     album: "Yalı Çapkını (Original Soundtrack)",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FK%C4%B1r%C4%B1k%20Kalp%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
-    cover: "",
+    cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
   {
@@ -3076,7 +3076,7 @@ window.TANINFY_SONGS = [
     album: "Yalı Çapkını (Original Soundtrack)",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FUmutsuz%20A%C5%9Fk%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
-    cover: "",
+    cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
   {
@@ -3106,7 +3106,7 @@ window.TANINFY_SONGS = [
     album: "Yalı Çapkını (Original Soundtrack)",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEngin%20Yaln%C4%B1zl%C4%B1k%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
-    cover: "",
+    cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
   {
@@ -3126,7 +3126,7 @@ window.TANINFY_SONGS = [
     album: "Anla - Single",
     language: "ترکی استانبولی",
     src: "https://tani",
-    cover: "",
+    cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
   {
@@ -3776,7 +3776,7 @@ window.TANINFY_SONGS = [
     album: "Yağmur - Single",
     language: "ترکی استانبولی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FYa%C4%9Fmur%20-%20G%C3%BCldiyar%20Tanr%C4%B1da%C4%9Fl%C4%B1.mp3?versionId=",
-    cover: "",
+    cover: "https://worldcontentmarket.com/wp-content/uploads/bfi_thumb/yali-capkin-7kqlszqawasqr2gme6huczdgusgbiqvmzrnk2zsavlw.jpg",
     featured: true
   },
   {
