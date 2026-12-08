@@ -1906,7 +1906,7 @@ window.TANINFY_SONGS = [
     album: "Mohem Ni - Single",
     language: "فارسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FArta%20-%20Mohem%20Ni%20%28Ft%20Poobon%29%20%5B320%5D.mp3?versionId=",
-    cover: "https://behmusics.com/wp-content/uploads/2026/09/Arta-&-Poobon-Mohem-Ni-1200x675.jpg",
+    cover: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/New%20already%2Fd470f4a2-9922-437b-8823-7ecbb87520d8.mp3?versionId=",
     featured: true
   },
   {
