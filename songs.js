@@ -2306,7 +2306,7 @@ window.TANINFY_SONGS = [
     album: "I Cant Believe We Never Went Out Dancing - Single",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FI%20Cant%20Believe%20We%20Never%20Went%20Out%20Dancing%20-%20Sebastian%20Schub.mp3?versionId=",
-    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/60/10/0a60105a-71b6-1a72-3ca9-5bf85ef75877/24UM1IM20693.rgb.jpg/1200x1200bf-60.jpg",
+    cover: "https://i.scdn.co/image/ab67616d0000b273c8054558b4a69381788dcc03",
     featured: true
   },
   {
