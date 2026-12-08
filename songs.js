@@ -2246,7 +2246,7 @@ window.TANINFY_SONGS = [
     album: "White Stones",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHymn%20to%20Hope%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "https://tse3.mm.bing.net/th/id/OIP.N-6pcB6NW_xxtyEvnq6hDwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2546,7 +2546,7 @@ window.TANINFY_SONGS = [
     album: "Storyteller",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FEnd%20Of%20A%20Journey%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "https://tse3.mm.bing.net/th/id/OIP.N-6pcB6NW_xxtyEvnq6hDwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2666,7 +2666,7 @@ window.TANINFY_SONGS = [
     album: "Dawn of a New Century",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FIn%20Our%20Tears%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2726,7 +2726,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSerenade%20To%20Spring%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2796,7 +2796,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSecret%20Garden%20-%20Adagio.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2836,7 +2836,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPastorale%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3526,7 +3526,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSong%20From%20A%20Secret%20Garden%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3606,7 +3606,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPapillon%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
  },
  {
@@ -3616,7 +3616,7 @@ window.TANINFY_SONGS = [
     album: "White Stones",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPassacaglia%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3736,7 +3736,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FOde%20To%20Simplicity%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3946,7 +3946,7 @@ window.TANINFY_SONGS = [
     album: "Just the Two of Us",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FJust%20The%20Two%20Of%20Us%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3986,7 +3986,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAtlantia%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4126,7 +4126,7 @@ window.TANINFY_SONGS = [
     album: "Storyteller",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBeyond%20The%20Blue%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4226,7 +4226,7 @@ window.TANINFY_SONGS = [
     album: "Inside I'm Singing",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNocturne%20%5B2007%5D-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4256,7 +4256,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FNocturne%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4536,7 +4536,7 @@ window.TANINFY_SONGS = [
     album: "Storyteller",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSong%20To%20A%20Child%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4656,7 +4656,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FCantoluna%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4806,7 +4806,7 @@ window.TANINFY_SONGS = [
     album: "Songs from a Secret Garden",
     language: "بی‌کلام",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSigma%20-%20Secret%20Garden.mp3?versionId=",
-    cover: "",
+    cover: "https://tse1.mm.bing.net/th/id/OIP.l9Nb8GeP-AKxkElLzJwGgQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
