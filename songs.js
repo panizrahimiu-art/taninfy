@@ -126,7 +126,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FWild%20Flower%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://images.genius.com/c0c7c4996f3587da3a9a39b6518e9001.1000x1000x1.png",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2166,7 +2166,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FL%20Amour%20De%20Ma%20Vie%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://images.genius.com/c0c7c4996f3587da3a9a39b6518e9001.1000x1000x1.png",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2516,7 +2516,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSkinny%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://tse4.mm.bing.net/th/id/OIP.MpmKnc59Cp5c5M-4QbwgOAAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2866,7 +2866,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBlue%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "https://images.genius.com/c0c7c4996f3587da3a9a39b6518e9001.1000x1000x1.png",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3366,7 +3366,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBittersuite%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3706,7 +3706,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBirds%20Of%20A%20Feather%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -4866,7 +4866,7 @@ window.TANINFY_SONGS = [
     album: "HIT ME HARD AND SOFT",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FChihiro%20-%20Billie%20Eilish.mp3?versionId=",
-    cover: "",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.Tev2Y4xQ8MHSPajf6CTNwAHaHX?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
