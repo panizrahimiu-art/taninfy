@@ -118,6 +118,16 @@ window.TANINFY_PLAYLISTS = [
       "Kabotar",
       "Shayad Nashe",
       "Mohem Ni",
+      "Baby",
+      "Dobare",
+      "To Hamishe Bekhand",
+      "Manoto",
+      "Extasy",
+      "Khoobe Hamechi",
+      "Gole Sangam",
+      "Love Is",
+      "Dokhtar",
+      "oghyanus"
     ]
   }
 ];
