@@ -2065,7 +2065,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "Male Man Nemishi - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMani%20-%20Male%20Man%20Nemishi%20%28320%29.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Mani%20-%20Male%20Man%20Nemishi.mp3?versionId=",
     cover: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRwiUtdP3I4X37iakGal1rQwCDDEy35oKB-f7sIOC6Silswkln36LxGnu6&s=10",
     featured: true
   },
