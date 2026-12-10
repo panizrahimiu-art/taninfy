@@ -2040,7 +2040,7 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    title: "Payiz musicdel",
+    title: "Payiz",
     artist: "ONEDAM",
     genre: "Pop",
     album: "Payiz - Single",
