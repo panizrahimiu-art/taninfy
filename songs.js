@@ -2075,7 +2075,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Ghesmate Man - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FAlireza%20JJ%20Va%20Shayan%20Eshraghi%20-%20Ghesmate%20Man.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Alireza%20JJ%20&%20Shayan%20Eshraghi%20-%20Ghesmate%20Man.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b27319260b5292b4c6ebac112239",
     featured: true
   },
