@@ -1005,7 +1005,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "Hamdast - Single",
     language: "فارسی",
-    src: "https://dl.artment.ir/Musics/1404/09/05/Hamdast_Ashvan-Mahyar.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/New%20already%2FAshvan%20&%20Mahyar%20%E2%80%93%20Hamdast%20%28320%29.mp3?versionId=",
     cover: "https://www.playmusic.ir/images/thumbnails/music/2025/11/29/119717_400.webp",
     featured: true
   },
@@ -1875,7 +1875,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Goor - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FHooman%20-%20Goor%20UpMusics.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/New%20already%2Fhoomaan_goor.mp3?versionId=",
     cover: "https://th.bing.com/th/id/OIP.pQqXJvOROP07EtN8x8gQDwHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -1955,7 +1955,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Havashi - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBehzad%20Leito%20Ft%20Tamara%20-%20Havashi.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/New%20already%2FBehzad%20Leito%20x%20Tamara%20-%20Havashi.mp3?versionId=",
     cover: "https://th.bing.com/th/id/OIP.IPl2goMMHN8-TtnjXPs_NgHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -2085,7 +2085,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Faghat Ba Man - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBehzad%20Leito%20Ft%20Hoomaan%20-%20Faghat%20Ba%20Man.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/New%20already%2FBehzad%20Leito%20-%20Faghat%20Ba%20Man%20%28Ft%20Hoomaan%29.mp3?versionId=",
     cover: "https://i.scdn.co/image/ab67616d0000b2733ed0fe5136b71f44db4d2c57",
     featured: true
   },
