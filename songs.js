@@ -5000,43 +5000,43 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    title: "",
-    artist: "",
+    title: "Farda Yerooz",
+    artist: "Hoomaan",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Hoomaan%20-%20Farda%20Yerooz.mp3?versionId=",
     cover: "",
     featured: true
   },
   {
-    title: "",
-    artist: "",
+    title: "Am i Die",
+    artist: "Hoomaan & Koorosh & Hiphopologist & Gdaal & Vinak",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Am%20i%20Die-Hoomaan%20x%20Koorosh%20x%20Hiphopologist%20x%20Gdaal%20x%20Vinak.mp3?versionId=",
     cover: "",
     featured: true
   },
   {
-    title: "",
-    artist: "",
+    title: "Leila",
+    artist: "Eljaan",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
-    cover: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Leila%20Leila%20Ahay%20%28320%29.mp3?versionId=",
+    cover: "https://www.google.com/search?client=ms-android-samsung-ss&hs=V5Ar&sca_esv=e742c7cdb244b111&sxsrf=AKL5yDgzeyQ7VeUaathv1mHOz6mT42_jCQ:1797205684585&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVfnwA0k4pzZ9d-ZbRA0e6tww_WM0IOMLGL1GAIRO4RsbqIYlXfwVHeFXAgjxhh-yU5sAfCEwS69E8vav2jSDCgpXlkYwjW9WTW0aXtODhOFinuVX-JetN1z-3-LnMeqK9fegrGtpv4vu9LdzMlYra3FoC_sM&q=leila+eljaan&sa=X&sqi=2&ved=2ahUKEwjuxavzyNGYAxWyqisGHbpIBsoQtKgLegQIFhAB&biw=384&bih=747&dpr=2.81#sv=CAMSWRoyKhBlLXlISU5BX1M3OVI3RjFNMg55SElOQV9TNzlSN0YxTToOZ084SEp0YkNlN0lydU0gBCoXCgFzEhBlLXlISU5BX1M3OVI3RjFNGAEwAUoECAEQAlABGAcg9vvVxgFKCBACGAEgAigB",
     featured: true
   },
   {
-    title: "",
-    artist: "",
+    title: "Bad Bitch"
+    artist: "Sijal & Sepehr Khalse & Behzad Leito & Canis",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
-    cover: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Sijal%20&%20Sepehr%20Khalse%20&%20Behzad%20Leito%20&%20Canis%20-%20Bad%20Bitch.mp3?versionId=",
+    cover: "https://www.google.com/search?client=ms-android-samsung-ss&hs=qkVW&sca_esv=e742c7cdb244b111&sxsrf=AKL5yDjWo-7XgdkrDEzUU7dnarsbZMU38A:1797205630358&udm=2&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVfnwA0k4pzZ9d-ZbRA0e6tx_bOCeM8fujsSep3JnvBLpsc0hOB26zURjrhjv9fCML0a-BnFeEzlQgT7ikn4jRD4_oSH_c8s0RDTzS3zSUULwNZdBuzjANj-n5HV8WSg3GABsMKL5Wyawg-aQGr4_RoZm7RWj&q=bad+bitch&sa=X&sqi=2&ved=2ahUKEwif5L3ZyNGYAxWxoCsGHTx8FHgQtKgLegQIFhAB&biw=384&bih=747&dpr=2.81#sv=CAMSWRoyKhBlLWoydHlfUzlJOW9vbFZNMg5qMnR5X1M5STlvb2xWTToOR1J5UmVxazFDcXNxLU0gBCoXCgFzEhBlLWoydHlfUzlJOW9vbFZNGAEwAUoECAEQAlABGAcguMjJmQtKCBACGAEgAigB",
     featured: true
   },
   {
