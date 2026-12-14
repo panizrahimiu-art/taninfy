@@ -788,7 +788,7 @@ window.TANINFY_SONGS = [
     album: "SPICY",
     language: "فارسی",
     src: "https://solahangs.musitraf.com/Album/1403/05/Behzad%20Leito/320/08.Behzad%20Leito%20%26%20Arown%20-%20Highway%20%28320%29.mp3",
-    cover: "https://images.genius.com/393b6a8f788b0d03d33159a03bc2c653.1000x1000x1.jpg",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.jDksc6OXvNe4WTVs4BeVdwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -2300,8 +2300,8 @@ window.TANINFY_SONGS = [
   },
   {
     id: 210,
-    title: "oghyanus",
-    artist: "hoomaan",
+    title: "Oghyanus",
+    artist: "Hoomaan",
     genre: "Hip-Hop",
     album: "Shahre Moon",
     language: "فارسی",
@@ -5452,7 +5452,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/hiiphopfree%20Shervin%20-%20Potk.mp3?versionId=",
-    cover: "",
+    cover: "https://tse4.mm.bing.net/th/id/OIP.GtHWqrjillfAAv0OmslVgwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -5485,7 +5485,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Mani%20-%20Adame%20Sade.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.XT7BKZHLiVqsZiBd2JLSkwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -5496,7 +5496,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Boodi%20Bara%20Man.mp3?versionId=",
-    cover: "",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.CiCXTf9LlkCIv4WN_XsC1gHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -5507,7 +5507,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Hoomaan%20-%20Farda%20Yerooz.mp3?versionId=",
-    cover: "",
+    cover: "https://www.limusic.org/wp-content/uploads/2024/10/Hoomaan-Farda-Ye-Rooz.jpg",
     featured: true
   },
   {
