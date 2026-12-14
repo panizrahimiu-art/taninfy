@@ -5337,7 +5337,7 @@ function renderPlaylistDetailSongs(indices) {
     info.className = "playlist-detail-song-info";
 
     const title = document.createElement("strong");
-    title.textContent = song.title || "بدون نام";
+    title.textContent = song.id !== undefined && song.id !== null && song.id !== "" ? String(song.id) : String(index + 1);
 
     const artist = document.createElement("span");
     artist.textContent = song.artist || "هنرمند نامشخص";
