@@ -137,5 +137,20 @@ window.TANINFY_PLAYLISTS = [
       "72",
       "510"
     ]
+  },
+  
+  {
+    id: "Teryak",
+    name: "Teryak",
+    cover: "https://th.bing.com/th/id/OIP.cyrvnu5kIBQX2zQ1rSaS8gHaJ2?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+
+    songs: [
+      "498",
+      "47",
+      "196",
+      "408",
+      "54",
+      "26",
+      "502",
+    ]
   }
-];
