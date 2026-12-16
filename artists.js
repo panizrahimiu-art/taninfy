@@ -18,6 +18,15 @@ window.TANINFY_ARTISTS = [
   since: 2018
 },
 {
+  name: "Dorcci",
+  image: "https://i1.sndcdn.com/artworks-M5LSZxZKE9VXBZFs-Lze14g-t500x500.jpg",
+  cover: "https://tse3.mm.bing.net/th/id/OIP.014d3sErzO4xenp42f7TOQHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+  verified: true,
+  tagline: "خواننده، ترانه‌سرا و آهنگساز",
+  bio: "...",
+  since: 2018
+},
+{
   name: "Adele",
   image: "https://tse3.mm.bing.net/th/id/OIP.6oExf3vI67mtDNHTfezCLAHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
   cover: "https://tse4.mm.bing.net/th/id/OIP.MfJ94qHDbmRma52MjTbCtwHaE5?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
