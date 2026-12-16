@@ -152,5 +152,5 @@ window.TANINFY_PLAYLISTS = [
       "54",
       "26",
       "502"
-    ]
+    ];
   }
