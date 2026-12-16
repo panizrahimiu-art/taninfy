@@ -3,7 +3,6 @@ window.TANINFY_PLAYLISTS = [
     id: "Gone",
     name: "Gone",
     cover: "https://th.bing.com/th/id/OIP.IIPSEYT8eN_vYousa5Hs1gHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
-
     songs: [
       "Jigh",
       "Fess",
@@ -15,7 +14,7 @@ window.TANINFY_PLAYLISTS = [
       "Farsanga",
       "Dobare",
       "Age Bere",
-      "Delm Az Donya Gerefte",
+      "Delam Az Donya Gerefte",
       "Yadet Nist",
       "Extasy",
       "Yebaram Man",
@@ -29,7 +28,6 @@ window.TANINFY_PLAYLISTS = [
     id: "Highway",
     name: "Highway",
     cover: "https://solahang.ir/wp-content/uploads/2023/05/Ezza-Highway-img.jpg",
-
     songs: [
       "Highway",
       "Delam Tang Mishe",
@@ -55,7 +53,6 @@ window.TANINFY_PLAYLISTS = [
     id: "Kalbimde Kaldın",
     name: "Kalbimde Kaldın",
     cover: "https://tse1.mm.bing.net/th/id/OIP.saUJDpcx23nK32ekGOCNUQHaE6?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
-
     songs: [
       "Sebebi Yar",
       "Belki",
@@ -73,7 +70,6 @@ window.TANINFY_PLAYLISTS = [
     id: "Lost",
     name: "Lost",
     cover: "https://marketplace.canva.com/EAFIP730ykc/1/0/800w/canva-black-photocentric-sad-playlist-cover-hMpYR9-oHwg.jpg",
-
     songs: [
       "498",
       "47",
@@ -113,7 +109,6 @@ window.TANINFY_PLAYLISTS = [
       "367",
       "202",
       "149",
-      "79",
       "77",
       "345",
       "212",
@@ -138,12 +133,11 @@ window.TANINFY_PLAYLISTS = [
       "510"
     ]
   },
-  
+
   {
     id: "Teryak",
     name: "Teryak",
     cover: "https://th.bing.com/th/id/OIP.cyrvnu5kIBQX2zQ1rSaS8gHaJ2?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
-
     songs: [
       "498",
       "47",
@@ -152,5 +146,6 @@ window.TANINFY_PLAYLISTS = [
       "54",
       "26",
       "502"
-    ];
+    ]
   }
+];
