@@ -139,13 +139,25 @@ window.TANINFY_PLAYLISTS = [
     name: "Teryak",
     cover: "https://th.bing.com/th/id/OIP.cyrvnu5kIBQX2zQ1rSaS8gHaJ2?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     songs: [
-      "498",
-      "47",
-      "196",
-      "408",
-      "54",
-      "26",
-      "502"
+      "Timar",
+      "Mehmone Naakhonde",
+      "Raftani",
+      "Old Poetry",
+      "Porteghale Man",
+      "To Yek Ghami",
+      "Darde Eshgh o Entezar",
+      "Yad Man Nemiravad",
+      "Bi To Man Kasi Nadaram",
+      "Bir Beyaz Orkide",
+      "M.",
+      "ELFIDA",
+      "Hava Emshab",
+      "Khane Be Doosh",
+      "Aseman Ham Zamin Mikhorad (Cover)",
+      "Gharibeh",
+      "To Rafti O Delam Ghamin Shod",
+      "Inkar Etme",
+      "Son Arezum"
     ]
   }
 ];
