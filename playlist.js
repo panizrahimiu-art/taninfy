@@ -154,7 +154,21 @@ window.TANINFY_PLAYLISTS = [
       "Gharibeh",
       "To Rafti O Delam Ghamin Shod",
       "Inkar Etme",
-      "Son Arezum"
+      "Son Arezum",
+      "260",
+      "Shanehayat",
+      "Midani To",
+      "Baavar kon",
+      "Mara Beboos",
+      "Tanha Tarin Ashegh",
+      "Donya",
+      "Khane Be Doosh",
+      "Khob Shod",
+      "Ey Khoda (Slowed)",
+      "Seeb",
+      "Koli",
+      "Shabangahan",
+      "Setare Mord"
     ]
   }
 ];
