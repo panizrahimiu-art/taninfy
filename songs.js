@@ -215,7 +215,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "Ağlama Ben Ağlarım - Single",
     language: "ترکی استانبولی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FA%C4%9Flama%20Ben%20A%C4%9Flar%C4%B1m%20-%20Canozan.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Canozan%20-%20A%C4%9Flama%20ben%20a%C4%9Flar%C4%B1m.mp3?versionId=",
     cover: "https://azturk.ir/wp-content/uploads/2023/11/Canozan-A%C4%9Flama-ben-a%C4%9Flar%C4%B1m.jpg",
     featured: true
   },
@@ -358,7 +358,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "25",
     language: "انگلیسی",
-    src: "https://dl.melod.ir/Musics/A/Adele/Adele--river-lea_melod.ir.mp3",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/River-Lea-Adele-320.mp3?versionId=",
     cover: "https://www.appahangx.com/cdn/tracks-cover/1403/06/7426172494888629641724948886606217249488863186.jpg",
     featured: true
   },
@@ -2074,7 +2074,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Karma is a Bitch - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2F01.Saaren%20&%20Arta%20-%20Karma%20is%20a%20Bitch%20%28320%29.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/352feaa8-a580-419f-bfdf-2abec80dfaca.mp3?versionId=",
     cover: "https://melodu-audio.s3.ir-thr-at1.arvanstorage.ir/Rap/Saaren%20%26%20Arta%20-%20Karma%20is%20a%20Bitch/Saaren-Femmora.webp",
     featured: true
   },
@@ -2140,7 +2140,7 @@ window.TANINFY_SONGS = [
     genre: "Hip-Hop",
     album: "Mi Amoore - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FArta%20-%20Mi%20Amoore.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/01._arta_saaren_-_mi_amore.mp3?versionId=",
     cover: "https://th.bing.com/th/id/OIP.z-NS6yc_m_WyX20g-jMqOAHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -2444,7 +2444,7 @@ window.TANINFY_SONGS = [
   {
     id: 223,
     title: "Hoveyda",
-    artist: "Manoto",
+    artist: "Barbad Bayat",
     genre: "Pop",
     album: "Hoveyda - Single",
     language: "فارسی",
