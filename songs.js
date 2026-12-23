@@ -2113,12 +2113,12 @@ window.TANINFY_SONGS = [
   },
   {
     id: 193,
-    title: "Wind (Mwon Version)",
+    title: "Wind",
     artist: "Dorcci",
     genre: "Hip-Hop",
     album: "Wind (Mwon Version) - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FDorcci%20-%20Wind%20%28Mwon%20Version%29.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Dorcci-Wind-ahangirani.ir.mp3?versionId=",
     cover: "https://tse4.mm.bing.net/th/id/OIP.9rkXN6bUqYKiF1Y9_B6zCQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
