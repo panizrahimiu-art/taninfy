@@ -5562,7 +5562,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Dashtam%20Faramoshet%20Mikardam%20-%20.mp3?versionId=",
-    cover: "",
+    cover: "https://images.genius.com/70f9fe9d9c0319cd80672ec23efb55e0.640x640x1.jpg",
     featured: true
   },
   {
