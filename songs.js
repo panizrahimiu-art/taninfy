@@ -2960,12 +2960,12 @@ window.TANINFY_SONGS = [
   },
   {
     id: 270,
-    title: "Poshte Yek Divar Sangi",
+    title: "Do Panjereh",
     artist: "Googoosh",
     genre: "Pop",
-    album: "Poshte Yek Divar Sangi - Single",
+    album: "Do Panjereh - Single",
     language: "فارسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FPoshte%20Yek%20Divar%20Sangi%20-%20Googoosh.pdf?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/05_do_panjereh.mp3?versionId=",
     cover: "https://tse3.mm.bing.net/th/id/OIP.rCuCsgrV26CAARR0zyJocgHaI8?r=0&w=736&h=889&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
@@ -5463,7 +5463,7 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/Shervin%20-%20Vali%20Man.mp3?versionId=",
-    cover: "",
+    cover: "https://tapseda.com/img/covers/iranian/shervin-hajipour/shervin-hajipour-vali-man-medium.webp",
     featured: true
   },
   {
