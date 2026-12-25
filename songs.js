@@ -6061,7 +6061,7 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    id: 518,
+    id: 551,
     title: "Going Under",
     artist: "Evanescence",
     genre: "Pop",
@@ -6072,14 +6072,14 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    id: 517,
-    title: "",
-    artist: "",
+    id: 552,
+    title: "Komakam Kon",
+    artist: "Googoosh",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
-    cover: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/01_daryayie.mp3?versionId=",
+    cover: "https://tse3.mm.bing.net/th/id/OIP.add1yXV8fqs6O4jqnzdPTAHaHO?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
