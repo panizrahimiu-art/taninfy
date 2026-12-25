@@ -2866,7 +2866,7 @@ window.TANINFY_SONGS = [
     genre: "Pop",
     album: "The Road to Freedom",
     language: "انگلیسی",
-    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FLove%20In%20The%20Dark%20-%20Adele.mp3?versionId=",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FSnow%20Is%20Falling%20-%20Chris%20de%20Burgh.mp3?versionId=",
     cover: "https://tse1.mm.bing.net/th/id/OIP.AsjmVMqUec3Q2sjKglfLfgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
