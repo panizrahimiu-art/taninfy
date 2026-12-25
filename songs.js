@@ -6039,7 +6039,7 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    id: 518,
+    id: 549,
     title: "Hello",
     artist: "Evanescence",
     genre: "Pop",
@@ -6050,25 +6050,25 @@ window.TANINFY_SONGS = [
     featured: true
   },
   {
-    id: 517,
-    title: "",
-    artist: "",
+    id: 550,
+    title: "Tourniquet",
+    artist: "Evanescence",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
-    cover: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/11_tourniquet.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
     id: 518,
-    title: "",
-    artist: "",
+    title: "Going Under",
+    artist: "Evanescence",
     genre: "Pop",
     album: "",
     language: "",
-    src: "",
-    cover: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/08_-_going_under.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
