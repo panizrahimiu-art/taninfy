@@ -3208,7 +3208,7 @@ window.TANINFY_SONGS = [
     album: "Fallen",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FBring%20Me%20To%20Life%20-%20Evanescence.mp3?versionId=",
-    cover: "https://th.bing.com/th/id/OIP.k6yvCACi9DkDlJQVRxDc4gHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -3461,7 +3461,7 @@ window.TANINFY_SONGS = [
     album: "Fallen",
     language: "انگلیسی",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FMy%20Immortal%20-%20Evanescence.mp3?versionId=",
-    cover: "https://images.eil.com/large_image/EVANESCENCE_MY%2BIMMORTAL-265806.jpg",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
     featured: true
   },
   {
@@ -5980,6 +5980,204 @@ window.TANINFY_SONGS = [
     album: "",
     language: "",
     src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/%D8%AA%D8%B1%DB%8C%D8%A7%DA%A9%2FShane%20Hayat%20-%20Hayede.mp3?versionId=",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 544,
+    title: "Whisper",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/11._whisper.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 545,
+    title: "My Last Breath",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2F10._my_last_breath.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 546,
+    title: "Taking over me",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2FTaking%20over%20me.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 547,
+    title: "Imaginary",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/already%2Fevanescence_-_imaginary.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 548,
+    title: "Everybodys Fool",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/everybodys_fool.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "Hello",
+    artist: "Evanescence",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "https://taninfy-music.s3.ir-central1.arvanstorage.ir/evanescence_-_12_hello.mp3?versionId=",
+    cover: "https://tse2.mm.bing.net/th/id/OIP.HlIlMTJ4BjuMsUhGBso0awHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 517,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
+    cover: "",
+    featured: true
+  },
+  {
+    id: 518,
+    title: "",
+    artist: "",
+    genre: "Pop",
+    album: "",
+    language: "",
+    src: "",
     cover: "",
     featured: true
   },
