@@ -6244,6 +6244,34 @@ let userPaused = false;
 let forcedTarget = null;
 let lastSwitchAt = 0;
 let resumeTries = 0;
+const failedTrackIndices = new Set();
+let autoSkipInProgress = false;
+
+function skipUnavailableTrack(reason = "خطا در پخش") {
+  if (currentTrackIndex < 0 || autoSkipInProgress) return;
+  const failedIndex = currentTrackIndex;
+  failedTrackIndices.add(failedIndex);
+  clearTimeout(stallTimer);
+  const queue = getActivePlaybackIndices().filter(i => i !== failedIndex && !failedTrackIndices.has(i));
+  autoSkipInProgress = true;
+  if (!queue.length) {
+    isSwitching = false;
+    userPaused = true;
+    setLoadingState(false);
+    nowArtist.textContent = "آهنگ‌های این فهرست در دسترس نیستند";
+    playIcon.textContent = "▶";
+    updateTrackButtons();
+    updateFullPlayButton();
+    autoSkipInProgress = false;
+    return;
+  }
+  const currentQueue = getActivePlaybackIndices();
+  const oldPos = currentQueue.indexOf(failedIndex);
+  const ordered = currentQueue.slice(oldPos + 1).concat(currentQueue.slice(0, oldPos));
+  const next = ordered.find(i => !failedTrackIndices.has(i));
+  autoSkipInProgress = false;
+  if (Number.isInteger(next)) setPlayerTrack(next, true, activePlaybackIndices);
+}
 
 function setPlayerTrack(index, autoplay = true, playbackContext = null) {
   if (!songCatalog.length || !songCatalog[index]) return;
@@ -6393,9 +6421,13 @@ function reloadKeepingTime() {
   if (currentTrackIndex < 0 || audioPlayer.paused) return;
   clearTimeout(stallTimer);
   stallTimer = setTimeout(() => {
-    if (!audioPlayer.paused && audioPlayer.readyState < 3 && retryCount < 3) {
-      retryCount++;
-      reloadKeepingTime();
+    if (!audioPlayer.paused && audioPlayer.readyState < 3) {
+      if (retryCount < 2) {
+        retryCount++;
+        reloadKeepingTime();
+      } else {
+        skipUnavailableTrack("بارگذاری متوقف شد");
+      }
     }
   }, 8000);
 }));
@@ -6503,16 +6535,13 @@ audioPlayer.addEventListener("ended", function() {
 });
 
 audioPlayer.addEventListener("error", function() {
-  if (currentTrackIndex < 0) return;
-  // یک تا دو بار دوباره تلاش کن، بعد خطا نشان بده
+  if (currentTrackIndex < 0 || userPaused) return;
   if (retryCount < 2) {
     retryCount++;
     reloadKeepingTime();
     return;
   }
-  isSwitching = false;
-  setLoadingState(false);
-  nowArtist.textContent = "خطا در دسترسی به فایل صوتی؛ لینک را بررسی کن";
+  skipUnavailableTrack("خطا در دسترسی به فایل صوتی");
 });
 
 
